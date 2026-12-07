@@ -1,0 +1,118 @@
+{
+  "models": [
+    {
+      "model": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+      "bbox_audit": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+        "sim_period_s": 600.0,
+        "num_runs": 3,
+        "bbox_span_x_m": 850.0,
+        "bbox_span_y_m": 250.0,
+        "ignored_refpoints": 2,
+        "student_bbox_ok": true,
+        "student_period_ok": true,
+        "compliant": true,
+        "issues": []
+      },
+      "eval_schema": {
+        "has_evaluation_block": true,
+        "eval_attrib": {
+          "autoCreateResultColumns": "true",
+          "boschEmiCalcAct": "false",
+          "databaseConnection": "",
+          "evalOutDir": ".",
+          "harshDecel": "-4",
+          "keepPrevResults": "KEEPALL",
+          "listAutoExportType": "FILE",
+          "nodesDelaySegmentStart": "100",
+          "pet": "5",
+          "queueBeginSpeed": "5",
+          "queueConsiderAdjacentLanes": "true",
+          "queueEndSpeed": "10",
+          "queueMaxClear": "20",
+          "queueMaxLength": "500",
+          "ttc": "1.5"
+        },
+        "collectors": {
+          "areaMeasResults": "false",
+          "areaResults": "false",
+          "dataColl": "true",
+          "delays": "false",
+          "linkResults": "true",
+          "mesoEvaluationConfig": "false",
+          "nodeResults": "false",
+          "odPairs": "false",
+          "parkLotGrps": "false",
+          "parkLots": "false",
+          "parkRoutDecs": "false",
+          "parkSpcs": "false",
+          "pedGridCell": "false",
+          "pedNetPerf": "false",
+          "pedTravTms": "false",
+          "queues": "true",
+          "vehInps": "false",
+          "vehNetPerf": "true",
+          "vehTravTms": "true",
+          "nodeEval": "true"
+        }
+      }
+    },
+    {
+      "model": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+      "bbox_audit": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+        "sim_period_s": 600.0,
+        "num_runs": 3,
+        "bbox_span_x_m": 850.0,
+        "bbox_span_y_m": 250.0,
+        "ignored_refpoints": 2,
+        "student_bbox_ok": true,
+        "student_period_ok": true,
+        "compliant": true,
+        "issues": []
+      },
+      "eval_schema": {
+        "has_evaluation_block": true,
+        "eval_attrib": {
+          "autoCreateResultColumns": "true",
+          "boschEmiCalcAct": "false",
+          "databaseConnection": "",
+          "evalOutDir": ".",
+          "harshDecel": "-4",
+          "keepPrevResults": "KEEPALL",
+          "listAutoExportType": "FILE",
+          "nodesDelaySegmentStart": "100",
+          "pet": "5",
+          "queueBeginSpeed": "5",
+          "queueConsiderAdjacentLanes": "true",
+          "queueEndSpeed": "10",
+          "queueMaxClear": "20",
+          "queueMaxLength": "500",
+          "ttc": "1.5"
+        },
+        "collectors": {
+          "areaMeasResults": "false",
+          "areaResults": "false",
+          "dataColl": "true",
+          "delays": "false",
+          "linkResults": "true",
+          "mesoEvaluationConfig": "false",
+          "nodeResults": "false",
+          "odPairs": "false",
+          "parkLotGrps": "false",
+          "parkLots": "false",
+          "parkRoutDecs": "false",
+          "parkSpcs": "false",
+          "pedGridCell": "false",
+          "pedNetPerf": "false",
+          "pedTravTms": "false",
+          "queues": "true",
+          "vehInps": "false",
+          "vehNetPerf": "true",
+          "vehTravTms": "true",
+          "nodeEval": "true"
+        }
+      }
+    }
+  ]
+}

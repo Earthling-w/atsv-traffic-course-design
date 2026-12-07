@@ -1,0 +1,268 @@
+{
+  "model": "HXL_Xifeng_OPT.inpx",
+  "copy": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase7\\HXL_Xifeng_OPT.inpx",
+  "tier1": {
+    "mode": "batch_modal_pump",
+    "ok": false,
+    "reason": "timeout",
+    "outputs": {
+      "db": [],
+      "att": [],
+      "rsr": [],
+      "kna": [],
+      "npe": [],
+      "fzp": [],
+      "err": []
+    },
+    "modal_events": [
+      {
+        "title": "初始化过滤器 Vissim",
+        "action": "clicked_ignore",
+        "button": "&忽略"
+      }
+    ]
+  },
+  "ok": false,
+  "tier2": {
+    "tier": "tier2_cli_quickmode",
+    "ok": false,
+    "outputs": {
+      "db": [],
+      "att": [],
+      "rsr": []
+    }
+  },
+  "tier2_rescue_actions": [
+    {
+      "title": "初始化过滤器 Vissim",
+      "action": "click_ignore"
+    },
+    {
+      "title": "另存为",
+      "action": "cancelled_save_as_once"
+    }
+  ],
+  "tier2_modal_records": [
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Initializing license...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "读取设置...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Initialization of the rendering system for 3D visualization...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...dels\\Pedestrians\\Gen 2\\Man 23.u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...Gen 2\\Woman 21 (fix textures).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...Gen 2\\Woman 22 (fix textures).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...Gen 2\\Woman 23 (fix textures).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...hicles\\Road\\Bike - Cycle Woman.fbx...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...Car - Mercedes B Class (2021).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...\\SUV - Volkswagen ID 4 (2022).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 2362668,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Das Einlesen von Modell F:\\...printer Panel Van L2H2 (2019).u3dm wurde erfolgreich abgeschlossen.",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 183503768,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 183503768,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "路网编辑器",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 183503768,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "路网编辑器",
+        "Bing 地图的用法",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 1313898,
+      "class": "#32770",
+      "title": "初始化过滤器 Vissim",
+      "child_texts": [
+        "&显示",
+        "&忽略"
+      ]
+    },
+    {
+      "hwnd": 183503768,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "Chrome Legacy Window",
+        "路网编辑器",
+        "Bing 地图的用法",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "-326487.3:-573558.8"
+      ]
+    },
+    {
+      "hwnd": 183503768,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "路网编辑器",
+        "Bing 地图的用法",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "-326487.3:-573558.8"
+      ]
+    },
+    {
+      "hwnd": 5114986,
+      "class": "#32770",
+      "title": "仿真",
+      "child_texts": [
+        "&显示",
+        "&忽略"
+      ]
+    }
+  ],
+  "tier2_all_outputs": {
+    "db": [],
+    "att": [],
+    "rsr": [],
+    "kna": [],
+    "npe": [],
+    "fzp": [],
+    "err": []
+  }
+}

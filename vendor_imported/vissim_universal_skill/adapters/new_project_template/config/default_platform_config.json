@@ -1,0 +1,47 @@
+{
+  "platform_version": "4.0.0",
+  "adapter": "new_project_template",
+  "main_window_class": "TYourMainForm",
+  "app_exe": "",
+  "tesseract_exe": "",
+  "window_policy": {
+    "dock_mode": "left_half",
+    "custom_ratio": [0.0, 0.0, 0.5, 1.0],
+    "min_width_px": 960,
+    "min_height_px": 680,
+    "ensure_visible_on_workarea": true
+  },
+  "aux_window_policy": {
+    "enabled": true,
+    "dock_mode": "left_half",
+    "target_classes": ["TYourMainForm"],
+    "target_title_keywords": ["YourApp"],
+    "exclude_classes": ["#32770", "TApplication", "TfrmSplash", "TMessageForm"],
+    "min_area_px": 40000,
+    "watch_seconds": 1.5,
+    "allowed_process_names": ["yourapp.exe"]
+  },
+  "locator_policy": {
+    "tier_order": ["win32_control", "ocr_dynamic", "normalized_ratio"],
+    "ocr_upscale_factor": 3,
+    "ocr_psm": 6,
+    "enable_cache": true,
+    "cache_file": "config/ui_calibration_cache.json"
+  },
+  "safety_policy": {
+    "forbid_ctrl_a": true,
+    "numeric_clear_backspaces": 8,
+    "max_step_retries": 3,
+    "report_export_timeout_sec": 25.0,
+    "simtraffic_min_report_bytes": 350
+  },
+  "report_policy": {
+    "max_docx_mb": 4.4,
+    "chart_dpi": 150
+  },
+  "browser_policy": {
+    "always_new_window": true,
+    "forbid_reuse_existing_window": true,
+    "preferred_browsers": ["msedge", "chrome", "firefox"]
+  }
+}

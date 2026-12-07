@@ -1,0 +1,20 @@
+﻿{
+  "tcw_exists": true,
+  "rsccw_exists": true,
+  "macro_src_exists": true,
+  "com_available": true,
+  "com_error": null,
+  "gisdk_compile": {
+    "compiled": true,
+    "resources_written": false,
+    "returncode": 0,
+    "ui_db": "<repo-root>\\sandbox_tests\\compiled_atsv_macro.dbd",
+    "ui_db_size": 2034,
+    "seed": "<repo-root>\\sandbox_tests\\gisdk_ui_seed\\BMP_SVR.DBD",
+    "stdout": "",
+    "stderr": ""
+  },
+  "recommended_channel": "com",
+  "com_program_info": "('C:/path/to/software\\\\Traffic\\\\TransCAD6.0\\\\tcw.exe', 'TransCAD', 'Full', 6030, 6.0, 1, 32)",
+  "watchdog_events": []
+}

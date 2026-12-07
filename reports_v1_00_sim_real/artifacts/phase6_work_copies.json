@@ -1,0 +1,19 @@
+{
+  "work_dir": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6",
+  "copies": [
+    {
+      "source": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+      "copy": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE.inpx",
+      "byte_identical": true,
+      "sha256": "ad0dd62e3eee5a42fa0175e2a75c4243072dda73faaa7583e059b5c5d72eb8df",
+      "layx_present": false
+    },
+    {
+      "source": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+      "copy": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_OPT.inpx",
+      "byte_identical": true,
+      "sha256": "da0a0eec43d2cb1f9e087204211c42ab0bdb97434b92143eb6fce0b309e7a6ff",
+      "layx_present": false
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "total_reports": 8,
+  "valid_queue_reports": 8,
+  "all_8_passed": true,
+  "scenarios": [
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 3375,
+      "has_page_zero": true,
+      "max_queue_m": 287.1,
+      "avg_queue_m": 58.92,
+      "q95_queue_m": 338.3,
+      "network_queuing_penalty": 2524.0,
+      "scenario": "Xibu_Dadao__Current_with_HXL__BASE",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Current_with_HXL__BASE__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 3844,
+      "has_page_zero": true,
+      "max_queue_m": 247.8,
+      "avg_queue_m": 45.52,
+      "q95_queue_m": 266.8,
+      "network_queuing_penalty": 1158.0,
+      "scenario": "Xibu_Dadao__Current_with_HXL__OPT",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Current_with_HXL__OPT__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 3387,
+      "has_page_zero": true,
+      "max_queue_m": 292.9,
+      "avg_queue_m": 70.24,
+      "q95_queue_m": 402.0,
+      "network_queuing_penalty": 2780.0,
+      "scenario": "Xibu_Dadao__Year_5_with_HXL__BASE",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__BASE__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 4134,
+      "has_page_zero": true,
+      "max_queue_m": 244.4,
+      "avg_queue_m": 46.88,
+      "q95_queue_m": 298.1,
+      "network_queuing_penalty": 1308.0,
+      "scenario": "Xibu_Dadao__Year_5_with_HXL__OPT",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__OPT__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 3411,
+      "has_page_zero": true,
+      "max_queue_m": 298.4,
+      "avg_queue_m": 84.36,
+      "q95_queue_m": 411.6,
+      "network_queuing_penalty": 3959.0,
+      "scenario": "Xifeng_Rd__Current_with_HXL__BASE",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Current_with_HXL__BASE__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 4175,
+      "has_page_zero": true,
+      "max_queue_m": 299.8,
+      "avg_queue_m": 60.51,
+      "q95_queue_m": 344.9,
+      "network_queuing_penalty": 2591.0,
+      "scenario": "Xifeng_Rd__Current_with_HXL__OPT",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Current_with_HXL__OPT__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 3423,
+      "has_page_zero": true,
+      "max_queue_m": 301.8,
+      "avg_queue_m": 92.31,
+      "q95_queue_m": 315.0,
+      "network_queuing_penalty": 4838.0,
+      "scenario": "Xifeng_Rd__Year_5_with_HXL__BASE",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__BASE__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 4393,
+      "has_page_zero": true,
+      "max_queue_m": 304.4,
+      "avg_queue_m": 71.42,
+      "q95_queue_m": 375.9,
+      "network_queuing_penalty": 3652.0,
+      "scenario": "Xifeng_Rd__Year_5_with_HXL__OPT",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__OPT__SIMTRAFFIC.txt"
+    }
+  ]
+}

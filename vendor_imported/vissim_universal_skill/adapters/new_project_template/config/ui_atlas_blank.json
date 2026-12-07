@@ -1,0 +1,8 @@
+{
+  "schema_version": "4.0",
+  "description": "空白 UI 图谱：迁移到新软件时按同样结构填写。win32_text 为控件文本提示，ocr 为关键词，roi 为窗口相对区域 [x1,y1,x2,y2]，fallback_rx/ry 为归一化比例兜底。",
+  "main_window": {},
+  "ribbon_tabs": {},
+  "ribbon_actions": {},
+  "dialogs": {}
+}

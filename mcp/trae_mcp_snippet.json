@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "atsv-5in1-suite": {
+      "command": "<repo-root>\\.venv\\Scripts\\python.exe",
+      "args": [
+        "<repo-root>\\mcp\\atsv_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

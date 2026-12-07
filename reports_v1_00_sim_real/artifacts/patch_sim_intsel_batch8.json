@@ -1,0 +1,78 @@
+{
+  "total": 8,
+  "patched": 8,
+  "results": [
+    {
+      "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xibu_Dadao__Current_with_HXL__BASE.sim",
+      "patched": true,
+      "changes": [
+        "IntSel: 0 -> 15"
+      ],
+      "error": null,
+      "scenario": "Xibu_Dadao__Current_with_HXL__BASE"
+    },
+    {
+      "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xibu_Dadao__Current_with_HXL__OPT.sim",
+      "patched": true,
+      "changes": [
+        "IntSel: 1 -> 15"
+      ],
+      "error": null,
+      "scenario": "Xibu_Dadao__Current_with_HXL__OPT"
+    },
+    {
+      "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xibu_Dadao__Year_5_with_HXL__BASE.sim",
+      "patched": true,
+      "changes": [
+        "IntSel: 1 -> 15"
+      ],
+      "error": null,
+      "scenario": "Xibu_Dadao__Year_5_with_HXL__BASE"
+    },
+    {
+      "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xibu_Dadao__Year_5_with_HXL__OPT.sim",
+      "patched": true,
+      "changes": [
+        "IntSel: 1 -> 15"
+      ],
+      "error": null,
+      "scenario": "Xibu_Dadao__Year_5_with_HXL__OPT"
+    },
+    {
+      "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Current_with_HXL__BASE.sim",
+      "patched": true,
+      "changes": [
+        "IntSel: 1 -> 15"
+      ],
+      "error": null,
+      "scenario": "Xifeng_Rd__Current_with_HXL__BASE"
+    },
+    {
+      "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Current_with_HXL__OPT.sim",
+      "patched": true,
+      "changes": [
+        "IntSel: 1 -> 15"
+      ],
+      "error": null,
+      "scenario": "Xifeng_Rd__Current_with_HXL__OPT"
+    },
+    {
+      "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__BASE.sim",
+      "patched": true,
+      "changes": [
+        "IntSel: 1 -> 15"
+      ],
+      "error": null,
+      "scenario": "Xifeng_Rd__Year_5_with_HXL__BASE"
+    },
+    {
+      "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__OPT.sim",
+      "patched": true,
+      "changes": [
+        "IntSel: 1 -> 15"
+      ],
+      "error": null,
+      "scenario": "Xifeng_Rd__Year_5_with_HXL__OPT"
+    }
+  ]
+}

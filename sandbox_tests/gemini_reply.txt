@@ -1,0 +1,127 @@
+根因定位
+
+tcw.exe -q -a <ui_db> -ai ATSV_RunFourStep <job.ini> 挂起且无输出的核心原因，在于 Caliper/TransCAD 桌面引擎（tcw.exe）的 GUI 事件循环与无人值守交互模型：
+
+-q 与 -ai 并非“无头批处理（Headless）”：tcw.exe 是 Windows GUI 主程序（Win32 消息循环驱动），-q 用于抑制/简化启动画面（Quiet splash），而 -ai <macro> <arg> 在启动并加载 UI 库（及自动执行的 INTERFACE 宏）后触发宏执行。执行完宏并不会自动退出 tcw.exe——若宏内没有显式退出逻辑，进程会停留在主窗口消息循环中等待用户操作。
+
+种子库 BMP_SVR 自带 INTERFACE 启动宏与相对路径依赖：BMP_SVR.RSC 的 INTERFACE 宏会在加载 UI 库时自动运行，包含相对路径 OpenMap("gisdk\\samples\\dde\\bmp_svr.map",) 等针对原安装目录/示例环境的调用。当工作目录或路径不匹配时，可能在初始化阶段卡住或弹出非 #32770 的自定义/GISDK 提示框（因此 ModalDialogWatchdog 仅盯 #32770 会抓不到，且控制台无 stdout/stderr）。
+
+宏内 ShowMessage 是无人值守死锁源：GISDK 宏一旦触发 on error 并调用 ShowMessage(...)，会阻塞在模态消息框等待点击确定；在无人值守子进程中既看不到也无法自动点掉。
+
+COM 通道天然规避了 CLI 生命周期问题：TransCAD.AutomationServer 通过 OLE/COM 自动化托管 tcw.exe，由 Python 主控进程显式调用 GISDK 函数/宏并统一在 finally 中关闭/释放，因此在当前环境（64 位 Python + pywin32 LocalServer32 跨进程 COM 封送）已验证可用。
+
+逐条解答（对应第 9 节 1–8 题）
+1. tcw.exe 命令行开关语义与无人值守组合
+
+-q：静默/减少启动提示（不等于无窗口后台服务）。
+
+-a <ui_file>：启动时加载指定的编译后 UI 资源库（.dbd 及其关联段文件）。
+
+-ai <macro_name> [arg]：在 UI 初始化后自动调用指定宏，可传 1 个字符串参数（如 <job.ini> 路径）。
+
+-s / -r 等开关：在 Caliper GISDK/TransCAD 体系中，涉及启动脚本/宏运行或资源/会话控制时，命令行对参数顺序与路径引号敏感（含空格路径必须完整加引号，优先使用绝对路径）。
+
+结论：在 TransCAD 6.0 Demo 桌面版中，不建议把 tcw.exe CLI 作为主批处理通道；若必须走 CLI，必须在宏末尾显式调用退出逻辑，并确保 INTERFACE 不阻塞。
+
+2. -ai 宏执行完后如何让 tcw.exe 自动退出
+
+仅 Return(True) / Return(False) 只是从当前 GISDK 宏返回，不会终止 tcw.exe 进程。
+
+在 GISDK 中，退出应用程序通常通过退出/关闭应用级函数（如 Exit() / Quit()，视具体 GISDK 版本内置函数名而定；在工程落地前应先用最小测试宏验证函数名是否编译通过，并在 finally/退出前确保所有视图、图层、文件句柄已关闭）。
+
+工程实践建议：不要依赖“宏自己杀进程”的脆弱路径，改用 COM 通道 由 Python 显式控制生命周期（任务完成或异常后调用 Close / 释放 COM 对象并清理受控 tcw.exe）。
+
+3. 宏内无 UI 错误处理替代方案（ShowMessage 的替代）
+
+绝对移除 on error 中的 ShowMessage。
+
+改用文件日志 + 返回状态码/状态文件：
+
+在宏开头打开专用日志文件（如 atsv_gisdk.log，追加写入时间戳与步骤标记）；
+
+on error do 分支中，通过 GetLastError() 获取错误信息写入日志文件并 CloseFile，随后执行清理与退出，绝不调用 ShowMessage；
+
+Python 侧通过检查预期产物 CSV 是否存在且非空 + 读取状态/日志文件来判定成功或失败，而不是依赖 stdout/stderr。
+
+4. GetDBLayers、OpenTable 与 ExportView 的稳健用法
+
+索引基准：GISDK 数组/向量为 1-based（layers[1] 是第一个元素，layers[2] 是第二个元素）。
+
+风险点：GetDBLayers(input_dbd) 返回的图层顺序取决于 .dbd 内部图层定义（常见为点/节点层、线/路段层，但不保证所有库都严格只有两层或固定 layers[2] 为 Link）。更稳健的做法是结合 GetDBInfo(input_dbd, ...) 或遍历 layers 检查图层类型/字段（例如包含起终点节点字段或 ID/Length/AB_Flow 等路段字段的图层），找不到目标图层时写日志并安全退出。
+
+OpenTable 与 ExportView：
+
+OpenTable("ATSV_Links", "FFB", {input_dbd, link_layer}) 在打开地理库关联表时，若目标表已被锁定或路径无效会抛错进入 on error。
+
+ExportView(view_name + "|", "CSV", out_csv, null, {{"CSV Header", "True"}}) 中 view_name + "|" 表示导出当前视图的全部字段/记录；注意若 out_csv 已存在，部分版本/配置下可能触发覆盖确认或写入失败，建议每次运行前由 Python 清理旧的 out_csv 或写入独立时间戳/沙箱目录，并在导出后 CloseView(view_name)。
+
+5. 是否必须使用“标准 UI 资源库”？仅有 BMP_SVR.DBD 时的构造方案
+
+不需要强依赖某一个特定名称的示例库，但必须满足两个条件：
+
+完整的段文件家族（.DBD + .1–.6 等同族资源段文件），否则 rsccw.exe -c -u 无法真正写入编译后的宏资源；
+
+干净的 INTERFACE 宏：BMP_SVR.RSC 自带的 INTERFACE 会做窗口缩放和打开示例地图等 UI 操作。构造可用 UI 库的推荐做法是：复制完整 BMP_SVR 家族到隔离目录 → 将其 .RSC 中的 INTERFACE 精简为最小无副作用空壳（去掉 OpenMap、SetSearchPath 等示例依赖） → 再用 rsccw.exe -c -u 编译业务 .rsc 宏。
+
+同时注意 tcad_driver.py 中的路径细节：种子目录应与编译输出目录隔离，且每次编译前复制完整家族，不要只复制单个 .dbd。
+
+6. 是否有比 rsccw + tcw 更可靠的官方自动化方式
+
+对于 TransCAD 桌面版（尤其是 Demo 版），COM 自动化（TransCAD.AutomationServer） 是最贴合 Windows 自动化控制的方式，可直接在 Python 中调用 GISDK 宏或 GISDK 函数（如 RunMacro / Function 等自动化接口），无需每次通过命令行拉起全新的 tcw.exe 并等待完整 UI 启动与退出。
+
+鉴于当前 env_paths.json 已将 transcad_preferred_channel 设为 "com" 且 COM 探针已通过，应将 COM 设为第一优先级主通道，GISDK CLI 仅作为可选实验/兜底分支。
+
+7. COM（TransCAD.AutomationServer）调用序列与常见坑
+
+推荐执行序列（网络准备 → 四阶段分配 → 转向/路段流量导出）：
+
+初始化与连接：在 64 位 Python 中通过 win32com.client.Dispatch("TransCAD.AutomationServer") 启动/连接 32 位 tcw.exe（Windows COM 会自动通过 WOW6432Node 的 LocalServer32 拉起 32 位服务器进程）。
+
+网络准备：加载基础路网 .dbd / 路网设置（检查节点、路段图层与属性字段完整性）。
+
+四阶段分配：按顺序执行交通生成（Trip Generation）、交通分布（Trip Distribution）、方式划分（Mode Split，若涉及）、交通分配（Traffic Assignment，如用户均衡 UE）。
+
+结果导出：将分配后的路段流量表/转向流量表导出为标准 CSV（UTF-8/GBK 编码在 Python 侧显式指定读取），随后关闭视图/工作区。
+
+常见坑与规避：
+
+跨位宽与 COM 生命周期：64 位 Python 调用 32 位 tcw.exe 属于跨进程 COM 调用，每次调用尽量在独立短生命周期或受控会话中完成，避免长期悬挂未释放的 COM 视图/对象导致底层锁定文件。
+
+弹窗与模态阻塞：即便走 COM，GISDK 内部出错仍可能弹框，因此 ModalDialogWatchdog 与受控进程清理仍必须保留。
+
+超时与卡死：四阶段分配在较大网络上耗时较长，需按网络规模设置合理超时（如烟雾测试 30–60s，全量分配按需放宽），超时后走白名单终止 tcw.exe 并清理 %LOCALAPPDATA%\Temp\TransCAD\~* 临时残余。
+
+8. 无人值守 CI 下的进程/窗口治理建议
+
+如何区分“正常计算中”“等待模态确认”“进程已死锁”：
+
+正常计算中：tcw.exe 的 CPU 时间仍在增长、工作集/句柄数有变化，或目标输出目录/临时文件时间戳仍在更新，且未超过该步骤的合理超时阈值。
+
+等待模态确认：出现弹窗（不仅限于 #32770，还需留意 TransCAD 自身窗口类/子窗口中的确定/取消/是/否按钮或标题含 Error/Warning/确认等字样），且 CPU 占用归零、进度长时间无变化。
+
+进程已死锁/假死：CPU 占用长期为 0%（或单核占满死循环不推进）、无任何新文件/日志写入，且超过阈值。
+
+推荐超时分级与清理顺序：
+
+分级超时：编译/探测类（15–30 s） < 轻量导出/烟雾测试（60–90 s） < 四阶段分配计算（按算例规模设定，如 300–900 s）。
+
+清理顺序：先优雅关闭/释放 COM 会话 → 等待 2–3 s → 若仍存活或超时，调用白名单终止 tcw.exe（terminate_whitelisted_process("tcw.exe")） → 清理本次任务生成的临时目录与 %LOCALAPPDATA%\Temp\TransCAD\~* 残留 → 校验输出 CSV 完整性。
+
+可直接落地的修改建议
+
+驱动层（adapters\transcad_adapter\tcad_driver.py）：
+
+主流程优先走 com 通道；compile_gisdk_macro 复制种子时复制完整同族文件（.DBD + 关联段文件），避免“单文件假成功”。
+
+run_four_step_cli 仅作为显式调用的 CLI 备用方法，传入绝对路径，并在执行后同时检查 out_csv.exists() 与日志状态。
+
+宏层（adapters\transcad_adapter\macros\atsv_four_step.rsc）：
+
+删除 ShowMessage(...)，改为写入日志文件；通过遍历 GetDBLayers(input_dbd) 定位路段图层，避免硬编码 layers[2] 越界或选错图层；若走 CLI 模式，在清理资源后执行退出宏/函数。
+
+治理层（core\desktop_guard.py）：
+
+保留 tcw.exe 白名单与 finally 强制清理；在 ModalDialogWatchdog 除 #32770 外，补充对 tcw.exe 所属窗口/子对话框的检测与超时后的临时文件清理。
+
+Want me to write the updated GISDK macro and COM execution helper for your driver?
+是

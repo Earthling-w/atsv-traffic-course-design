@@ -1,0 +1,44 @@
+{
+  "project_id": "arterial_corridor_template",
+  "project_title": "4-Intersection Coordinated Arterial Signal Design & Evaluation",
+  "description": "Template for coordinated arterial corridor course designs (4+ intersections, offset optimization, Lead/Lag bandwidth, Partition Network strategies, OCTA CSPI & Synchro PI evaluation).",
+  "topology": {
+    "type": "arterial_corridor",
+    "spacings_m": [350.0, 450.0, 400.0]
+  },
+  "scenarios": [
+    {
+      "id": "A0_Unoptimized_Base",
+      "label": "Baseline (C=100s, One System)",
+      "export_arterial": true,
+      "partition_threshold": 0,
+      "overrides": {"cycle": 100, "offset": 0, "lead_lag": "lead_lead"}
+    },
+    {
+      "id": "A1_Cycle_Plus10s",
+      "label": "Cycle +10s (C=110s)",
+      "export_arterial": true,
+      "optimize_mode": "offsets",
+      "partition_threshold": 0,
+      "overrides": {"cycle": 110, "lead_lag": "lead_lead"}
+    },
+    {
+      "id": "A2_LeadLag_Optimized",
+      "label": "Lead-Lag + Network Opt",
+      "export_arterial": true,
+      "optimize_mode": "network",
+      "partition_threshold": 0,
+      "run_simtraffic": true,
+      "simtraffic_seeds": 3,
+      "overrides": {"cycle": 100, "lead_lag": "lead_lag"}
+    },
+    {
+      "id": "A3_Partition_Sometimes50",
+      "label": "Partition: Divide Sometimes (50)",
+      "export_arterial": true,
+      "optimize_mode": "network",
+      "partition_threshold": 50,
+      "overrides": {"cycle": 100, "lead_lag": "lead_lead"}
+    }
+  ]
+}

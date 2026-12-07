@@ -1,0 +1,346 @@
+{
+  "phase": "phase3-stage-c",
+  "models": [
+    {
+      "model": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+      "inpx_audit": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+        "sim_period_s": 600.0,
+        "num_runs": 3,
+        "eval_out_dir": "",
+        "bbox_span_x_m": 850.0,
+        "bbox_span_y_m": 250.0,
+        "student_bbox_ok": true,
+        "student_period_ok": true,
+        "eval_db_enabled": true,
+        "eval_flags": {
+          "nodeEval": true,
+          "vehNetPerfEval": false,
+          "vehTravTmEval": false,
+          "queueCounterEval": false
+        },
+        "compliant": true,
+        "issues": []
+      },
+      "patched_inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+      "patch": {
+        "skipped": "original_already_compliant",
+        "audit": {
+          "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+          "sim_period_s": 600.0,
+          "num_runs": 3,
+          "eval_out_dir": "",
+          "bbox_span_x_m": 850.0,
+          "bbox_span_y_m": 250.0,
+          "student_bbox_ok": true,
+          "student_period_ok": true,
+          "eval_db_enabled": true,
+          "eval_flags": {
+            "nodeEval": true,
+            "vehNetPerfEval": false,
+            "vehTravTmEval": false,
+            "queueCounterEval": false
+          },
+          "compliant": true,
+          "issues": []
+        }
+      },
+      "main_hwnd": 89984544,
+      "main_title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "open_model": {
+        "opened": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "dialog": 0
+          },
+          {
+            "attempt": 2,
+            "dialog": 1904348,
+            "edit": 4526122,
+            "clicked": true
+          }
+        ]
+      },
+      "modals_before_trigger": [
+        {
+          "hwnd": 89984544,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "PTV Vissim",
+            "Chrome Legacy Window",
+            "路网编辑器",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        }
+      ],
+      "trigger": {
+        "triggered": false,
+        "reason": "no_fresh_db_within_timeout",
+        "fresh_dbs": [],
+        "modals": [
+          {
+            "hwnd": 11800466,
+            "class": "WindowsForms10.tooltips_class32.app.0.116cb88_r43_ad1",
+            "title": "",
+            "child_texts": []
+          },
+          {
+            "hwnd": 4983318,
+            "class": "SysShadow",
+            "title": "",
+            "child_texts": []
+          },
+          {
+            "hwnd": 1050286,
+            "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+            "title": "",
+            "child_texts": [
+              "消息"
+            ]
+          },
+          {
+            "hwnd": 89984544,
+            "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+            "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+            "child_texts": [
+              "起始页",
+              "技术支持服务",
+              "最近使用的文件",
+              "版本发布说明",
+              "下载",
+              "有新的升级包 (PTV Vissim 26.00-11).",
+              "PTV Vissim",
+              "Chrome Legacy Window",
+              "路网编辑器",
+              "Bing 地图的用法",
+              "路网对象",
+              "层",
+              "背景",
+              "3D-信息牌",
+              "快速预览",
+              "鹰眼图",
+              "登录",
+              "fov = 45.0"
+            ]
+          }
+        ],
+        "dismissed_modals": [
+          {
+            "hwnd": 1050286,
+            "title": "",
+            "texts": [
+              "消息"
+            ],
+            "ok_hwnd": 0
+          }
+        ]
+      },
+      "modals_after_trigger": [
+        {
+          "hwnd": 1050286,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "",
+          "child_texts": [
+            "消息"
+          ]
+        },
+        {
+          "hwnd": 89984544,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "PTV Vissim",
+            "Chrome Legacy Window",
+            "路网编辑器",
+            "Bing 地图的用法",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        }
+      ],
+      "fresh_dbs": [],
+      "ok": false,
+      "launch_ts": 1796364648.1916196
+    },
+    {
+      "model": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+      "inpx_audit": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+        "sim_period_s": 600.0,
+        "num_runs": 3,
+        "eval_out_dir": "",
+        "bbox_span_x_m": 850.0,
+        "bbox_span_y_m": 250.0,
+        "student_bbox_ok": true,
+        "student_period_ok": true,
+        "eval_db_enabled": true,
+        "eval_flags": {
+          "nodeEval": true,
+          "vehNetPerfEval": false,
+          "vehTravTmEval": false,
+          "queueCounterEval": false
+        },
+        "compliant": true,
+        "issues": []
+      },
+      "patched_inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+      "patch": {
+        "skipped": "original_already_compliant",
+        "audit": {
+          "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+          "sim_period_s": 600.0,
+          "num_runs": 3,
+          "eval_out_dir": "",
+          "bbox_span_x_m": 850.0,
+          "bbox_span_y_m": 250.0,
+          "student_bbox_ok": true,
+          "student_period_ok": true,
+          "eval_db_enabled": true,
+          "eval_flags": {
+            "nodeEval": true,
+            "vehNetPerfEval": false,
+            "vehTravTmEval": false,
+            "queueCounterEval": false
+          },
+          "compliant": true,
+          "issues": []
+        }
+      },
+      "main_hwnd": 11143350,
+      "main_title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "open_model": {
+        "opened": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "dialog": 0
+          },
+          {
+            "attempt": 2,
+            "dialog": 276171590,
+            "edit": 6034126,
+            "clicked": true
+          }
+        ]
+      },
+      "modals_before_trigger": [
+        {
+          "hwnd": 29231672,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "读取文件",
+          "child_texts": [
+            "插入对象...",
+            "取消"
+          ]
+        },
+        {
+          "hwnd": 9832566,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "",
+          "child_texts": [
+            "Vissim 碰到了一些问题，需要重新启动。我们对于带来的不便深感抱歉.",
+            "你正在工作的数据可能要丢失。因此请以另外一个不同的文件名来保存数据.\nRestart Vissim and ensure that the saved data is complete. If not, use a complete copy of your data that was saved previously.",
+            "Please contact support.",
+            "Vissim has generated an error report that you can send to PTV to help us improve Vissim.\n\nClick on 'Report Error' to open the Vissim hotline form in the Internet including the error report generated by Vissim. Please complete the form by providing the missing data.\n请包含所有你出现问题之前进行过的步骤。此外，如果你能够提供INPX文件的话，将对我们帮助很大 (以及所有的相关文件).\n\n感谢你的合作.",
+            "报告错误",
+            "关闭"
+          ]
+        },
+        {
+          "hwnd": 11143350,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        }
+      ],
+      "trigger": {
+        "triggered": false,
+        "reason": "no_fresh_db_within_timeout",
+        "fresh_dbs": [],
+        "modals": [
+          {
+            "hwnd": 29231672,
+            "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+            "title": "读取文件",
+            "child_texts": [
+              "插入对象...",
+              "取消"
+            ]
+          },
+          {
+            "hwnd": 9832566,
+            "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+            "title": "",
+            "child_texts": [
+              "Vissim 碰到了一些问题，需要重新启动。我们对于带来的不便深感抱歉.",
+              "你正在工作的数据可能要丢失。因此请以另外一个不同的文件名来保存数据.\nRestart Vissim and ensure that the saved data is complete. If not, use a complete copy of your data that was saved previously.",
+              "Please contact support.",
+              "Vissim has generated an error report that you can send to PTV to help us improve Vissim.\n\nClick on 'Report Error' to open the Vissim hotline form in the Internet including the error report generated by Vissim. Please complete the form by providing the missing data.\n请包含所有你出现问题之前进行过的步骤。此外，如果你能够提供INPX文件的话，将对我们帮助很大 (以及所有的相关文件).\n\n感谢你的合作.",
+              "报告错误",
+              "关闭"
+            ]
+          },
+          {
+            "hwnd": 11143350,
+            "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+            "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+            "child_texts": [
+              "路网对象",
+              "层",
+              "背景",
+              "3D-信息牌",
+              "快速预览",
+              "鹰眼图",
+              "登录",
+              "fov = 45.0"
+            ]
+          }
+        ],
+        "dismissed_modals": []
+      },
+      "modals_after_trigger": [],
+      "fresh_dbs": [],
+      "ok": false,
+      "launch_ts": 1796364783.1615615
+    }
+  ],
+  "vissim_exe": "C:/path/to/software\\Traffic\\VISSIM\\Exe\\Vissim260.exe",
+  "ok_count": 0,
+  "total": 2
+}

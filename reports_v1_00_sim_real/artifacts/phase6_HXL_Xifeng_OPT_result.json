@@ -1,0 +1,564 @@
+{
+  "model": "HXL_Xifeng_OPT.inpx",
+  "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_OPT.inpx",
+  "tier1": {
+    "tier": "tier1_batch_cli",
+    "ok": false,
+    "reason": "timeout",
+    "outputs": {
+      "db": [],
+      "att": [],
+      "rsr": []
+    }
+  },
+  "tier1_modals": [
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Initializing license...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "读取设置...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Initialization of the rendering system for 3D visualization...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...dels\\Pedestrians\\Gen 2\\Man 21.u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...dels\\Pedestrians\\Gen 2\\Man 23.u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...Gen 2\\Woman 21 (fix textures).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...Gen 2\\Woman 22 (fix textures).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...Gen 2\\Woman 23 (fix textures).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...hicles\\Road\\Bike - Cycle Woman.fbx...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...es\\Road\\Car - Fiat 500 (2018).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...GV - Tractor Box Volvo FM 370.u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 9241616,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Das Einlesen von Modell F:\\...printer Panel Van L2H2 (2019).u3dm wurde erfolgreich abgeschlossen.",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 79629530,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 79629530,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 79629530,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 79629530,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "版本发布说明",
+        "下载",
+        "有新的升级包 (PTV Vissim 26.00-11).",
+        "路网编辑器",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 42275150,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "读取文件",
+      "child_texts": [
+        "运行..",
+        "取消"
+      ]
+    },
+    {
+      "hwnd": 79629530,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "版本发布说明",
+        "下载",
+        "有新的升级包 (PTV Vissim 26.00-11).",
+        "路网编辑器",
+        "Bing 地图的用法",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 5444422,
+      "class": "#32770",
+      "title": "初始化过滤器 Vissim",
+      "child_texts": [
+        "&显示",
+        "&忽略"
+      ]
+    },
+    {
+      "hwnd": 79629530,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "版本发布说明",
+        "下载",
+        "有新的升级包 (PTV Vissim 26.00-11).",
+        "Chrome Legacy Window",
+        "路网编辑器",
+        "Bing 地图的用法",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "fov = 45.0"
+      ]
+    }
+  ],
+  "tier2": {
+    "tier": "tier2_cli_quickmode",
+    "ok": false,
+    "outputs": {
+      "db": [],
+      "att": [],
+      "rsr": []
+    }
+  },
+  "tier2_modals": [
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Initializing license...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "读取设置...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Initialization of the rendering system for 3D visualization...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...dels\\Pedestrians\\Gen 2\\Man 23.u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...Gen 2\\Woman 21 (fix textures).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...ls\\Pedestrians\\Gen 2\\Woman 21.u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...ls\\Pedestrians\\Gen 2\\Woman 22.u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...ls\\Pedestrians\\Gen 2\\Woman 23.u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...oad\\Bus - C2 G 3-doors - front.fbx...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...Car - Mercedes C Class (2021).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Einlesen von Modell F:\\...kswagen Tiguan eHybrid (2022).u3dm...",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 40506014,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03)",
+      "child_texts": [
+        "Das Einlesen von Modell F:\\...printer Panel Van L2H2 (2019).u3dm wurde erfolgreich abgeschlossen.",
+        "版本 2026 (SP 03)"
+      ]
+    },
+    {
+      "hwnd": 192086570,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 192086570,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 192086570,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "版本发布说明",
+        "下载",
+        "有新的升级包 (PTV Vissim 26.00-11).",
+        "路网编辑器",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 25432532,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "读取文件",
+      "child_texts": [
+        "运行..",
+        "取消"
+      ]
+    },
+    {
+      "hwnd": 192086570,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "版本发布说明",
+        "下载",
+        "有新的升级包 (PTV Vissim 26.00-11).",
+        "路网编辑器",
+        "Bing 地图的用法",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "fov = 45.0"
+      ]
+    },
+    {
+      "hwnd": 82054948,
+      "class": "#32770",
+      "title": "初始化过滤器 Vissim",
+      "child_texts": [
+        "&显示",
+        "&忽略"
+      ]
+    },
+    {
+      "hwnd": 192086570,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "版本发布说明",
+        "下载",
+        "有新的升级包 (PTV Vissim 26.00-11).",
+        "路网编辑器",
+        "Bing 地图的用法",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "-2585426.7:661798.7"
+      ]
+    },
+    {
+      "hwnd": 9572060,
+      "class": "#32770",
+      "title": "另存为",
+      "child_texts": [
+        "命名空间树状控制项",
+        "命名空间树状控制项",
+        "导航窗格",
+        "ShellView",
+        "保存(&S)",
+        "取消",
+        "帮助(&H)",
+        "导航按钮",
+        "上区段",
+        "地址: <legacy-root>\\ytlj\\runs\\ytlj_student\\S6_8slices",
+        "地址区段"
+      ]
+    },
+    {
+      "hwnd": 192086570,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "版本发布说明",
+        "下载",
+        "有新的升级包 (PTV Vissim 26.00-11).",
+        "Chrome Legacy Window",
+        "路网编辑器",
+        "Bing 地图的用法",
+        "路网对象",
+        "层",
+        "背景",
+        "3D-信息牌",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "-2585426.7:661798.7"
+      ]
+    },
+    {
+      "hwnd": 192086570,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "起始页",
+        "技术支持服务",
+        "最近使用的文件",
+        "版本发布说明",
+        "下载",
+        "有新的升级包 (PTV Vissim 26.00-11).",
+        "路网编辑器",
+        "Bing 地图的用法",
+        "快速预览",
+        "鹰眼图",
+        "登录",
+        "-2585426.7:661798.7"
+      ]
+    },
+    {
+      "hwnd": 192086570,
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "child_texts": [
+        "路网编辑器",
+        "Bing 地图的用法",
+        "登录",
+        "-2585426.7:661798.7"
+      ]
+    }
+  ],
+  "ok": false
+}

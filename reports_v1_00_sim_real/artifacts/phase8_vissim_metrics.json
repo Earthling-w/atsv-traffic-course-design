@@ -1,0 +1,160 @@
+{
+  "source_dir": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b",
+  "figure": "<repo-root>\\reports_v1_00_sim_real\\figures\\fig_vissim_base_vs_opt_300dpi.png",
+  "figure_px": [
+    3960,
+    1500
+  ],
+  "figure_dpi": [
+    299.9994,
+    299.9994
+  ],
+  "summary": {
+    "BASE": {
+      "label": "Base case",
+      "runs": 3,
+      "avg_speed_kmh": 36.32466004016904,
+      "sum_delay_veh_s": 4066.9151794301165,
+      "delay_per_km_veh_h": 0.008819698464325006,
+      "max_queue_veh": 7.135391112006725,
+      "avg_queue_veh": 0.6122318324945252,
+      "sum_travel_time_s": 12715.86646268087
+    },
+    "OPT": {
+      "label": "Optimized case",
+      "runs": 3,
+      "avg_speed_kmh": 41.27529857795042,
+      "sum_delay_veh_s": 2207.227361886865,
+      "delay_per_km_veh_h": 0.0055405519225746325,
+      "max_queue_veh": 7.048197360041935,
+      "avg_queue_veh": 0.33558835844437024,
+      "sum_travel_time_s": 9690.664012936848
+    }
+  },
+  "delta": {
+    "speed_gain_pct": 13.628864061788315,
+    "delay_reduction_pct": 45.72723392288314,
+    "delay_per_km_reduction_pct": 37.179803312032334,
+    "avg_queue_reduction_pct": 45.186065043853915
+  },
+  "runs": {
+    "BASE": [
+      {
+        "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_BASE.results\\1.db",
+        "size_bytes": 315392,
+        "sum_distance_m": 126279.18957055436,
+        "sum_travel_time_s": 12977.382520710602,
+        "sum_delay_veh_s": 4488.23074847056,
+        "avg_speed_kmh": 35.03056812330927,
+        "delay_per_km_veh_h": 0.00987281251727922,
+        "max_queue_veh": 7.23821346477537,
+        "avg_queue_veh": 0.6799799019341725,
+        "eval_link_lanes": 1332,
+        "simulation_run": {
+          "no": 1,
+          "timestamp": "2026-12-05 09:43:44",
+          "rand_seed": 42,
+          "sim_period_s": 600,
+          "vissim_version": "2026.00-03 [301061]"
+        }
+      },
+      {
+        "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_BASE.results\\2.db",
+        "size_bytes": 315392,
+        "sum_distance_m": 133191.85418917704,
+        "sum_travel_time_s": 12839.068022154894,
+        "sum_delay_veh_s": 3865.254423535736,
+        "avg_speed_kmh": 37.346221256374356,
+        "delay_per_km_veh_h": 0.008061167034963674,
+        "max_queue_veh": 7.072147088531679,
+        "avg_queue_veh": 0.5737877062951771,
+        "eval_link_lanes": 1332,
+        "simulation_run": {
+          "no": 2,
+          "timestamp": "2026-12-05 09:43:45",
+          "rand_seed": 43,
+          "sim_period_s": 600,
+          "vissim_version": "2026.00-03 [301061]"
+        }
+      },
+      {
+        "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_BASE.results\\3.db",
+        "size_bytes": 311296,
+        "sum_distance_m": 125357.05731678673,
+        "sum_travel_time_s": 12331.148845177111,
+        "sum_delay_veh_s": 3847.260366284054,
+        "avg_speed_kmh": 36.5971907408235,
+        "delay_per_km_veh_h": 0.008525115840732128,
+        "max_queue_veh": 7.095812782713125,
+        "avg_queue_veh": 0.582927889254226,
+        "eval_link_lanes": 1332,
+        "simulation_run": {
+          "no": 3,
+          "timestamp": "2026-12-05 09:43:47",
+          "rand_seed": 44,
+          "sim_period_s": 600,
+          "vissim_version": "2026.00-03 [301061]"
+        }
+      }
+    ],
+    "OPT": [
+      {
+        "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_OPT.results\\1.db",
+        "size_bytes": 311296,
+        "sum_distance_m": 112950.95836122154,
+        "sum_travel_time_s": 9709.710927850721,
+        "sum_delay_veh_s": 2115.6324635406395,
+        "avg_speed_kmh": 41.8780181121628,
+        "delay_per_km_veh_h": 0.0052029278267603065,
+        "max_queue_veh": 6.959494543293445,
+        "avg_queue_veh": 0.32215150132256115,
+        "eval_link_lanes": 1332,
+        "simulation_run": {
+          "no": 1,
+          "timestamp": "2026-12-05 09:44:45",
+          "rand_seed": 42,
+          "sim_period_s": 600,
+          "vissim_version": "2026.00-03 [301061]"
+        }
+      },
+      {
+        "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_OPT.results\\2.db",
+        "size_bytes": 311296,
+        "sum_distance_m": 113449.32201531074,
+        "sum_travel_time_s": 9596.144404872617,
+        "sum_delay_veh_s": 1954.8093685665935,
+        "avg_speed_kmh": 42.56058913074893,
+        "delay_per_km_veh_h": 0.004786300990907002,
+        "max_queue_veh": 7.201266760635519,
+        "avg_queue_veh": 0.29769296235697607,
+        "eval_link_lanes": 1332,
+        "simulation_run": {
+          "no": 2,
+          "timestamp": "2026-12-05 09:44:47",
+          "rand_seed": 43,
+          "sim_period_s": 600,
+          "vissim_version": "2026.00-03 [301061]"
+        }
+      },
+      {
+        "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_OPT.results\\3.db",
+        "size_bytes": 311296,
+        "sum_distance_m": 106850.45663461406,
+        "sum_travel_time_s": 9766.136706087203,
+        "sum_delay_veh_s": 2551.240253553362,
+        "avg_speed_kmh": 39.38728849093954,
+        "delay_per_km_veh_h": 0.00663242695005659,
+        "max_queue_veh": 6.9838307761968395,
+        "avg_queue_veh": 0.38692061165357355,
+        "eval_link_lanes": 1332,
+        "simulation_run": {
+          "no": 3,
+          "timestamp": "2026-12-05 09:44:48",
+          "rand_seed": 44,
+          "sim_period_s": 600,
+          "vissim_version": "2026.00-03 [301061]"
+        }
+      }
+    ]
+  }
+}

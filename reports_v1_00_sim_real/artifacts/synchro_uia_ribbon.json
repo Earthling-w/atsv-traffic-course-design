@@ -1,0 +1,33 @@
+{
+  "total": 33,
+  "key_controls": [
+    {
+      "depth": 2,
+      "type": "PaneControl",
+      "name": "pnlNodeIntersection",
+      "class": "TPanel",
+      "rect": "(814,167,1279,192)[465x25]"
+    },
+    {
+      "depth": 3,
+      "type": "PaneControl",
+      "name": "No Intersection Selected",
+      "class": "TPanel",
+      "rect": "(847,168,1278,191)[431x23]"
+    },
+    {
+      "depth": 4,
+      "type": "PaneControl",
+      "name": "HCM 6th Edition",
+      "class": "TdxRibbonGroupBarControl",
+      "rect": "(732,64,907,164)[175x100]"
+    },
+    {
+      "depth": 4,
+      "type": "PaneControl",
+      "name": "HCM 2010",
+      "class": "TdxRibbonGroupBarControl",
+      "rect": "(907,64,1079,164)[172x100]"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "project_id": "demo_corridor_2026",
+  "title_zh": "某城市核心片区交通规划与重点交叉口改造仿真评价报告",
+  "title_en": "Urban Corridor Traffic Planning and Key Intersection Improvement Simulation Report",
+  "crs_epsg": 4547,
+  "crs_name": "CGCS2000_3_Degree_GK_CM_114E",
+  "scenarios": [
+    {
+      "scenario_id": "BASE",
+      "label_zh": "现状基准方案",
+      "label_en": "Baseline Scenario",
+      "cycle_sec": 120
+    },
+    {
+      "scenario_id": "OPT",
+      "label_zh": "绿波优化与渠化改造方案",
+      "label_en": "Coordinated Signal & Geometry Optimization",
+      "cycle_sec": 100
+    }
+  ],
+  "inputs": {
+    "gis_shp_dir": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls_Shapefiles",
+    "tcad_dbd": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.dbd",
+    "synchro_base_utdf": "<legacy-root>\\Synchro\\raw_utdf\\exp1_base_fixed.csv",
+    "vissim_base_inpx": "<legacy-root>\\VISSIM\\experiments\\Exp1\\models\\Exp1_Base.inpx"
+  },
+  "simulation": {
+    "vissim_period_sec": 600,
+    "vissim_seeds": [42, 43, 44, 45, 46],
+    "geh_pass_ratio_min": 0.85,
+    "geh_threshold": 5.0
+  },
+  "reporting": {
+    "language": "bilingual",
+    "table_style": "white_three_line",
+    "export_docx": true,
+    "export_latex": true,
+    "max_docx_mb": 4.4
+  }
+}

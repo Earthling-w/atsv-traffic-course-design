@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "issues": [],
+  "body_words": 4296,
+  "size_mb": 1.927,
+  "font": "Times New Roman",
+  "font_size_pt": 12.0,
+  "line_spacing": 1.25,
+  "table_count": 5,
+  "figure_count": 13,
+  "figure_widths_in": [
+    5.8,
+    5.8,
+    5.8,
+    5.8,
+    5.8,
+    5.8,
+    5.8,
+    5.8,
+    5.8,
+    5.8,
+    5.8,
+    5.8,
+    5.8
+  ],
+  "mer_count": 0,
+  "hst_count": 0,
+  "paragraph_count": 66,
+  "section_4_2_first_para": "Microscopic verification of the optimized corridor was carried out in PTV VISSIM 2026 (SP 03) Student Edition under strictly equal demand: the 24 vehicle-input volumes of the optim",
+  "caption": "Figure 4.2. PTV VISSIM 2026 Student comparison of BASE and OPT under equal demand (3,600 veh/h in both cases) over 600 s with three replications per case, read from the native .db archives: (a) network average speed; (b) total vehicle delay per replication; (c) mean queue length per queue counter (QLEN, m)."
+}

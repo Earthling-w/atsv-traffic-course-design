@@ -1,0 +1,23 @@
+{
+  "destination": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b",
+  "models": [
+    {
+      "model": "HXL_Xifeng_BASE.inpx",
+      "fixed_connectors": 48,
+      "db_output_disabled": 1,
+      "skipped": [],
+      "changed_lines": 193,
+      "non_objectref_changed_lines": [],
+      "out": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_BASE.inpx"
+    },
+    {
+      "model": "HXL_Xifeng_OPT.inpx",
+      "fixed_connectors": 48,
+      "db_output_disabled": 1,
+      "skipped": [],
+      "changed_lines": 289,
+      "non_objectref_changed_lines": [],
+      "out": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_OPT.inpx"
+    }
+  ]
+}

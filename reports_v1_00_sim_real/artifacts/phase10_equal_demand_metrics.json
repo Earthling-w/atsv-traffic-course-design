@@ -1,0 +1,510 @@
+{
+  "equal_demand_verified": true,
+  "aggregation": "ARG_VEHICLECLASS='ALL'",
+  "queue_unit": "m",
+  "base_runs": [
+    {
+      "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.results\\1.db",
+      "tables": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "STOPDELAY",
+            "STOPS",
+            "VEHDELAY",
+            "VEHS",
+            "PERSDELAY",
+            "PERS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "VEHS",
+            "PERS",
+            "VEHDELAY",
+            "PERSDELAY",
+            "STOPDELAY",
+            "STOPS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        }
+      ],
+      "has_node_eval": false,
+      "all_class_filter_applied": true,
+      "avg_speed_kmh": 35.0306,
+      "total_delay_veh_s": 2244.115,
+      "delay_per_km_veh_s": 35.5421,
+      "distance_km": 63.14,
+      "travel_time_s": 6488.691,
+      "avg_queue_m": 0.68,
+      "max_queue_m": 7.2382,
+      "qstops_mean": 0.8056,
+      "queue_unit": "m",
+      "network_delay_veh_s": 2247.254,
+      "network_speed_kmh": 35.1395,
+      "network_mean_veh_delay_s": 4.5676,
+      "network_stops_avg": 0.0589,
+      "vehicles_arrived": 478,
+      "vehicles_active_end": 14,
+      "tables_requested": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeInterval",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        }
+      ],
+      "link_network_delay_rel_diff": 0.0014
+    },
+    {
+      "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.results\\2.db",
+      "tables": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "STOPDELAY",
+            "STOPS",
+            "VEHDELAY",
+            "VEHS",
+            "PERSDELAY",
+            "PERS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "VEHS",
+            "PERS",
+            "VEHDELAY",
+            "PERSDELAY",
+            "STOPDELAY",
+            "STOPS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        }
+      ],
+      "has_node_eval": false,
+      "all_class_filter_applied": true,
+      "avg_speed_kmh": 37.3462,
+      "total_delay_veh_s": 1932.627,
+      "delay_per_km_veh_s": 29.0202,
+      "distance_km": 66.596,
+      "travel_time_s": 6419.534,
+      "avg_queue_m": 0.5738,
+      "max_queue_m": 7.0721,
+      "qstops_mean": 0.8333,
+      "queue_unit": "m",
+      "network_delay_veh_s": 1935.59,
+      "network_speed_kmh": 37.4469,
+      "network_mean_veh_delay_s": 3.708,
+      "network_stops_avg": 0.0575,
+      "vehicles_arrived": 504,
+      "vehicles_active_end": 18,
+      "tables_requested": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeInterval",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        }
+      ],
+      "link_network_delay_rel_diff": 0.00153
+    },
+    {
+      "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.results\\3.db",
+      "tables": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "STOPDELAY",
+            "STOPS",
+            "VEHDELAY",
+            "VEHS",
+            "PERSDELAY",
+            "PERS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "VEHS",
+            "PERS",
+            "VEHDELAY",
+            "PERSDELAY",
+            "STOPDELAY",
+            "STOPS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        }
+      ],
+      "has_node_eval": false,
+      "all_class_filter_applied": true,
+      "avg_speed_kmh": 36.5972,
+      "total_delay_veh_s": 1923.63,
+      "delay_per_km_veh_s": 30.6904,
+      "distance_km": 62.679,
+      "travel_time_s": 6165.574,
+      "avg_queue_m": 0.5829,
+      "max_queue_m": 7.0958,
+      "qstops_mean": 0.75,
+      "queue_unit": "m",
+      "network_delay_veh_s": 1926.505,
+      "network_speed_kmh": 36.6978,
+      "network_mean_veh_delay_s": 3.8607,
+      "network_stops_avg": 0.0541,
+      "vehicles_arrived": 481,
+      "vehicles_active_end": 18,
+      "tables_requested": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeInterval",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        }
+      ],
+      "link_network_delay_rel_diff": 0.00149
+    }
+  ],
+  "opt_runs": [
+    {
+      "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.results\\1.db",
+      "tables": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "STOPDELAY",
+            "STOPS",
+            "VEHDELAY",
+            "VEHS",
+            "PERSDELAY",
+            "PERS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "VEHS",
+            "PERS",
+            "VEHDELAY",
+            "PERSDELAY",
+            "STOPDELAY",
+            "STOPS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        }
+      ],
+      "has_node_eval": false,
+      "all_class_filter_applied": true,
+      "avg_speed_kmh": 42.5908,
+      "total_delay_veh_s": 1096.641,
+      "delay_per_km_veh_s": 17.3734,
+      "distance_km": 63.122,
+      "travel_time_s": 5335.387,
+      "avg_queue_m": 0.3398,
+      "max_queue_m": 6.9163,
+      "qstops_mean": 0.4444,
+      "queue_unit": "m",
+      "network_delay_veh_s": 1098.324,
+      "network_speed_kmh": 42.6677,
+      "network_mean_veh_delay_s": 2.2461,
+      "network_stops_avg": 0.0327,
+      "vehicles_arrived": 478,
+      "vehicles_active_end": 11,
+      "tables_requested": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeInterval",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        }
+      ],
+      "link_network_delay_rel_diff": 0.00153
+    },
+    {
+      "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.results\\2.db",
+      "tables": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "STOPDELAY",
+            "STOPS",
+            "VEHDELAY",
+            "VEHS",
+            "PERSDELAY",
+            "PERS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "VEHS",
+            "PERS",
+            "VEHDELAY",
+            "PERSDELAY",
+            "STOPDELAY",
+            "STOPS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        }
+      ],
+      "has_node_eval": false,
+      "all_class_filter_applied": true,
+      "avg_speed_kmh": 40.1869,
+      "total_delay_veh_s": 1483.656,
+      "delay_per_km_veh_s": 22.2787,
+      "distance_km": 66.595,
+      "travel_time_s": 5965.689,
+      "avg_queue_m": 0.4504,
+      "max_queue_m": 7.287,
+      "qstops_mean": 0.6389,
+      "queue_unit": "m",
+      "network_delay_veh_s": 1485.727,
+      "network_speed_kmh": 40.2796,
+      "network_mean_veh_delay_s": 2.8627,
+      "network_stops_avg": 0.0443,
+      "vehicles_arrived": 505,
+      "vehicles_active_end": 14,
+      "tables_requested": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeInterval",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        }
+      ],
+      "link_network_delay_rel_diff": 0.0014
+    },
+    {
+      "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.results\\3.db",
+      "tables": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "STOPDELAY",
+            "STOPS",
+            "VEHDELAY",
+            "VEHS",
+            "PERSDELAY",
+            "PERS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "ARG_VEHICLECLASS",
+            "OBJECT_ID",
+            "VEHS",
+            "PERS",
+            "VEHDELAY",
+            "PERSDELAY",
+            "STOPDELAY",
+            "STOPS"
+          ],
+          "rows": 0,
+          "nodes": 0,
+          "delay_column": "VEHDELAY"
+        }
+      ],
+      "has_node_eval": false,
+      "all_class_filter_applied": true,
+      "avg_speed_kmh": 40.594,
+      "total_delay_veh_s": 1321.753,
+      "delay_per_km_veh_s": 21.08,
+      "distance_km": 62.702,
+      "travel_time_s": 5560.575,
+      "avg_queue_m": 0.4114,
+      "max_queue_m": 7.1453,
+      "qstops_mean": 0.5,
+      "queue_unit": "m",
+      "network_delay_veh_s": 1323.716,
+      "network_speed_kmh": 40.6803,
+      "network_mean_veh_delay_s": 2.685,
+      "network_stops_avg": 0.0365,
+      "vehicles_arrived": 484,
+      "vehicles_active_end": 9,
+      "tables_requested": [
+        {
+          "table": "DELAYMEASUREMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeInterval",
+          "rows": 0
+        },
+        {
+          "table": "MOVEMENT_EvaluationTimeIntervalClass",
+          "rows": 0
+        }
+      ],
+      "link_network_delay_rel_diff": 0.00149
+    }
+  ],
+  "summary": {
+    "avg_speed_kmh": {
+      "base": 36.32,
+      "opt": 41.12,
+      "change_pct": 13.21
+    },
+    "total_delay_veh_s": {
+      "base": 2033.46,
+      "opt": 1300.68,
+      "change_pct": 36.04
+    },
+    "delay_per_km_veh_s": {
+      "base": 31.75,
+      "opt": 20.24,
+      "change_pct": 36.24
+    },
+    "avg_queue_m": {
+      "base": 0.61,
+      "opt": 0.4,
+      "change_pct": 34.58
+    },
+    "qstops_mean": {
+      "base": 0.7963,
+      "opt": 0.5278,
+      "change_pct": 33.72
+    },
+    "max_queue_m": {
+      "base": 7.1354,
+      "opt": 7.1162,
+      "change_pct": 0.27
+    },
+    "network_mean_veh_delay_s": {
+      "base": 4.0454,
+      "opt": 2.5979,
+      "change_pct": -35.78
+    },
+    "node_avg_veh_delay_s": {
+      "base": null,
+      "opt": null,
+      "change_pct": null
+    }
+  },
+  "node_level_available": false,
+  "link_network_max_rel_diff": 0.00153,
+  "physical_gate_passed": true,
+  "run_log": {
+    "ok_count": 2,
+    "total": 2,
+    "error_files": [],
+    "elapsed_s": 112.2
+  },
+  "dbs": {
+    "base": [
+      "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.results\\1.db",
+      "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.results\\2.db",
+      "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.results\\3.db"
+    ],
+    "opt": [
+      "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.results\\1.db",
+      "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.results\\2.db",
+      "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.results\\3.db"
+    ]
+  },
+  "figure": {
+    "path": "<repo-root>\\reports_v1_00_sim_real\\figures\\fig_vissim_base_vs_opt_300dpi.png",
+    "px": [
+      3060,
+      1260
+    ],
+    "dpi": [
+      300.0,
+      300.0
+    ],
+    "archived_previous": "<repo-root>\\reports_v1_00_sim_real\\figures\\archive_phase9\\fig_vissim_base_vs_opt_300dpi_phase9.png"
+  }
+}

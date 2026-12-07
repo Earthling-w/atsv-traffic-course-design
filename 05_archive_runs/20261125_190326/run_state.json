@@ -1,0 +1,251 @@
+{
+  "run_id": "20261125_190326",
+  "created_at": "2026-11-25T19:03:26",
+  "status": "COMPLETED",
+  "stages": {
+    "S0_INIT_MANIFEST": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "output": {
+        "project_id": "demo_corridor_2026",
+        "mode": "smoke_live",
+        "transcad_channel": "com"
+      },
+      "error": null,
+      "elapsed_sec": 0.0
+    },
+    "S1_ARCMAP_BASE": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "output": {
+        "engine": "pure_py3_fast",
+        "shp_dir": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls_Shapefiles",
+        "layer_count": 2,
+        "layers": [
+          {
+            "name": "SiouxFalls_Links.shp",
+            "shape_type": "Polyline",
+            "feature_count": 76,
+            "crs_name": "Unknown",
+            "fields": [
+              "ID",
+              "From_Node",
+              "To_Node",
+              "Dir",
+              "Capacity",
+              "Length",
+              "Time",
+              "Alpha",
+              "Beta"
+            ],
+            "dbf_10char_ok": true,
+            "long_fields": []
+          },
+          {
+            "name": "SiouxFalls_Nodes.shp",
+            "shape_type": "Point",
+            "feature_count": 24,
+            "crs_name": "Unknown",
+            "fields": [
+              "ID"
+            ],
+            "dbf_10char_ok": true,
+            "long_fields": []
+          }
+        ],
+        "filename_scan": {
+          "exists": true,
+          "root": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls_Shapefiles",
+          "total": 8,
+          "corrupted_count": 0,
+          "corrupted": [],
+          "clean_count": 8
+        }
+      },
+      "error": null,
+      "elapsed_sec": 0.0
+    },
+    "S2_TRANSCAD_4STEP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "output": {
+        "channel": "com",
+        "com_export": {
+          "status": "ok",
+          "channel": "com",
+          "elapsed_sec": 10.32,
+          "out_csv": "05_archive_runs\\20261125_190326\\staging\\tcad_links.csv",
+          "integrity": {
+            "data_integrity_ok": true,
+            "rows": 76,
+            "columns": 10,
+            "garbage_hits": 0
+          },
+          "watchdog_events": [],
+          "temp_cleaned": 6
+        },
+        "turning_rows": [
+          {
+            "INTID": 101,
+            "NBL": 145,
+            "NBT": 620,
+            "NBR": 110,
+            "SBL": 130,
+            "SBT": 590,
+            "SBR": 95,
+            "EBL": 180,
+            "EBT": 740,
+            "EBR": 120,
+            "WBL": 165,
+            "WBT": 710,
+            "WBR": 105
+          },
+          {
+            "INTID": 102,
+            "NBL": 120,
+            "NBT": 580,
+            "NBR": 90,
+            "SBL": 115,
+            "SBT": 560,
+            "SBR": 85,
+            "EBL": 160,
+            "EBT": 700,
+            "EBR": 110,
+            "WBL": 150,
+            "WBT": 680,
+            "WBR": 95
+          }
+        ]
+      },
+      "error": null,
+      "elapsed_sec": 10.32
+    },
+    "S3_SYNCHRO_UTDF": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "output": {
+        "utdf_csv": "05_archive_runs\\20261125_190326\\staging\\utdf_volume.csv",
+        "signal_plans": [
+          {
+            "INTID": 101,
+            "cycle_sec": 100,
+            "offset_sec": 0,
+            "splits": [
+              28,
+              32,
+              22,
+              18
+            ]
+          },
+          {
+            "INTID": 102,
+            "cycle_sec": 100,
+            "offset_sec": 24,
+            "splits": [
+              26,
+              34,
+              22,
+              18
+            ]
+          }
+        ]
+      },
+      "error": null,
+      "elapsed_sec": 0.0
+    },
+    "S4_VISSIM_ZERO_COM": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "output": {
+        "neutral_json": "05_archive_runs\\20261125_190326\\staging\\vissim_neutral.json",
+        "geh": {
+          "total_links": 4,
+          "passed_links": 4,
+          "pass_ratio": 1.0,
+          "threshold": 5.0,
+          "meets_85pct_standard": true,
+          "details": [
+            {
+              "link_id": "L101",
+              "tcad_vol": 1420.0,
+              "vissim_vol": 1395.0,
+              "geh": 0.666,
+              "pass": true
+            },
+            {
+              "link_id": "L102",
+              "tcad_vol": 1280.0,
+              "vissim_vol": 1310.0,
+              "geh": 0.834,
+              "pass": true
+            },
+            {
+              "link_id": "L103",
+              "tcad_vol": 960.0,
+              "vissim_vol": 940.0,
+              "geh": 0.649,
+              "pass": true
+            },
+            {
+              "link_id": "L104",
+              "tcad_vol": 1150.0,
+              "vissim_vol": 1125.0,
+              "geh": 0.741,
+              "pass": true
+            }
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_sec": 0.0
+    },
+    "S5_ARCMAP_THEMATIC": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "output": {
+        "join_csv": "05_archive_runs\\20261125_190326\\staging\\arcmap_kpi_join.csv",
+        "kpi_rows": [
+          {
+            "LINK_ID": "L101",
+            "DELAY_S": 31.4,
+            "QUEUE_M": 42.5,
+            "VOL_VPH": 1395,
+            "VC_RATIO": 0.74,
+            "LOS_GRADE": "C"
+          },
+          {
+            "LINK_ID": "L102",
+            "DELAY_S": 27.8,
+            "QUEUE_M": 36.2,
+            "VOL_VPH": 1310,
+            "VC_RATIO": 0.69,
+            "LOS_GRADE": "C"
+          }
+        ]
+      },
+      "error": null,
+      "elapsed_sec": 0.0
+    },
+    "S6_REPORT_ARCHIVE": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "output": {
+        "docx": {
+          "out_docx": "06_reports_output\\20261125_190326\\demo_corridor_2026_Report.docx",
+          "size_mb": 0.209,
+          "under_limit": true,
+          "compression_tier": {
+            "max_width_px": 1800,
+            "jpeg_quality": 92
+          }
+        },
+        "latex": "06_reports_output\\20261125_190326\\demo_corridor_2026_Tables.tex",
+        "run_state": "05_archive_runs\\20261125_190326\\run_state.json"
+      },
+      "error": null,
+      "elapsed_sec": 0.35
+    }
+  },
+  "heal_log": [],
+  "completed_at": "2026-11-25T19:03:37"
+}

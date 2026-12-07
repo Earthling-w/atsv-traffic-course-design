@@ -1,0 +1,28 @@
+{
+  "ok": false,
+  "work_inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8\\HXL_Xifeng_BASE.inpx",
+  "saved_inpx_once": false,
+  "filter_shown_once": true,
+  "revealed_filter_texts": [
+    "&显示",
+    "&忽略"
+  ],
+  "events": [
+    {
+      "title": "初始化过滤器 Vissim",
+      "action": "clicked_show_to_reveal_filter"
+    },
+    {
+      "action": "sent_ctrl_q_and_f5"
+    }
+  ],
+  "outputs": {
+    "db": [],
+    "att": [],
+    "rsr": [],
+    "kna": [],
+    "npe": [],
+    "fzp": [],
+    "err": []
+  }
+}

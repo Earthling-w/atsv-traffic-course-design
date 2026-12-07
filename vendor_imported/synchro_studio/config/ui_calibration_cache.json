@@ -1,0 +1,29 @@
+{
+  "1280x1392@dpi1.00": {
+    "synchro_ribbon_tabs/Transfer": {
+      "rx": 0.18153,
+      "ry": 0.03738,
+      "matched": "Transfer"
+    },
+    "synchro_ribbon_tabs/Optimize": {
+      "rx": 0.24257,
+      "ry": 0.03738,
+      "matched": "Optimize"
+    },
+    "synchro_ribbon_actions/Optimize_Splits": {
+      "rx": 0.02191,
+      "ry": 0.08483,
+      "matched": "Splits"
+    },
+    "synchro_ribbon_tabs/Reports": {
+      "rx": 0.30203,
+      "ry": 0.03738,
+      "matched": "Reports"
+    },
+    "synchro_ribbon_actions/Report_Intersection": {
+      "rx": 0.03599,
+      "ry": 0.08411,
+      "matched": "Intersection"
+    }
+  }
+}

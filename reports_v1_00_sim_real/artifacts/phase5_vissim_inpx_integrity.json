@@ -1,0 +1,58 @@
+{
+  "models": [
+    {
+      "source": "HXL_Xifeng_BASE.inpx",
+      "pre_audit": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+        "link_count": 120,
+        "signal_controller_count": 3,
+        "duplicate_link_ids": [],
+        "broken_references": [],
+        "has_companion_layx": false,
+        "integrity_ok": true
+      },
+      "repair": {
+        "source_inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+        "clean_inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase5_clean\\HXL_Xifeng_BASE_clean.inpx",
+        "removed_items": [],
+        "layx_stripped": true,
+        "post_audit": {
+          "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase5_clean\\HXL_Xifeng_BASE_clean.inpx",
+          "link_count": 120,
+          "signal_controller_count": 3,
+          "duplicate_link_ids": [],
+          "broken_references": [],
+          "has_companion_layx": false,
+          "integrity_ok": true
+        }
+      }
+    },
+    {
+      "source": "HXL_Xifeng_OPT.inpx",
+      "pre_audit": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+        "link_count": 120,
+        "signal_controller_count": 3,
+        "duplicate_link_ids": [],
+        "broken_references": [],
+        "has_companion_layx": false,
+        "integrity_ok": true
+      },
+      "repair": {
+        "source_inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+        "clean_inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase5_clean\\HXL_Xifeng_OPT_clean.inpx",
+        "removed_items": [],
+        "layx_stripped": true,
+        "post_audit": {
+          "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase5_clean\\HXL_Xifeng_OPT_clean.inpx",
+          "link_count": 120,
+          "signal_controller_count": 3,
+          "duplicate_link_ids": [],
+          "broken_references": [],
+          "has_companion_layx": false,
+          "integrity_ok": true
+        }
+      }
+    }
+  ]
+}

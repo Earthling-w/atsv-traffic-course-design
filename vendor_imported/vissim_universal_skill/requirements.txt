@@ -1,0 +1,9 @@
+# 运行环境：Windows 10/11 + Python 3.8+（推荐 3.10+），全部依赖均支持离线安装
+# 注意：本套件禁止引入任何第三方全局键鼠钩子库，键鼠与窗口操作全部由标准库 ctypes 完成
+python-docx>=0.8.11
+matplotlib>=3.5.0
+Pillow>=9.0.0
+
+# 外部可选组件（非 pip 依赖，需单独离线安装）：
+#   Tesseract OCR 5.x —— 用于第 2 层 OCR 动态定位；未安装时自动退化为 Win32 控件树 + 归一化比例
+#   建议路径：C:\Program Files\Tesseract-OCR\tesseract.exe（config.tesseract_exe 留空即自动探测）

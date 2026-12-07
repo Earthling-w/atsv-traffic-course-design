@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "channel": "web_fallback",
+  "run_id": "20261125_201158",
+  "doc_sha256": "436fec62bd6e440607e95ce017ab3eaa8c7d78c5b7b56cc1d21c82d7d4791900",
+  "prompt_chars": 17412,
+  "reply_chars": 3411,
+  "elapsed_sec": 22.3,
+  "url": "https://gemini.google.com/app/8b8a8618705bbac7"
+}

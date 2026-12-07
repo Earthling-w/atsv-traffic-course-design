@@ -1,0 +1,71 @@
+{
+  "phase": "v1.00-sim-real",
+  "step": 2,
+  "boot": {
+    "screenshot": "<repo-root>\\sandbox_tests\\vissim_boot_diag.png",
+    "model": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+    "elapsed_sec": 5.44,
+    "pid": 552336
+  },
+  "runs": [
+    {
+      "model": "HXL_Xifeng_BASE.inpx",
+      "start_epoch": 1796291153.1015775,
+      "ok": false,
+      "run": {
+        "schema_version": "vissim-run-manifest/1.0",
+        "run_id": "HXL_Xifeng_BASE_20261203T094553Z_ad0dd62e",
+        "status": "FAILED",
+        "ok": false,
+        "model_path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+        "model_sha256": "ad0dd62e3eee5a42fa0175e2a75c4243072dda73faaa7583e059b5c5d72eb8df",
+        "results_dir": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.results",
+        "archived_prev_results": null,
+        "expected_runs": 3,
+        "actual_runs": 0,
+        "elapsed_sec": 516.17,
+        "db_files": [],
+        "warnings": [],
+        "errors": [
+          "Expected exactly 3 .db files in isolated runset, found 0.",
+          "Timed out after 250s waiting for 3 stable .db files."
+        ],
+        "sealed_at_utc": "20261203T095429Z",
+        "manifest_path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\runs\\HXL_Xifeng_BASE_20261203T094553Z_ad0dd62e\\run_manifest.json"
+      },
+      "db_paths": [],
+      "fresh_db_paths": [],
+      "elapsed_sec": 516.23
+    },
+    {
+      "model": "HXL_Xifeng_OPT.inpx",
+      "start_epoch": 1796291669.3630288,
+      "ok": false,
+      "run": {
+        "schema_version": "vissim-run-manifest/1.0",
+        "run_id": "HXL_Xifeng_OPT_20261203T095429Z_da0a0eec",
+        "status": "FAILED",
+        "ok": false,
+        "model_path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+        "model_sha256": "da0a0eec43d2cb1f9e087204211c42ab0bdb97434b92143eb6fce0b309e7a6ff",
+        "results_dir": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.results",
+        "archived_prev_results": null,
+        "expected_runs": 3,
+        "actual_runs": 0,
+        "elapsed_sec": 512.48,
+        "db_files": [],
+        "warnings": [],
+        "errors": [
+          "Expected exactly 3 .db files in isolated runset, found 0.",
+          "Timed out after 250s waiting for 3 stable .db files."
+        ],
+        "sealed_at_utc": "20261203T100301Z",
+        "manifest_path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\runs\\HXL_Xifeng_OPT_20261203T095429Z_da0a0eec\\run_manifest.json"
+      },
+      "db_paths": [],
+      "fresh_db_paths": [],
+      "elapsed_sec": 512.49
+    }
+  ],
+  "new_db_count": 0
+}

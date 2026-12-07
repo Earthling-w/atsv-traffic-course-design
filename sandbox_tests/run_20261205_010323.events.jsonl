@@ -1,0 +1,2 @@
+{"ts": "2026-12-05T01:03:28", "stage": "goto", "event": "begin", "elapsed": 0.0, "ok": null}
+{"ts": "2026-12-05T01:03:59", "stage": "goto", "event": "end", "elapsed": 30.23, "ok": false}

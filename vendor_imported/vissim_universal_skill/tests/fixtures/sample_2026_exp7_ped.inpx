@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<network version="1400">
+  <simulation simPeriod="600" numRuns="5" randSeed="1" randSeedIncr="1"/>
+  <timeIntervalSets>
+    <timeIntervalSet no="PEDESTRIANINPUT"><timeInts><timeInterval start="0"/></timeInts></timeIntervalSet>
+  </timeIntervalSets>
+  <evaluation>
+    <pedNetPerf collectData="true" fromTime="120" toTime="600" interval="480"/>
+    <areaMeasRawData collectData="true" fromTime="120" toTime="600"/>
+  </evaluation>
+  <pedestrianInputs>
+    <pedestrianInput no="1"><timeIntPedVols><timeIntPedVol volume="2400"/></timeIntPedVols></pedestrianInput>
+  </pedestrianInputs>
+</network>

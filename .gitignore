@@ -1,0 +1,39 @@
+# ---- 运行环境 ----
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- 本机配置 ----
+config/env_paths.local.json
+.env
+.env.*
+
+# ---- 过程产物 ----
+logs/
+*.log
+*.bak
+*.tmp
+.staging_*/
+_*_unzip/
+*.zip
+
+# ---- 仿真中间件（体积大、可由源数据重跑）----
+projects/*/vissim_models*/
+projects/*/_archive_*/
+sandbox_tests/pw_profile/
+sandbox_tests/gisdk_work/
+sandbox_tests/rsc_probe/
+sandbox_tests/*_screenshots/
+
+# ---- 桌面软件锁文件与临时件 ----
+*.dbd
+*.db~
+*.key
+~$*
+
+# ---- 系统 ----
+Thumbs.db
+desktop.ini
+.DS_Store

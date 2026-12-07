@@ -1,0 +1,33 @@
+{
+  "1280x1392@dpi1.00": {
+    "synchro_ribbon_tabs/Transfer": {
+      "rx": 0.18153,
+      "ry": 0.03738,
+      "matched": "Transfer"
+    }
+  },
+  "1424x800@dpi1.00": {
+    "synchro_ribbon_tabs/Transfer": {
+      "rx": 0.16373,
+      "ry": 0.06516,
+      "matched": "Transfer"
+    },
+    "synchro_ribbon_actions/Transfer_UTDF_Import": {
+      "rx": 0.17149,
+      "ry": 0.16792,
+      "matched": "Combined"
+    }
+  },
+  "1280x1376@dpi1.00": {
+    "synchro_ribbon_tabs/Transfer": {
+      "rx": 0.18153,
+      "ry": 0.0379,
+      "matched": "Transfer"
+    },
+    "synchro_ribbon_actions/Transfer_UTDF_Import": {
+      "rx": 0.19014,
+      "ry": 0.09767,
+      "matched": "Combined"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "ok": true,
+    "timed_out": false,
+    "elapsed_sec": 10.16,
+    "input_dbd": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.dbd",
+    "data_file": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.bin",
+    "out_csv": "<repo-root>\\sandbox_tests\\com_links_r1.csv",
+    "out_csv_size": 10384,
+    "rows": 76,
+    "data_integrity_ok": true,
+    "view": "ATSV_Links",
+    "error": null,
+    "temp_cleaned": [
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~06qalr.dat",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~06qalr.dbd",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~06qalr.key",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~06qalr.taf",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~1",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~2"
+    ],
+    "run": 1
+  },
+  {
+    "ok": true,
+    "timed_out": false,
+    "elapsed_sec": 10.16,
+    "input_dbd": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.dbd",
+    "data_file": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.bin",
+    "out_csv": "<repo-root>\\sandbox_tests\\com_links_r2.csv",
+    "out_csv_size": 10384,
+    "rows": 76,
+    "data_integrity_ok": true,
+    "view": "ATSV_Links",
+    "error": null,
+    "temp_cleaned": [
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0sqd23.dat",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0sqd23.dbd",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0sqd23.key",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0sqd23.taf",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~1",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~2"
+    ],
+    "run": 2
+  },
+  {
+    "ok": true,
+    "timed_out": false,
+    "elapsed_sec": 10.14,
+    "input_dbd": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.dbd",
+    "data_file": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.bin",
+    "out_csv": "<repo-root>\\sandbox_tests\\com_links_r3.csv",
+    "out_csv_size": 10384,
+    "rows": 76,
+    "data_integrity_ok": true,
+    "view": "ATSV_Links",
+    "error": null,
+    "temp_cleaned": [
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0eqfie.dat",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0eqfie.dbd",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0eqfie.key",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0eqfie.taf",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~1",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~2"
+    ],
+    "run": 3
+  },
+  {
+    "ok": true,
+    "timed_out": false,
+    "elapsed_sec": 9.89,
+    "input_dbd": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.dbd",
+    "data_file": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.bin",
+    "out_csv": "<repo-root>\\sandbox_tests\\com_links_r4.csv",
+    "out_csv_size": 10384,
+    "rows": 76,
+    "data_integrity_ok": true,
+    "view": "ATSV_Links",
+    "error": null,
+    "temp_cleaned": [
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~00qizp.dat",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~00qizp.dbd",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~00qizp.key",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~00qizp.taf",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~1",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~2"
+    ],
+    "run": 4
+  },
+  {
+    "ok": true,
+    "timed_out": false,
+    "elapsed_sec": 9.91,
+    "input_dbd": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.dbd",
+    "data_file": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.bin",
+    "out_csv": "<repo-root>\\sandbox_tests\\com_links_r5.csv",
+    "out_csv_size": 10384,
+    "rows": 76,
+    "data_integrity_ok": true,
+    "view": "ATSV_Links",
+    "error": null,
+    "temp_cleaned": [
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0mplf1.dat",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0mplf1.dbd",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0mplf1.key",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~0mplf1.taf",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~1",
+      "C:/Users/<user>\\AppData\\Local\\Temp\\TransCAD\\~2"
+    ],
+    "run": 5
+  }
+]

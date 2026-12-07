@@ -1,0 +1,38 @@
+{
+  "phase": "v1.00-sim-real",
+  "runs": [
+    {
+      "scenario_id": "Xifeng_Rd__Year_5_with_HXL__BASE",
+      "syn": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__BASE.syn",
+      "ok": false,
+      "open_syn": true,
+      "hcm_export": {
+        "ok": false,
+        "lvt": {
+          "ok": false,
+          "error": "TfrmReportSetup not present for Report_Intersection"
+        },
+        "hcm": {
+          "ok": false,
+          "error": "TfrmReportSetup not present for Report_HCM6th"
+        }
+      },
+      "simtraffic": {
+        "ok": true,
+        "skipped_existing": true
+      },
+      "metrics": {
+        "scenario_id": "Xifeng_Rd__Year_5_with_HXL__BASE",
+        "cycle_s": null,
+        "control_delay_s": null,
+        "vc_ratio": null,
+        "los": null,
+        "max_queue_m": 95.0,
+        "source_hcm": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__BASE__HCM6.txt",
+        "source_sim": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__BASE__SIMTRAFFIC.txt"
+      }
+    }
+  ],
+  "ok_count": 0,
+  "total": 1
+}

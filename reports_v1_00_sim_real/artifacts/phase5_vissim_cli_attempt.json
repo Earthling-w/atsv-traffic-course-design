@@ -1,0 +1,71 @@
+{
+  "phase": "phase5-cli-diagnostic",
+  "models": [
+    {
+      "model": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase5_clean\\HXL_Xifeng_BASE_clean.inpx",
+      "pid": 292436,
+      "hwnd": 18875886,
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "loaded_by_title": false,
+      "modals": [
+        {
+          "hwnd": 33097204,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Das Einlesen von Modell F:\\...printer Panel Van L2H2 (2019).u3dm wurde erfolgreich abgeschlossen.",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 18875886,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "路网对象",
+            "层",
+            "登录",
+            "fov = 45.0"
+          ]
+        }
+      ],
+      "ok": false,
+      "reason": "cli_title_gate_failed"
+    },
+    {
+      "model": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase5_clean\\HXL_Xifeng_OPT_clean.inpx",
+      "pid": 501748,
+      "hwnd": 20254602,
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "loaded_by_title": false,
+      "modals": [
+        {
+          "hwnd": 3933844,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Das Einlesen von Modell F:\\...printer Panel Van L2H2 (2019).u3dm wurde erfolgreich abgeschlossen.",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 20254602,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        }
+      ],
+      "ok": false,
+      "reason": "cli_title_gate_failed"
+    }
+  ]
+}

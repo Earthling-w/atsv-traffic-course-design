@@ -1,0 +1,109 @@
+{
+  "schema_version": "vissim-platform-config/2.0",
+  "adapter_name": "vissim_reference",
+  "edition": "PTV Vissim 2026 (SP 03) Student Edition",
+  "use_com": false,
+  "process_whitelist": [
+    "vissim260.exe",
+    "vissim.exe",
+    "vissim2026.exe",
+    "viswalk.exe",
+    "viswalk2026.exe"
+  ],
+  "executable_env_var": "VISSIM_EXE",
+  "executable_candidates": [
+    "C:/path/to/software\\Traffic\\VISSIM\\Exe\\Vissim260.exe",
+    "C:\\Program Files\\PTV Vision\\PTV Vissim 2026\\Exe\\Vissim2026.exe",
+    "C:\\Program Files\\PTV Vision\\PTV Vissim 2026\\Exe\\vissim.exe",
+    "C:\\Program Files\\PTV Vision\\PTV Vissim 2025\\Exe\\Vissim2025.exe",
+    "C:\\Program Files\\PTV Vision\\PTV Vissim 2024\\Exe\\Vissim2024.exe"
+  ],
+  "main_window_class": "WindowsForms10.Window.8.app.0.116cb88_r41_ad1",
+  "main_window_title_patterns": [
+    "PTV Vissim",
+    "Vissim",
+    "PTV Viswalk",
+    "Viswalk"
+  ],
+  "timing": {
+    "load_wait_sec": 60,
+    "poll_interval_sec": 2.0,
+    "min_db_stable_checks": 2,
+    "base_min_wait_sec": 90,
+    "expected_speedup_factor": 18.0,
+    "timeout_safety_factor": 2.5,
+    "max_wait_sec_cap": 600,
+    "graceful_close_sec": 12,
+    "max_step_retries": 3,
+    "max_session_minutes": 35
+  },
+  "execution_policy": {
+    "process_per_model": true,
+    "launch_with_inpx_cli_arg": true,
+    "isolate_layx": true,
+    "use_quick_mode": true,
+    "prevent_sleep": true,
+    "kill_only_owned_pid": true,
+    "allow_global_cleanup": false,
+    "fail_fast": true
+  },
+  "result_verification": {
+    "expected_runs": 5,
+    "min_db_bytes": 8192,
+    "require_sqlite_integrity_ok": true,
+    "forbid_wal_or_journal_lock": true,
+    "fail_on_err_fatal_keywords": true,
+    "err_fatal_patterns": [
+      "(?i)cannot initialize",
+      "(?i)has more than one from-lane",
+      "(?i)route.*incomplete",
+      "(?i)fatal",
+      "无法初始化",
+      "不完整",
+      "无法解决对于特征属性.*相对流量"
+    ],
+    "err_warning_patterns": [
+      "(?i)waiting for lane change",
+      "(?i)removed from network",
+      "(?i)warning",
+      "警告"
+    ]
+  },
+  "ui_controls_bilingual": {
+    "init_filter_modal_titles": [
+      "初始化过滤器",
+      "Initialization Filter",
+      "Messages",
+      "消息"
+    ],
+    "dismiss_modal_buttons": [
+      "忽略",
+      "Ignore",
+      "确定",
+      "OK",
+      "关闭",
+      "Close"
+    ],
+    "discard_save_buttons": [
+      "否",
+      "No",
+      "不保存",
+      "Don't Save"
+    ],
+    "quick_mode_buttons": [
+      "快速模式",
+      "Quick Mode"
+    ],
+    "continuous_run_buttons": [
+      "连续",
+      "Continuous",
+      "Simulation Continuous"
+    ],
+    "hotkeys": {
+      "open_file": "Ctrl+O",
+      "toggle_quick_mode": "Ctrl+Q",
+      "start_continuous": "F5",
+      "close_window": "Alt+F4"
+    }
+  }
+}

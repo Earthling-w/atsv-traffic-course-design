@@ -1,0 +1,808 @@
+{
+  "tops": [
+    {
+      "hwnd": 43716424,
+      "pid": 315440,
+      "text": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": -8,
+        "top": -8,
+        "right": 2568,
+        "bottom": 1400,
+        "width": 2576,
+        "height": 1408
+      },
+      "visible": true
+    }
+  ],
+  "children": [
+    {
+      "hwnd": 15335864,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 71,
+        "right": 2560,
+        "bottom": 1373,
+        "width": 2560,
+        "height": 1302
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 257492890,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 71,
+        "right": 2560,
+        "bottom": 1373,
+        "width": 2560,
+        "height": 1302
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 921450,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 71,
+        "right": 0,
+        "bottom": 71,
+        "width": 0,
+        "height": 0
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 1118510,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 71,
+        "right": 2560,
+        "bottom": 1373,
+        "width": 2290,
+        "height": 1302
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 12390510,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 71,
+        "right": 2560,
+        "bottom": 1351,
+        "width": 2290,
+        "height": 1280
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 3478422,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 93,
+        "right": 2560,
+        "bottom": 1349,
+        "width": 2290,
+        "height": 1256
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 268045704,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 93,
+        "right": 2560,
+        "bottom": 1349,
+        "width": 2290,
+        "height": 1256
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 4854716,
+      "pid": 315440,
+      "text": "路网编辑器",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 93,
+        "right": 2560,
+        "bottom": 1349,
+        "width": 2290,
+        "height": 1256
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 14684086,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 293,
+        "top": 1334,
+        "right": 392,
+        "bottom": 1349,
+        "width": 99,
+        "height": 15
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 203819830,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 293,
+        "top": 1334,
+        "right": 392,
+        "bottom": 1349,
+        "width": 99,
+        "height": 15
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 38866796,
+      "pid": 315440,
+      "text": "Bing 地图的用法",
+      "class": "WindowsForms10.STATIC.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 293,
+        "top": 1334,
+        "right": 392,
+        "bottom": 1349,
+        "width": 99,
+        "height": 15
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 3871702,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 293,
+        "top": 118,
+        "right": 2560,
+        "bottom": 1349,
+        "width": 2267,
+        "height": 1231
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 12718352,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 293,
+        "top": 118,
+        "right": 2560,
+        "bottom": 1349,
+        "width": 2267,
+        "height": 1231
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 21499992,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 118,
+        "right": 293,
+        "bottom": 1349,
+        "width": 23,
+        "height": 1231
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 9507410,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 93,
+        "right": 2560,
+        "bottom": 118,
+        "width": 2290,
+        "height": 25
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 4461028,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 93,
+        "right": 2560,
+        "bottom": 118,
+        "width": 2290,
+        "height": 25
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 8785780,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 93,
+        "right": 2560,
+        "bottom": 118,
+        "width": 2290,
+        "height": 25
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 15012222,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 93,
+        "right": 2560,
+        "bottom": 1349,
+        "width": 2290,
+        "height": 1256
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 6885958,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 270,
+        "top": 93,
+        "right": 2560,
+        "bottom": 1349,
+        "width": 2290,
+        "height": 1256
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 5902652,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 71,
+        "right": 270,
+        "bottom": 1373,
+        "width": 270,
+        "height": 1302
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 19534166,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 71,
+        "right": 265,
+        "bottom": 1133,
+        "width": 265,
+        "height": 1062
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 4198650,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 93,
+        "right": 265,
+        "bottom": 1131,
+        "width": 265,
+        "height": 1038
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 35064820,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 93,
+        "right": 265,
+        "bottom": 1131,
+        "width": 265,
+        "height": 1038
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 1640966,
+      "pid": 315440,
+      "text": "路网对象",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 93,
+        "right": 265,
+        "bottom": 1131,
+        "width": 265,
+        "height": 1038
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 9570544,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 93,
+        "right": 265,
+        "bottom": 1131,
+        "width": 265,
+        "height": 1038
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 78187754,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 1160,
+        "right": 265,
+        "bottom": 1351,
+        "width": 265,
+        "height": 191
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 10752010,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 1182,
+        "right": 265,
+        "bottom": 1349,
+        "width": 265,
+        "height": 167
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 987170,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 1182,
+        "right": 265,
+        "bottom": 1349,
+        "width": 265,
+        "height": 167
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 158600096,
+      "pid": 315440,
+      "text": "快速预览",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 1182,
+        "right": 265,
+        "bottom": 1349,
+        "width": 265,
+        "height": 167
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 17109286,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 1182,
+        "right": 265,
+        "bottom": 1349,
+        "width": 265,
+        "height": 167
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 4395088,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 1207,
+        "right": 265,
+        "bottom": 1349,
+        "width": 265,
+        "height": 142
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 2887820,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 1,
+        "top": 1208,
+        "right": 264,
+        "bottom": 1348,
+        "width": 263,
+        "height": 140
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 36704402,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 1,
+        "top": 1208,
+        "right": 264,
+        "bottom": 1348,
+        "width": 263,
+        "height": 140
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 44633598,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 1182,
+        "right": 265,
+        "bottom": 1207,
+        "width": 265,
+        "height": 25
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 241634554,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 71,
+        "right": 2560,
+        "bottom": 71,
+        "width": 2560,
+        "height": 0
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 2559748,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 1373,
+        "right": 2560,
+        "bottom": 1373,
+        "width": 2560,
+        "height": 0
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 143527294,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 71,
+        "right": 0,
+        "bottom": 1373,
+        "width": 0,
+        "height": 1302
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 7343986,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 2560,
+        "top": 71,
+        "right": 2560,
+        "bottom": 1373,
+        "width": 0,
+        "height": 1302
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 15929274,
+      "pid": 315440,
+      "text": "登录",
+      "class": "WindowsForms10.BUTTON.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 2517,
+        "top": 23,
+        "right": 2560,
+        "bottom": 48,
+        "width": 43,
+        "height": 25
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 142216030,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 71,
+        "right": 0,
+        "bottom": 1373,
+        "width": 0,
+        "height": 1302
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 290717992,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 2560,
+        "top": 71,
+        "right": 2560,
+        "bottom": 1373,
+        "width": 0,
+        "height": 1302
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 5243858,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 1373,
+        "right": 2560,
+        "bottom": 1373,
+        "width": 2560,
+        "height": 0
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 46925462,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 1373,
+        "right": 2560,
+        "bottom": 1392,
+        "width": 2560,
+        "height": 19
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 15206612,
+      "pid": 315440,
+      "text": "-10315235.0:2832498.2",
+      "class": "WindowsForms10.STATIC.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 1,
+        "top": 1376,
+        "right": 151,
+        "bottom": 1391,
+        "width": 150,
+        "height": 15
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 34081238,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.STATIC.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 153,
+        "top": 1376,
+        "right": 253,
+        "bottom": 1391,
+        "width": 100,
+        "height": 15
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 30083602,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.STATIC.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 255,
+        "top": 1376,
+        "right": 2465,
+        "bottom": 1391,
+        "width": 2210,
+        "height": 15
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 196477510,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.STATIC.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 2519,
+        "top": 1376,
+        "right": 2559,
+        "bottom": 1391,
+        "width": 40,
+        "height": 15
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 221449622,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 0,
+        "top": 23,
+        "right": 2560,
+        "bottom": 71,
+        "width": 2560,
+        "height": 48
+      },
+      "visible": true,
+      "parent": 43716424
+    },
+    {
+      "hwnd": 186322112,
+      "pid": 315440,
+      "text": "",
+      "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "rect": {
+        "left": 162,
+        "top": 46,
+        "right": 267,
+        "bottom": 70,
+        "width": 105,
+        "height": 24
+      },
+      "visible": true,
+      "parent": 43716424
+    }
+  ],
+  "vissim_pids": [
+    315440
+  ]
+}

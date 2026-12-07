@@ -1,0 +1,178 @@
+{
+  "work_dir": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600",
+  "runner": "orchestrator/phase8_msg_read_v2.py (pure ctypes)",
+  "models": [
+    {
+      "model": "HXL_Xifeng_BASE.inpx",
+      "ok": true,
+      "filter_revealed": true,
+      "msg_panel_closed": true,
+      "saved_inpx_once": false,
+      "f5_sent": true,
+      "msg_rows": [
+        [
+          "06.12.2026 16:08:57",
+          "警告",
+          "",
+          "",
+          "未知的元素 nodeEval ，在 <repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.inpx里发现了。该元素将被忽略."
+        ]
+      ],
+      "listview_reads": [
+        {
+          "top": 852124,
+          "top_title": "",
+          "hwnd": 853200,
+          "cls": "WindowsForms10.SysListView32.app.0.116cb88_r43_ad1",
+          "count": 1,
+          "rows": 1,
+          "cols": 5
+        }
+      ],
+      "events": [
+        {
+          "action": "clicked_show",
+          "button": "&显示"
+        },
+        {
+          "action": "listview_rows_read",
+          "rows": 1
+        },
+        {
+          "action": "msg_panel_candidate",
+          "hwnd": 1118480,
+          "cls": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "",
+          "rect": [
+            912,
+            499,
+            1656,
+            901
+          ]
+        },
+        {
+          "action": "closed_msg_panel",
+          "hwnd": 1118480
+        },
+        {
+          "action": "sent_ctrl_q_and_f5"
+        }
+      ],
+      "outputs": {
+        "db": [
+          {
+            "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.results\\1.db",
+            "size_bytes": 348160
+          },
+          {
+            "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.results\\2.db",
+            "size_bytes": 348160
+          },
+          {
+            "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.results\\3.db",
+            "size_bytes": 344064
+          }
+        ],
+        "att": [],
+        "rsr": [],
+        "kna": [],
+        "npe": [],
+        "fzp": [],
+        "err": []
+      },
+      "work_files": [
+        "HXL_Xifeng_BASE.inpx",
+        "HXL_Xifeng_BASE.results",
+        "HXL_Xifeng_OPT_eq3600.inpx"
+      ]
+    },
+    {
+      "model": "HXL_Xifeng_OPT_eq3600.inpx",
+      "ok": true,
+      "filter_revealed": true,
+      "msg_panel_closed": true,
+      "saved_inpx_once": false,
+      "f5_sent": true,
+      "msg_rows": [
+        [
+          "06.12.2026 16:09:54",
+          "警告",
+          "",
+          "",
+          "未知的元素 nodeEval ，在 <repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.inpx里发现了。该元素将被忽略."
+        ]
+      ],
+      "listview_reads": [
+        {
+          "top": 12389740,
+          "top_title": "",
+          "hwnd": 2102314,
+          "cls": "WindowsForms10.SysListView32.app.0.116cb88_r43_ad1",
+          "count": 1,
+          "rows": 1,
+          "cols": 5
+        }
+      ],
+      "events": [
+        {
+          "action": "clicked_show",
+          "button": "&显示"
+        },
+        {
+          "action": "listview_rows_read",
+          "rows": 1
+        },
+        {
+          "action": "msg_panel_candidate",
+          "hwnd": 78777892,
+          "cls": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "",
+          "rect": [
+            912,
+            499,
+            1656,
+            901
+          ]
+        },
+        {
+          "action": "closed_msg_panel",
+          "hwnd": 78777892
+        },
+        {
+          "action": "sent_ctrl_q_and_f5"
+        }
+      ],
+      "outputs": {
+        "db": [
+          {
+            "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.results\\1.db",
+            "size_bytes": 344064
+          },
+          {
+            "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.results\\2.db",
+            "size_bytes": 344064
+          },
+          {
+            "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.results\\3.db",
+            "size_bytes": 344064
+          }
+        ],
+        "att": [],
+        "rsr": [],
+        "kna": [],
+        "npe": [],
+        "fzp": [],
+        "err": []
+      },
+      "work_files": [
+        "HXL_Xifeng_BASE.inpx",
+        "HXL_Xifeng_BASE.results",
+        "HXL_Xifeng_OPT_eq3600.inpx",
+        "HXL_Xifeng_OPT_eq3600.results"
+      ]
+    }
+  ],
+  "ok_count": 2,
+  "total": 2,
+  "elapsed_s": 112.2
+}

@@ -1,0 +1,295 @@
+{
+  "report_dialog": true,
+  "controls": 30,
+  "wait": {
+    "ok": true,
+    "elapsed_sec": 31.3,
+    "dlg_hwnd": 66850596,
+    "save_text_enabled": true
+  },
+  "save_btn": {
+    "hwnd": 51055120,
+    "class": "TButton",
+    "text": "Save &Text",
+    "rect": [
+      815,
+      488,
+      904,
+      513
+    ],
+    "center": [
+      859,
+      500
+    ]
+  },
+  "windows_after_click": [
+    {
+      "hwnd": 35655280,
+      "class": "TfrmSelectRuns",
+      "title": "Select Runs",
+      "process_name": "synchro11.exe",
+      "rect": [
+        1170,
+        497,
+        1390,
+        895
+      ],
+      "client_rect": [
+        1178,
+        530,
+        1382,
+        887
+      ],
+      "child_sample": [
+        {
+          "class": "TPanel",
+          "text": "",
+          "rect": [
+            1178,
+            810,
+            1382,
+            887
+          ]
+        },
+        {
+          "class": "TcxButton",
+          "text": " Ok  ",
+          "rect": [
+            1282,
+            816,
+            1372,
+            880
+          ]
+        },
+        {
+          "class": "TcxButton",
+          "text": "Cancel",
+          "rect": [
+            1186,
+            816,
+            1276,
+            880
+          ]
+        },
+        {
+          "class": "TCheckListBox",
+          "text": "",
+          "rect": [
+            1178,
+            530,
+            1382,
+            810
+          ]
+        }
+      ]
+    },
+    {
+      "hwnd": 12583352,
+      "class": "TST7FrameWnd",
+      "title": "SimTraffic 10",
+      "process_name": "synchro11.exe",
+      "rect": [
+        0,
+        0,
+        1280,
+        1392
+      ],
+      "client_rect": [
+        1,
+        0,
+        1279,
+        1391
+      ],
+      "child_sample": [
+        {
+          "class": "TfrmScenarioDropdown",
+          "text": "frmScenarioDropdown",
+          "rect": [
+            602,
+            39,
+            680,
+            54
+          ]
+        },
+        {
+          "class": "TPanel",
+          "text": "",
+          "rect": [
+            602,
+            39,
+            662,
+            54
+          ]
+        },
+        {
+          "class": "TcxComboBox",
+          "text": "",
+          "rect": [
+            602,
+            39,
+            680,
+            54
+          ]
+        },
+        {
+          "class": "TcxCustomComboBoxInnerEdit",
+          "text": "",
+          "rect": [
+            603,
+            40,
+            663,
+            55
+          ]
+        },
+        {
+          "class": "TdxRibbon",
+          "text": "",
+          "rect": [
+            1,
+            0,
+            1279,
+            167
+          ]
+        },
+        {
+          "class": "TdxRibbonQuickAccessToolbarDockControl",
+          "text": "",
+          "rect": [
+            29,
+            5,
+            104,
+            31
+          ]
+        },
+        {
+          "class": "TdxRibbonQuickAccessToolbarBarControl",
+          "text": "Custom 1",
+          "rect": [
+            29,
+            5,
+            104,
+            31
+          ]
+        },
+        {
+          "class": "TdxRibbonTabAreaSearchToolbarDockControl",
+          "text": "",
+          "rect": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "class": "TdxRibbonGroupsDockControlSite",
+          "text": "",
+          "rect": [
+            1,
+            62,
+            1279,
+            167
+          ]
+        },
+        {
+          "class": "TdxRibbonGroupsDockControl",
+          "text": "",
+          "rect": [
+            1,
+            64,
+            1245,
+            164
+          ]
+        },
+        {
+          "class": "TdxRibbonGroupBarControl",
+          "text": "Reports",
+          "rect": [
+            1,
+            64,
+            72,
+            164
+          ]
+        },
+        {
+          "class": "TLiveBackgroundMapPanel",
+          "text": "",
+          "rect": [
+            1,
+            167,
+            1279,
+            1339
+          ]
+        },
+        {
+          "class": "TEdit",
+          "text": "Edit1",
+          "rect": [
+            124,
+            -88,
+            245,
+            -69
+          ]
+        },
+        {
+          "class": "TPanel",
+          "text": "",
+          "rect": [
+            1,
+            1339,
+            1279,
+            1391
+          ]
+        },
+        {
+          "class": "TcxLabel",
+          "text": "",
+          "rect": [
+            5,
+            1355,
+            12,
+            1372
+          ]
+        }
+      ]
+    },
+    {
+      "hwnd": 48628940,
+      "class": "TApplication",
+      "title": "SimTraffic 11",
+      "process_name": "synchro11.exe",
+      "rect": [
+        1280,
+        720,
+        1280,
+        720
+      ],
+      "client_rect": [
+        1283,
+        746,
+        1283,
+        746
+      ],
+      "child_sample": []
+    },
+    {
+      "hwnd": 4198966,
+      "class": "Internet Explorer_Hidden",
+      "title": "",
+      "process_name": "synchro11.exe",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "client_rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "child_sample": []
+    }
+  ]
+}

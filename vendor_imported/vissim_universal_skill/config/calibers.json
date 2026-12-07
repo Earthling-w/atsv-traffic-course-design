@@ -1,0 +1,49 @@
+{
+  "schema_version": "vissim-calibers/2.0",
+  "platform": "PTV Vissim 2026 (SP 03) Student Edition",
+  "simulation": {
+    "max_sim_period_sec": 600,
+    "default_sim_period_sec": 600,
+    "warmup_sec": 120,
+    "eval_from_sec": 120,
+    "eval_to_sec": 600,
+    "eval_window_sec": 480,
+    "hourly_conversion_factor": 7.5,
+    "default_num_runs": 3,
+    "rand_seed_increment": 1,
+    "allowed_seed_starts": [1, 42]
+  },
+  "experiment_seed_policy": {
+    "Exp1": 42,
+    "Exp2": 42,
+    "Exp3": 42,
+    "Exp4": 42,
+    "Exp5_1": 42,
+    "Exp5_2": 1,
+    "Exp5_3": 1,
+    "Exp6_1": 1,
+    "Exp6_2": 1,
+    "Exp7": 1
+  },
+  "network_bounds": {
+    "max_extent_m": 1000.0,
+    "max_zones": 30
+  },
+  "required_evaluation_tags": {
+    "default": ["vehNetPerf"],
+    "Exp1": ["vehNetPerf"],
+    "Exp2": ["vehNetPerf"],
+    "Exp3": ["vehNetPerf"],
+    "Exp4": ["vehNetPerf"],
+    "Exp5_1": ["vehNetPerf"],
+    "Exp5_2": ["vehNetPerf"],
+    "Exp5_3": ["vehNetPerf"],
+    "Exp6_1": ["vehNetPerf"],
+    "Exp6_2": ["vehNetPerf"],
+    "Exp7": ["pedNetPerf"]
+  },
+  "optional_evaluation_tags": {
+    "Exp6_1": ["dataColl"],
+    "Exp7": ["areaMeasRawData"]
+  }
+}

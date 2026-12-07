@@ -1,0 +1,39 @@
+{
+  "project_id": "grid_network_template",
+  "project_title": "2x2 Urban Grid Network Signal Coordination & Partitioning Study",
+  "description": "Template for large-scale 2D urban grid network course designs comparing uncoordinated baseline, full network optimization, and Partition Network thresholds (0 / 30 / 50 / 70).",
+  "topology": {
+    "type": "grid_network",
+    "rows": 2,
+    "cols": 2,
+    "dx_m": 400.0,
+    "dy_m": 350.0
+  },
+  "scenarios": [
+    {
+      "id": "G0_Base_OneSystem",
+      "label": "Grid Base (One System 0)",
+      "export_arterial": true,
+      "partition_threshold": 0,
+      "overrides": {"cycle": 100}
+    },
+    {
+      "id": "G1_Opt_DivideRarely30",
+      "label": "Grid Opt (Divide Rarely 30)",
+      "export_arterial": true,
+      "optimize_mode": "network",
+      "partition_threshold": 30,
+      "overrides": {"cycle": 100}
+    },
+    {
+      "id": "G2_Opt_DivideOften70",
+      "label": "Grid Opt (Divide Often 70)",
+      "export_arterial": true,
+      "optimize_mode": "network",
+      "partition_threshold": 70,
+      "run_simtraffic": true,
+      "simtraffic_seeds": 3,
+      "overrides": {"cycle": 100}
+    }
+  ]
+}

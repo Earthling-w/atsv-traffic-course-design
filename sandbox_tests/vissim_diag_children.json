@@ -1,0 +1,541 @@
+[
+  {
+    "hwnd": 333317202,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      71,
+      2560,
+      1373
+    ]
+  },
+  {
+    "hwnd": 346361074,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      71,
+      2560,
+      1373
+    ]
+  },
+  {
+    "hwnd": 2297838,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      71,
+      0,
+      71
+    ]
+  },
+  {
+    "hwnd": 313459258,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      71,
+      2560,
+      1373
+    ]
+  },
+  {
+    "hwnd": 6361622,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      71,
+      2560,
+      1351
+    ]
+  },
+  {
+    "hwnd": 5902624,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      93,
+      2560,
+      1349
+    ]
+  },
+  {
+    "hwnd": 16257484,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      93,
+      2560,
+      1349
+    ]
+  },
+  {
+    "hwnd": 5247850,
+    "title": "路网编辑器",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      93,
+      2560,
+      1349
+    ]
+  },
+  {
+    "hwnd": 11800778,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      293,
+      1334,
+      392,
+      1349
+    ]
+  },
+  {
+    "hwnd": 13570416,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      293,
+      1334,
+      392,
+      1349
+    ]
+  },
+  {
+    "hwnd": 49549462,
+    "title": "Bing 地图的用法",
+    "class": "WindowsForms10.STATIC.app.0.116cb88_r43_ad1",
+    "rect": [
+      293,
+      1334,
+      392,
+      1349
+    ]
+  },
+  {
+    "hwnd": 1971060,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      293,
+      118,
+      2560,
+      1349
+    ]
+  },
+  {
+    "hwnd": 1971074,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      293,
+      118,
+      2560,
+      1349
+    ]
+  },
+  {
+    "hwnd": 101843254,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      118,
+      293,
+      1349
+    ]
+  },
+  {
+    "hwnd": 5182282,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      93,
+      2560,
+      118
+    ]
+  },
+  {
+    "hwnd": 5116758,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      93,
+      2560,
+      118
+    ]
+  },
+  {
+    "hwnd": 41816160,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      93,
+      2560,
+      118
+    ]
+  },
+  {
+    "hwnd": 46140926,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      93,
+      2560,
+      1349
+    ]
+  },
+  {
+    "hwnd": 7213434,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      270,
+      93,
+      2560,
+      1349
+    ]
+  },
+  {
+    "hwnd": 26480668,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      71,
+      270,
+      1373
+    ]
+  },
+  {
+    "hwnd": 17567732,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      71,
+      265,
+      1133
+    ]
+  },
+  {
+    "hwnd": 23203928,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      93,
+      265,
+      1131
+    ]
+  },
+  {
+    "hwnd": 13373682,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      93,
+      265,
+      1131
+    ]
+  },
+  {
+    "hwnd": 8786322,
+    "title": "路网对象",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      93,
+      265,
+      1131
+    ]
+  },
+  {
+    "hwnd": 7147466,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      93,
+      265,
+      1131
+    ]
+  },
+  {
+    "hwnd": 97390174,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      1160,
+      265,
+      1351
+    ]
+  },
+  {
+    "hwnd": 18092190,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      1182,
+      265,
+      1349
+    ]
+  },
+  {
+    "hwnd": 61868474,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      1182,
+      265,
+      1349
+    ]
+  },
+  {
+    "hwnd": 8130796,
+    "title": "快速预览",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      1182,
+      265,
+      1349
+    ]
+  },
+  {
+    "hwnd": 2557102,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      1182,
+      265,
+      1349
+    ]
+  },
+  {
+    "hwnd": 6228526,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      1207,
+      265,
+      1349
+    ]
+  },
+  {
+    "hwnd": 50990968,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      1,
+      1208,
+      264,
+      1348
+    ]
+  },
+  {
+    "hwnd": 103026428,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      1,
+      1208,
+      264,
+      1348
+    ]
+  },
+  {
+    "hwnd": 8458802,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      1182,
+      265,
+      1207
+    ]
+  },
+  {
+    "hwnd": 160238496,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      71,
+      2560,
+      71
+    ]
+  },
+  {
+    "hwnd": 6820086,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      1373,
+      2560,
+      1373
+    ]
+  },
+  {
+    "hwnd": 7278916,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      71,
+      0,
+      1373
+    ]
+  },
+  {
+    "hwnd": 79826154,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      2560,
+      71,
+      2560,
+      1373
+    ]
+  },
+  {
+    "hwnd": 4657478,
+    "title": "登录",
+    "class": "WindowsForms10.BUTTON.app.0.116cb88_r43_ad1",
+    "rect": [
+      2517,
+      23,
+      2560,
+      48
+    ]
+  },
+  {
+    "hwnd": 198246982,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      71,
+      0,
+      1373
+    ]
+  },
+  {
+    "hwnd": 39126522,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      2560,
+      71,
+      2560,
+      1373
+    ]
+  },
+  {
+    "hwnd": 49153686,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      1373,
+      2560,
+      1373
+    ]
+  },
+  {
+    "hwnd": 29756040,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      1373,
+      2560,
+      1392
+    ]
+  },
+  {
+    "hwnd": 254217472,
+    "title": "fov = 45.0",
+    "class": "WindowsForms10.STATIC.app.0.116cb88_r43_ad1",
+    "rect": [
+      1,
+      1376,
+      151,
+      1391
+    ]
+  },
+  {
+    "hwnd": 29167484,
+    "title": "",
+    "class": "WindowsForms10.STATIC.app.0.116cb88_r43_ad1",
+    "rect": [
+      153,
+      1376,
+      253,
+      1391
+    ]
+  },
+  {
+    "hwnd": 4919286,
+    "title": "",
+    "class": "WindowsForms10.STATIC.app.0.116cb88_r43_ad1",
+    "rect": [
+      255,
+      1376,
+      2465,
+      1391
+    ]
+  },
+  {
+    "hwnd": 292487464,
+    "title": "",
+    "class": "WindowsForms10.STATIC.app.0.116cb88_r43_ad1",
+    "rect": [
+      2519,
+      1376,
+      2559,
+      1391
+    ]
+  },
+  {
+    "hwnd": 119800040,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      0,
+      23,
+      2560,
+      71
+    ]
+  },
+  {
+    "hwnd": 297470522,
+    "title": "",
+    "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+    "rect": [
+      162,
+      46,
+      267,
+      70
+    ]
+  }
+]

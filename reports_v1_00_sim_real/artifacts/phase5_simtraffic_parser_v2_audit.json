@@ -1,0 +1,111 @@
+{
+  "total": 8,
+  "valid": 8,
+  "page0_footer_count": 8,
+  "rows": [
+    {
+      "scenario": "Xibu_Dadao__Current_with_HXL__BASE",
+      "corridor": "Xibu_Dadao",
+      "year": "Current",
+      "variant": "BASE",
+      "simtraffic_data_available": true,
+      "report_bytes": 3375,
+      "has_page_zero_footer": true,
+      "max_queue_m": 287.1,
+      "avg_queue_m": 58.9,
+      "q95_queue_m": 338.3,
+      "network_queuing_penalty": 2524.0
+    },
+    {
+      "scenario": "Xibu_Dadao__Current_with_HXL__OPT",
+      "corridor": "Xibu_Dadao",
+      "year": "Current",
+      "variant": "OPT",
+      "simtraffic_data_available": true,
+      "report_bytes": 3844,
+      "has_page_zero_footer": true,
+      "max_queue_m": 247.8,
+      "avg_queue_m": 45.5,
+      "q95_queue_m": 266.8,
+      "network_queuing_penalty": 1158.0
+    },
+    {
+      "scenario": "Xibu_Dadao__Year_5_with_HXL__BASE",
+      "corridor": "Xibu_Dadao",
+      "year": "Year_5",
+      "variant": "BASE",
+      "simtraffic_data_available": true,
+      "report_bytes": 3387,
+      "has_page_zero_footer": true,
+      "max_queue_m": 292.9,
+      "avg_queue_m": 70.2,
+      "q95_queue_m": 402.0,
+      "network_queuing_penalty": 2780.0
+    },
+    {
+      "scenario": "Xibu_Dadao__Year_5_with_HXL__OPT",
+      "corridor": "Xibu_Dadao",
+      "year": "Year_5",
+      "variant": "OPT",
+      "simtraffic_data_available": true,
+      "report_bytes": 4134,
+      "has_page_zero_footer": true,
+      "max_queue_m": 244.4,
+      "avg_queue_m": 46.9,
+      "q95_queue_m": 298.1,
+      "network_queuing_penalty": 1308.0
+    },
+    {
+      "scenario": "Xifeng_Rd__Current_with_HXL__BASE",
+      "corridor": "Xifeng_Rd",
+      "year": "Current",
+      "variant": "BASE",
+      "simtraffic_data_available": true,
+      "report_bytes": 3411,
+      "has_page_zero_footer": true,
+      "max_queue_m": 298.4,
+      "avg_queue_m": 84.4,
+      "q95_queue_m": 411.6,
+      "network_queuing_penalty": 3959.0
+    },
+    {
+      "scenario": "Xifeng_Rd__Current_with_HXL__OPT",
+      "corridor": "Xifeng_Rd",
+      "year": "Current",
+      "variant": "OPT",
+      "simtraffic_data_available": true,
+      "report_bytes": 4175,
+      "has_page_zero_footer": true,
+      "max_queue_m": 299.8,
+      "avg_queue_m": 60.5,
+      "q95_queue_m": 344.9,
+      "network_queuing_penalty": 2591.0
+    },
+    {
+      "scenario": "Xifeng_Rd__Year_5_with_HXL__BASE",
+      "corridor": "Xifeng_Rd",
+      "year": "Year_5",
+      "variant": "BASE",
+      "simtraffic_data_available": true,
+      "report_bytes": 3423,
+      "has_page_zero_footer": true,
+      "max_queue_m": 301.8,
+      "avg_queue_m": 92.3,
+      "q95_queue_m": 315.0,
+      "network_queuing_penalty": 4838.0
+    },
+    {
+      "scenario": "Xifeng_Rd__Year_5_with_HXL__OPT",
+      "corridor": "Xifeng_Rd",
+      "year": "Year_5",
+      "variant": "OPT",
+      "simtraffic_data_available": true,
+      "report_bytes": 4393,
+      "has_page_zero_footer": true,
+      "max_queue_m": 304.4,
+      "avg_queue_m": 71.4,
+      "q95_queue_m": 375.9,
+      "network_queuing_penalty": 3652.0
+    }
+  ]
+}

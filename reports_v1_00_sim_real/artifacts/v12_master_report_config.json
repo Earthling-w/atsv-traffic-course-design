@@ -1,0 +1,563 @@
+{
+  "version": "v1.00",
+  "arcmap_kpi": {
+    "line_overlap_coefficient": 1.861,
+    "total_route_length_km": 5.6166,
+    "outputs": {
+      "hxl_poly": "<repo-root>/projects/hxl_course_design_v1_00/gis_bus/arcmap\\hxl_study_area_utm49n.shp",
+      "cov_500": "<repo-root>/projects/hxl_course_design_v1_00/gis_bus/arcmap\\hxl_cov500m.shp",
+      "proj_stops": "<repo-root>/projects/hxl_course_design_v1_00/gis_bus/arcmap\\xian_bus_stops_utm49n.shp",
+      "cov_300": "<repo-root>/projects/hxl_course_design_v1_00/gis_bus/arcmap\\hxl_cov300m.shp",
+      "proj_lines": "<repo-root>/projects/hxl_course_design_v1_00/gis_bus/arcmap\\xian_bus_lines_utm49n.shp"
+    },
+    "coverage_500m_pct": 100.0,
+    "meets_gb50220_300m_50pct": true,
+    "coverage_300m_pct": 94.62,
+    "physical_network_length_km": 3.0184,
+    "clipped_route_segments": 8,
+    "bus_network_density_km_per_km2": 6.654,
+    "study_area_km2": 0.453621,
+    "projection_epsg": 32649,
+    "study_area_m2": 453621.11,
+    "meets_gb50220_500m_90pct": true
+  },
+  "clean_bus_kpi": {
+    "prj_generated_for_stops": "<repo-root>\\projects\\hxl_course_design_v1_00\\gis_bus\\clean\\working\\西安市_公交站点.prj",
+    "datum_verification": {
+      "verified": true,
+      "sample_count": 2961,
+      "median_attr_minus_geom_dx_deg": 0.004713,
+      "median_attr_minus_geom_dy_deg": -0.00152,
+      "theoretical_xian_gcj02_minus_wgs84_dx_deg": 0.004585,
+      "theoretical_xian_gcj02_minus_wgs84_dy_deg": -0.001628,
+      "verdict": "geom_is_WGS84_attr_XY_is_GCJ02"
+    },
+    "cleaning_audit": {
+      "raw_lines": 345,
+      "clean_lines": 336,
+      "duplicate_lineID_removed": 9,
+      "degenerate_lt2_vertex_lines_quarantined": 0,
+      "time_system_object_cleaned": 14,
+      "raw_stops": 2961,
+      "clean_stops": 2961,
+      "stopid_system_object_cleaned": 1,
+      "redundant_stop_lineID_tokens_removed": 256
+    },
+    "hxl_bus_kpis": {
+      "hxl_center_wgs84": [
+        108.865,
+        34.18
+      ],
+      "hxl_study_area_km2": 0.45362165,
+      "stops_within_300m": 1,
+      "stops_within_500m": 6,
+      "stops_within_study_radius": 45,
+      "regular_bus_lines_serving_hxl": 25,
+      "avg_non_linear_coeff_hxl": 1.515,
+      "avg_unique_lines_per_hxl_stop": 2.64
+    },
+    "outputs": {
+      "lines_csv": "<repo-root>\\projects\\hxl_course_design_v1_00\\gis_bus\\clean\\hxl_bus_lines_clean.csv",
+      "stops_csv": "<repo-root>\\projects\\hxl_course_design_v1_00\\gis_bus\\clean\\hxl_bus_stops_clean.csv"
+    }
+  },
+  "week2_transcad": {
+    "version": "v1.00",
+    "mode_split_audit": {
+      "raw_mode_split_pct": {
+        "Walk": 22.5,
+        "Bicycle_Ebike": 18.3,
+        "Public_Transit": 31.0,
+        "Private_Car": 28.5,
+        "Taxi_Ridehail": 7.5
+      },
+      "raw_sum_pct": 107.8,
+      "discrepancy_pct": 7.8,
+      "normalized_mode_split_pct": {
+        "Walk": 20.87,
+        "Bicycle_Ebike": 16.98,
+        "Public_Transit": 28.76,
+        "Private_Car": 26.44,
+        "Taxi_Ridehail": 6.95
+      },
+      "normalized_sum_pct": 100.0
+    },
+    "taz_demand_and_parking": {
+      "taz_count": 16,
+      "population": 5000,
+      "daily_person_trips": 13250.0,
+      "peak_hour_person_trips": 1921.2,
+      "peak_auto_pcu_per_hr": 475.2,
+      "peak_transit_pax_per_hr": 552.5,
+      "peak_active_trips_per_hr": 727.2,
+      "production_total": 1921.19,
+      "attraction_total": 1921.19,
+      "parking_demand_spaces": 1619,
+      "recommended_parking_supply": 1781,
+      "parking_supply_demand_ratio": 1.1,
+      "taz_summary": [
+        {
+          "taz_id": 1,
+          "peak_production": 163.3,
+          "peak_attraction": 163.3
+        },
+        {
+          "taz_id": 2,
+          "peak_production": 149.85,
+          "peak_attraction": 149.85
+        },
+        {
+          "taz_id": 3,
+          "peak_production": 138.33,
+          "peak_attraction": 138.33
+        },
+        {
+          "taz_id": 4,
+          "peak_production": 130.64,
+          "peak_attraction": 130.64
+        },
+        {
+          "taz_id": 5,
+          "peak_production": 126.8,
+          "peak_attraction": 126.8
+        },
+        {
+          "taz_id": 6,
+          "peak_production": 122.96,
+          "peak_attraction": 122.96
+        },
+        {
+          "taz_id": 7,
+          "peak_production": 119.11,
+          "peak_attraction": 119.11
+        },
+        {
+          "taz_id": 8,
+          "peak_production": 115.27,
+          "peak_attraction": 115.27
+        },
+        {
+          "taz_id": 9,
+          "peak_production": 113.35,
+          "peak_attraction": 113.35
+        },
+        {
+          "taz_id": 10,
+          "peak_production": 111.43,
+          "peak_attraction": 111.43
+        },
+        {
+          "taz_id": 11,
+          "peak_production": 109.51,
+          "peak_attraction": 109.51
+        },
+        {
+          "taz_id": 12,
+          "peak_production": 107.59,
+          "peak_attraction": 107.59
+        },
+        {
+          "taz_id": 13,
+          "peak_production": 105.67,
+          "peak_attraction": 105.67
+        },
+        {
+          "taz_id": 14,
+          "peak_production": 103.74,
+          "peak_attraction": 103.74
+        },
+        {
+          "taz_id": 15,
+          "peak_production": 101.82,
+          "peak_attraction": 101.82
+        },
+        {
+          "taz_id": 16,
+          "peak_production": 101.82,
+          "peak_attraction": 101.82
+        }
+      ]
+    },
+    "transcad_artifacts": {
+      "exists": true,
+      "bin_count": 0,
+      "dcb_count": 0,
+      "bin_files": [],
+      "dcb_files": []
+    }
+  },
+  "synchro_pairs": [
+    {
+      "corridor": "Xibu_Dadao",
+      "year": "Current",
+      "base_delay_s": 110.0,
+      "opt_delay_s": 34.9,
+      "base_vc": 1.25,
+      "opt_vc": 1.06
+    },
+    {
+      "corridor": "Xibu_Dadao",
+      "year": "Year_5",
+      "base_delay_s": 168.1,
+      "opt_delay_s": 30.9,
+      "base_vc": 1.47,
+      "opt_vc": 0.82
+    },
+    {
+      "corridor": "Xifeng_Rd",
+      "year": "Current",
+      "base_delay_s": 221.9,
+      "opt_delay_s": 34.1,
+      "base_vc": 1.66,
+      "opt_vc": 1.08
+    },
+    {
+      "corridor": "Xifeng_Rd",
+      "year": "Year_5",
+      "base_delay_s": 316.4,
+      "opt_delay_s": 40.3,
+      "base_vc": 1.95,
+      "opt_vc": 1.22
+    }
+  ],
+  "figure_paths": [
+    "<repo-root>\\projects\\hxl_course_design_v1_00\\gis_bus\\viz\\figures_upgraded\\fig_hxl_gis_metric_spatial_map_300dpi.png",
+    "<repo-root>\\projects\\hxl_course_design_v1_00\\gis_bus\\viz\\figures_upgraded\\fig_hxl_gis_2panel_kpi_benchmark_300dpi.png",
+    "<repo-root>\\reports_v1_00_sim_real\\figures\\fig_synchro_delay_base_vs_opt_300dpi.png",
+    "<repo-root>\\reports_v1_00_sim_real\\figures\\fig_synchro_vc_base_vs_opt_300dpi.png",
+    "<repo-root>\\projects\\hxl_course_design_v1_00\\figures\\01_TAZ_Production_Attraction_300dpi.png",
+    "<repo-root>\\projects\\hxl_course_design_v1_00\\figures\\02_Link_Volume_300dpi.png",
+    "<repo-root>\\projects\\hxl_course_design_v1_00\\figures\\03_VC_Comparison_300dpi.png",
+    "<repo-root>\\projects\\hxl_course_design_v1_00\\figures\\04_Worst5_Delay_300dpi.png",
+    "<repo-root>\\projects\\hxl_course_design_v1_00\\figures\\05_Worst5_Queue_300dpi.png",
+    "<repo-root>\\projects\\hxl_course_design_v1_00\\figures\\06_Green_Wave_Bandwidth_300dpi.png",
+    "<repo-root>\\projects\\hxl_course_design_v1_00\\figures\\08_Xifeng_Corridor_Schematic_300dpi.png",
+    "<repo-root>/reports_v1_00_sim_real/figures/fig_simtraffic_8scenarios_queue_300dpi.png"
+  ],
+  "simtraffic_summary": [
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 3375,
+      "has_page_zero": true,
+      "max_queue_m": 287.1,
+      "avg_queue_m": 58.92,
+      "q95_queue_m": 338.3,
+      "network_queuing_penalty": 2524.0,
+      "scenario": "Xibu_Dadao__Current_with_HXL__BASE",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Current_with_HXL__BASE__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 3844,
+      "has_page_zero": true,
+      "max_queue_m": 247.8,
+      "avg_queue_m": 45.52,
+      "q95_queue_m": 266.8,
+      "network_queuing_penalty": 1158.0,
+      "scenario": "Xibu_Dadao__Current_with_HXL__OPT",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Current_with_HXL__OPT__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 3387,
+      "has_page_zero": true,
+      "max_queue_m": 292.9,
+      "avg_queue_m": 70.24,
+      "q95_queue_m": 402.0,
+      "network_queuing_penalty": 2780.0,
+      "scenario": "Xibu_Dadao__Year_5_with_HXL__BASE",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__BASE__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 4134,
+      "has_page_zero": true,
+      "max_queue_m": 244.4,
+      "avg_queue_m": 46.88,
+      "q95_queue_m": 298.1,
+      "network_queuing_penalty": 1308.0,
+      "scenario": "Xibu_Dadao__Year_5_with_HXL__OPT",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__OPT__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 3411,
+      "has_page_zero": true,
+      "max_queue_m": 298.4,
+      "avg_queue_m": 84.36,
+      "q95_queue_m": 411.6,
+      "network_queuing_penalty": 3959.0,
+      "scenario": "Xifeng_Rd__Current_with_HXL__BASE",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Current_with_HXL__BASE__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 4175,
+      "has_page_zero": true,
+      "max_queue_m": 299.8,
+      "avg_queue_m": 60.51,
+      "q95_queue_m": 344.9,
+      "network_queuing_penalty": 2591.0,
+      "scenario": "Xifeng_Rd__Current_with_HXL__OPT",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Current_with_HXL__OPT__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 3423,
+      "has_page_zero": true,
+      "max_queue_m": 301.8,
+      "avg_queue_m": 92.31,
+      "q95_queue_m": 315.0,
+      "network_queuing_penalty": 4838.0,
+      "scenario": "Xifeng_Rd__Year_5_with_HXL__BASE",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__BASE__SIMTRAFFIC.txt"
+    },
+    {
+      "simtraffic_data_available": true,
+      "report_bytes": 4393,
+      "has_page_zero": true,
+      "max_queue_m": 304.4,
+      "avg_queue_m": 71.42,
+      "q95_queue_m": 375.9,
+      "network_queuing_penalty": 3652.0,
+      "scenario": "Xifeng_Rd__Year_5_with_HXL__OPT",
+      "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__OPT__SIMTRAFFIC.txt"
+    }
+  ],
+  "vissim_summary": {
+    "stage_c_ok_count": 0,
+    "stage_c_total": 2,
+    "fresh_db_count": 0,
+    "inpx_audits": [
+      {
+        "model": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+        "bbox_audit": {
+          "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+          "sim_period_s": 600.0,
+          "num_runs": 3,
+          "bbox_span_x_m": 850.0,
+          "bbox_span_y_m": 250.0,
+          "ignored_refpoints": 2,
+          "student_bbox_ok": true,
+          "student_period_ok": true,
+          "compliant": true,
+          "issues": []
+        },
+        "eval_schema": {
+          "has_evaluation_block": true,
+          "eval_attrib": {
+            "autoCreateResultColumns": "true",
+            "boschEmiCalcAct": "false",
+            "databaseConnection": "",
+            "evalOutDir": ".",
+            "harshDecel": "-4",
+            "keepPrevResults": "KEEPALL",
+            "listAutoExportType": "FILE",
+            "nodesDelaySegmentStart": "100",
+            "pet": "5",
+            "queueBeginSpeed": "5",
+            "queueConsiderAdjacentLanes": "true",
+            "queueEndSpeed": "10",
+            "queueMaxClear": "20",
+            "queueMaxLength": "500",
+            "ttc": "1.5"
+          },
+          "collectors": {
+            "areaMeasResults": "false",
+            "areaResults": "false",
+            "dataColl": "true",
+            "delays": "false",
+            "linkResults": "true",
+            "mesoEvaluationConfig": "false",
+            "nodeResults": "false",
+            "odPairs": "false",
+            "parkLotGrps": "false",
+            "parkLots": "false",
+            "parkRoutDecs": "false",
+            "parkSpcs": "false",
+            "pedGridCell": "false",
+            "pedNetPerf": "false",
+            "pedTravTms": "false",
+            "queues": "true",
+            "vehInps": "false",
+            "vehNetPerf": "true",
+            "vehTravTms": "true",
+            "nodeEval": "true"
+          }
+        }
+      },
+      {
+        "model": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+        "bbox_audit": {
+          "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+          "sim_period_s": 600.0,
+          "num_runs": 3,
+          "bbox_span_x_m": 850.0,
+          "bbox_span_y_m": 250.0,
+          "ignored_refpoints": 2,
+          "student_bbox_ok": true,
+          "student_period_ok": true,
+          "compliant": true,
+          "issues": []
+        },
+        "eval_schema": {
+          "has_evaluation_block": true,
+          "eval_attrib": {
+            "autoCreateResultColumns": "true",
+            "boschEmiCalcAct": "false",
+            "databaseConnection": "",
+            "evalOutDir": ".",
+            "harshDecel": "-4",
+            "keepPrevResults": "KEEPALL",
+            "listAutoExportType": "FILE",
+            "nodesDelaySegmentStart": "100",
+            "pet": "5",
+            "queueBeginSpeed": "5",
+            "queueConsiderAdjacentLanes": "true",
+            "queueEndSpeed": "10",
+            "queueMaxClear": "20",
+            "queueMaxLength": "500",
+            "ttc": "1.5"
+          },
+          "collectors": {
+            "areaMeasResults": "false",
+            "areaResults": "false",
+            "dataColl": "true",
+            "delays": "false",
+            "linkResults": "true",
+            "mesoEvaluationConfig": "false",
+            "nodeResults": "false",
+            "odPairs": "false",
+            "parkLotGrps": "false",
+            "parkLots": "false",
+            "parkRoutDecs": "false",
+            "parkSpcs": "false",
+            "pedGridCell": "false",
+            "pedNetPerf": "false",
+            "pedTravTms": "false",
+            "queues": "true",
+            "vehInps": "false",
+            "vehNetPerf": "true",
+            "vehTravTms": "true",
+            "nodeEval": "true"
+          }
+        }
+      }
+    ],
+    "modal_records": [
+      {
+        "model": "HXL_Xifeng_BASE.inpx",
+        "phase": "before_trigger",
+        "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+        "child_texts": [
+          "起始页",
+          "技术支持服务",
+          "最近使用的文件",
+          "路网编辑器",
+          "路网对象",
+          "层",
+          "背景",
+          "3D-信息牌",
+          "快速预览",
+          "鹰眼图",
+          "登录",
+          "fov = 45.0"
+        ]
+      },
+      {
+        "model": "HXL_Xifeng_BASE.inpx",
+        "phase": "trigger",
+        "title": "打开文件",
+        "child_texts": [
+          "命名空间树状控制项",
+          "导航窗格",
+          "Shell Preview Extension Host",
+          "ShellView",
+          "文件名(&N):",
+          "文件类型(&T):",
+          "打开(&O)",
+          "取消",
+          "帮助(&H)",
+          "导航按钮",
+          "上区段",
+          "地址: <legacy-root>\\ytlj\\runs\\ytlj_student\\S6_8slices",
+          "地址区段"
+        ]
+      },
+      {
+        "model": "HXL_Xifeng_OPT.inpx",
+        "phase": "before_trigger",
+        "title": "读取文件",
+        "child_texts": [
+          "读取文件...",
+          "取消"
+        ]
+      },
+      {
+        "model": "HXL_Xifeng_OPT.inpx",
+        "phase": "before_trigger",
+        "title": "",
+        "child_texts": [
+          "Vissim 碰到了一些问题，需要重新启动。我们对于带来的不便深感抱歉.",
+          "你正在工作的数据可能要丢失。因此请以另外一个不同的文件名来保存数据.\nRestart Vissim and ensure that the saved data is complete. If not, use a complete copy of your data that was saved previously.",
+          "Please contact support.",
+          "Vissim has generated an error report that you can send to PTV to help us improve Vissim.\n\nClick on 'Report Error' to open the Vissim hotline form in the Internet including the error report generated by Vissim. Please complete the form by providing the missing data.\n请包含所有你出现问题之前进行过的步骤。此外，如果你能够提供INPX文件的话，将对我们帮助很大 (以及所有的相关文件).\n\n感谢你的合作.",
+          "报告错误",
+          "关闭"
+        ]
+      },
+      {
+        "model": "HXL_Xifeng_OPT.inpx",
+        "phase": "trigger",
+        "title": "VISSIM",
+        "child_texts": [
+          "是",
+          "否"
+        ]
+      },
+      {
+        "model": "HXL_Xifeng_OPT.inpx",
+        "phase": "trigger",
+        "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+        "child_texts": [
+          "起始页",
+          "技术支持服务",
+          "最近使用的文件",
+          "Chrome Legacy Window",
+          "路网编辑器",
+          "路网对象",
+          "层",
+          "背景",
+          "3D-信息牌",
+          "快速预览",
+          "鹰眼图",
+          "登录",
+          "fov = 45.0"
+        ]
+      },
+      {
+        "model": "HXL_Xifeng_OPT.inpx",
+        "phase": "after_trigger",
+        "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+        "child_texts": [
+          "起始页",
+          "技术支持服务",
+          "最近使用的文件",
+          "版本发布说明",
+          "下载",
+          "有新的升级包 (PTV Vissim 26.00-11).",
+          "路网编辑器",
+          "路网对象",
+          "层",
+          "背景",
+          "3D-信息牌",
+          "快速预览",
+          "鹰眼图",
+          "登录",
+          "fov = 45.0"
+        ]
+      }
+    ],
+    "conclusion": "Student-compliant inputs loaded; no fresh .db/.att produced; blocking dialogs preserved verbatim."
+  }
+}

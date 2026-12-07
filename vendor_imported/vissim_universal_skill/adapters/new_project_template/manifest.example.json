@@ -1,0 +1,16 @@
+{
+  "adapter": "new_project_template",
+  "project_id": "my_new_project",
+  "project_title": "New Project Template",
+  "description": "复制本清单到项目目录，修改 topology / scenarios 后即可由 orchestrator 无人值守执行。",
+  "topology": {
+    "type": "single_intersection"
+  },
+  "scenarios": [
+    {
+      "id": "S0_Base",
+      "label": "Baseline",
+      "overrides": {}
+    }
+  ]
+}

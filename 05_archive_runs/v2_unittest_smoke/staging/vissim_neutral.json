@@ -1,0 +1,62 @@
+{
+  "schema": "vissim-neutral-network/1.0",
+  "scenario_id": "OPT",
+  "student_edition_safe": true,
+  "sim_period_sec": 600,
+  "signal_plans": [
+    {
+      "INTID": 101,
+      "cycle_sec": 100,
+      "offset_sec": 0,
+      "splits": [
+        28,
+        32,
+        22,
+        18
+      ]
+    },
+    {
+      "INTID": 102,
+      "cycle_sec": 100,
+      "offset_sec": 24,
+      "splits": [
+        26,
+        34,
+        22,
+        18
+      ]
+    }
+  ],
+  "turning_volumes": [
+    {
+      "INTID": 101,
+      "NBL": 145,
+      "NBT": 620,
+      "NBR": 110,
+      "SBL": 130,
+      "SBT": 590,
+      "SBR": 95,
+      "EBL": 180,
+      "EBT": 740,
+      "EBR": 120,
+      "WBL": 165,
+      "WBT": 710,
+      "WBR": 105
+    },
+    {
+      "INTID": 102,
+      "NBL": 120,
+      "NBT": 580,
+      "NBR": 90,
+      "SBL": 115,
+      "SBT": 560,
+      "SBR": 85,
+      "EBL": 160,
+      "EBT": 700,
+      "EBR": 110,
+      "WBL": 150,
+      "WBT": 680,
+      "WBR": 95
+    }
+  ]
+}

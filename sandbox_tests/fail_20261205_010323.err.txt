@@ -1,0 +1,3 @@
+Page.goto: net::ERR_TIMED_OUT at https://gemini.google.com/app
+Call log:
+navigating to "https://gemini.google.com/app", waiting until "domcontentloaded"

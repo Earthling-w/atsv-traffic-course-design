@@ -1,0 +1,142 @@
+{
+  "verdict": "m",
+  "verdict_statement": "QLEN and QLENMAX are queue LENGTHS in the network short length unit (unitLenShort = METERS); they are not vehicle counts. QSTOPS is the separate queue-stop counter.",
+  "models": {
+    "BASE": {
+      "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_BASE.inpx",
+      "inpx_sha256": "95bf7c3e793f2413f361e69452626eada38458f3d6e78f2443601761872e0017",
+      "unitLenShort": "METERS",
+      "unitLenLong": "KILOMETERS",
+      "unitLenVeryShort": "MILLIMETERS",
+      "unitSpeed": "KILOMETERSPERHOUR",
+      "qlen_physical_unit": "m",
+      "qlen_verdict_basis": "netPara.unitLenShort=METERS",
+      "length_factor_to_metre": 1.0,
+      "queue_config": {
+        "queueBeginSpeed": "5",
+        "queueEndSpeed": "10",
+        "queueMaxLength": "500",
+        "queueMaxClear": "20",
+        "queueConsiderAdjacentLanes": "true",
+        "autoCreateResultColumns": "true"
+      },
+      "db_queue_summary": {
+        "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_BASE.results\\1.db",
+        "exists": true,
+        "queue_table": true,
+        "columns": [
+          "ARG_TIMEINTERVAL",
+          "OBJECT_ID",
+          "QLEN",
+          "QLENMAX",
+          "QSTOPS"
+        ],
+        "queue_counters": 36,
+        "time_intervals": 1,
+        "QLEN": {
+          "n": 36,
+          "min": 0.0,
+          "max": 2.3467,
+          "mean": 0.68
+        },
+        "QLENMAX": {
+          "n": 36,
+          "min": 0.0,
+          "max": 7.2382,
+          "mean": 3.5004
+        },
+        "QSTOPS": {
+          "n": 36,
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 0.8056
+        }
+      },
+      "evidence": [
+        "<netPara unitLenShort=\"METERS\"> declares the short length unit as m.",
+        "Queue-counter configuration queueMaxLength=500 is a length threshold in m, not a vehicle count (PTV VISSIM queue counters stop measuring at this physical distance).",
+        "queueMaxClear=20 m (clearance distance between separated queue segments).",
+        "queueBeginSpeed=5 / queueEndSpeed=10 km/h are speed thresholds used to decide whether a vehicle is queued; they do not change the output unit.",
+        "SQLite QUEUECOUNTER_EvaluationTimeInterval exposes QLEN / QLENMAX / QSTOPS with no separate vehicle-count column, so queue length and queue stop count are reported separately.",
+        "Observed QLENMAX ceiling is 7.24, i.e. about 1.01 standard passenger-car lengths including headway (7.14 m); a vehicle-count reading would be non-integral and inconsistent with this table."
+      ],
+      "note": "PTV VISSIM QUEUECOUNTER QLEN/QLENMAX are queue LENGTHS expressed in unitLenShort (m); they are not vehicle counts. QSTOPS is the separate queue-stop counter."
+    },
+    "OPT": {
+      "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_OPT.inpx",
+      "inpx_sha256": "c9b9241e7b8da9ff01b412cf62688889f08a6e7dd953ba980d6a846d2cf96512",
+      "unitLenShort": "METERS",
+      "unitLenLong": "KILOMETERS",
+      "unitLenVeryShort": "MILLIMETERS",
+      "unitSpeed": "KILOMETERSPERHOUR",
+      "qlen_physical_unit": "m",
+      "qlen_verdict_basis": "netPara.unitLenShort=METERS",
+      "length_factor_to_metre": 1.0,
+      "queue_config": {
+        "queueBeginSpeed": "5",
+        "queueEndSpeed": "10",
+        "queueMaxLength": "500",
+        "queueMaxClear": "20",
+        "queueConsiderAdjacentLanes": "true",
+        "autoCreateResultColumns": "true"
+      },
+      "db_queue_summary": {
+        "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_OPT.results\\1.db",
+        "exists": true,
+        "queue_table": true,
+        "columns": [
+          "ARG_TIMEINTERVAL",
+          "OBJECT_ID",
+          "QLEN",
+          "QLENMAX",
+          "QSTOPS"
+        ],
+        "queue_counters": 36,
+        "time_intervals": 1,
+        "QLEN": {
+          "n": 36,
+          "min": 0.0,
+          "max": 3.0114,
+          "mean": 0.3222
+        },
+        "QLENMAX": {
+          "n": 36,
+          "min": 0.0,
+          "max": 6.9595,
+          "mean": 1.4681
+        },
+        "QSTOPS": {
+          "n": 36,
+          "min": 0.0,
+          "max": 4.0,
+          "mean": 0.4722
+        }
+      },
+      "evidence": [
+        "<netPara unitLenShort=\"METERS\"> declares the short length unit as m.",
+        "Queue-counter configuration queueMaxLength=500 is a length threshold in m, not a vehicle count (PTV VISSIM queue counters stop measuring at this physical distance).",
+        "queueMaxClear=20 m (clearance distance between separated queue segments).",
+        "queueBeginSpeed=5 / queueEndSpeed=10 km/h are speed thresholds used to decide whether a vehicle is queued; they do not change the output unit.",
+        "SQLite QUEUECOUNTER_EvaluationTimeInterval exposes QLEN / QLENMAX / QSTOPS with no separate vehicle-count column, so queue length and queue stop count are reported separately.",
+        "Observed QLENMAX ceiling is 6.96, i.e. about 0.97 standard passenger-car lengths including headway (7.14 m); a vehicle-count reading would be non-integral and inconsistent with this table."
+      ],
+      "note": "PTV VISSIM QUEUECOUNTER QLEN/QLENMAX are queue LENGTHS expressed in unitLenShort (m); they are not vehicle counts. QSTOPS is the separate queue-stop counter."
+    }
+  },
+  "measured_ranges": {
+    "BASE": {
+      "QLEN_mean_m": 0.68,
+      "QLEN_max_m": 2.3467,
+      "QLENMAX_max_m": 7.2382,
+      "QSTOPS_mean": 0.8056,
+      "queue_counters": 36
+    },
+    "OPT": {
+      "QLEN_mean_m": 0.3222,
+      "QLEN_max_m": 3.0114,
+      "QLENMAX_max_m": 6.9595,
+      "QSTOPS_mean": 0.4722,
+      "queue_counters": 36
+    }
+  }
+}

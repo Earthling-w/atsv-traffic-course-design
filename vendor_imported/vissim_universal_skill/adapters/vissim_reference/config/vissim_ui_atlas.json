@@ -1,0 +1,11 @@
+{
+  "schema_version": "4.0",
+  "description": "VISSIM UI 图谱占位。首次实机探测后按 Synchro 样例结构填写：win32_text / ocr+roi / fallback_rx,ry。",
+  "main_window": {
+    "class": "",
+    "status": "PENDING_ON_SITE_CALIBRATION"
+  },
+  "ribbon_tabs": {},
+  "ribbon_actions": {},
+  "dialogs": {}
+}

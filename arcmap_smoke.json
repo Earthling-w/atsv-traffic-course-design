@@ -1,0 +1,53 @@
+﻿{
+  "layers": [
+    {
+      "shape_type": "Polyline",
+      "dbf_10char_ok": true,
+      "name": "SiouxFalls_Links.shp",
+      "fields": [
+        "FID",
+        "Shape",
+        "ID",
+        "From_Node",
+        "To_Node",
+        "Dir",
+        "Capacity",
+        "Length",
+        "Time",
+        "Alpha",
+        "Beta"
+      ],
+      "crs_name": "Unknown",
+      "crs_type": "Unknown",
+      "feature_count": 76,
+      "long_fields": [],
+      "crs_factory_code": 0
+    },
+    {
+      "shape_type": "Point",
+      "dbf_10char_ok": true,
+      "name": "SiouxFalls_Nodes.shp",
+      "fields": [
+        "FID",
+        "Shape",
+        "ID"
+      ],
+      "crs_name": "Unknown",
+      "crs_type": "Unknown",
+      "feature_count": 24,
+      "long_fields": [],
+      "crs_factory_code": 0
+    }
+  ],
+  "layer_count": 2,
+  "shp_dir": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls_Shapefiles",
+  "arcpy_version": "10.8",
+  "filename_scan": {
+    "exists": true,
+    "root": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls_Shapefiles",
+    "total": 8,
+    "corrupted_count": 0,
+    "corrupted": [],
+    "clean_count": 8
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "project_id": "single_intersection_template",
+  "project_title": "Single Intersection Signal Optimization & Phase Comparison",
+  "description": "Template for single-intersection experiments or course designs (control modes, saturation flow sweeps, dual-ring green split shifts, and SimTraffic left-turn bay spillback).",
+  "topology": {
+    "type": "single_intersection"
+  },
+  "scenarios": [
+    {
+      "id": "S0_Pretimed_Base",
+      "label": "Pretimed Baseline (C=100s)",
+      "force_pretimed_f5": true,
+      "optimize_mode": "splits",
+      "hcm_version": "HCM 6th",
+      "run_simtraffic": false,
+      "overrides": {
+        "control_type": 0,
+        "cycle": 100,
+        "sat_flow": 1900,
+        "bay_length_m": {"EBL": 45, "WBL": 45, "NBL": 35, "SBL": 35}
+      }
+    },
+    {
+      "id": "S1_Actuated_Opt",
+      "label": "Actuated Optimized (Bay=60m)",
+      "force_pretimed_f5": false,
+      "optimize_mode": "network",
+      "hcm_version": "HCM 6th",
+      "run_simtraffic": true,
+      "simtraffic_seeds": 3,
+      "overrides": {
+        "control_type": 3,
+        "cycle": 100,
+        "sat_flow": 1900,
+        "bay_length_m": {"EBL": 60, "WBL": 60, "NBL": 45, "SBL": 45}
+      }
+    },
+    {
+      "id": "S2_MajorSplit_Plus4s",
+      "label": "Dual-Ring Major +4s Shift",
+      "split_shift_from": "S0_Pretimed_Base",
+      "delta_sec": 4.0,
+      "force_pretimed_f5": true,
+      "hcm_version": "HCM 6th",
+      "run_simtraffic": false
+    },
+    {
+      "id": "S3_SplitPhasing",
+      "label": "Split Phasing (HCM 2000)",
+      "is_split_phasing": true,
+      "optimize_mode": "splits",
+      "hcm_version": "HCM 2000",
+      "overrides": {
+        "lead_lag": "split",
+        "cycle": 110
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "model": "HXL_Xifeng_BASE.inpx",
+  "ok": false,
+  "filter_revealed": true,
+  "msg_panel_closed": true,
+  "saved_inpx_once": false,
+  "f5_sent": true,
+  "msg_rows": [
+    [
+      "05.12.2026 17:48:55",
+      "警告",
+      "",
+      "",
+      "未知的元素 nodeEval ，在 <repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8\\HXL_Xifeng_BASE.inpx里发现了。该元素将被忽略."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "车道",
+      "8001-1, 8001-2",
+      "Connector \"8001: B_EB_0_0\": The lanes \"8001 - 1\" and \"8001 - 2\" must not have any shared From-lanes."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "车道",
+      "8001-1, 8001-2",
+      "Connector \"8001: B_EB_0_0\": The lanes \"8001 - 1\" and \"8001 - 2\" must not have any shared To-lanes."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "车道",
+      "8001-1, 8001-3",
+      "Connector \"8001: B_EB_0_0\": The lanes \"8001 - 1\" and \"8001 - 3\" must not have any shared From-lanes."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "车道",
+      "8001-1, 8001-3",
+      "Connector \"8001: B_EB_0_0\": The lanes \"8001 - 1\" and \"8001 - 3\" must not have any shared To-lanes."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "车道",
+      "8001-2, 8001-3",
+      "Connector \"8001: B_EB_0_0\": The lanes \"8001 - 2\" and \"8001 - 3\" must not have any shared From-lanes."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "车道",
+      "8001-2, 8001-3",
+      "Connector \"8001: B_EB_0_0\": The lanes \"8001 - 2\" and \"8001 - 3\" must not have any shared To-lanes."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "车道",
+      "8001-2",
+      "Connector \"8001: B_EB_0_0\": The From-lanes of the lanes \"8001 - 1\" and \"8001 - 2\" must be in ascending order and must not contain a gap."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "车道",
+      "8001-2",
+      "Connector \"8001: B_EB_0_0\": The To-lanes of the lanes \"8001 - 1\" and \"8001 - 2\" must be in ascending order and must not contain a gap."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "车道",
+      "8001-3",
+      "Connector \"8001: B_EB_0_0\": The From-lanes of the lanes \"8001 - 2\" and \"8001 - 3\" must be in ascending order and must not contain a gap."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "车道",
+      "8001-3",
+      "Connector \"8001: B_EB_0_0\": The To-lanes of the lanes \"8001 - 2\" and \"8001 - 3\" must be in ascending order and must not contain a gap."
+    ],
+    [
+      "05.12.2026 17:48:55",
+      "错误",
+      "",
+      "",
+      "文件<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8\\HXL_Xifeng_BASE.inpx无法读取."
+    ]
+  ],
+  "listview_reads": [
+    {
+      "top": 2756106,
+      "top_title": "",
+      "hwnd": 20122232,
+      "cls": "WindowsForms10.SysListView32.app.0.116cb88_r43_ad1",
+      "count": 12,
+      "rows": 12,
+      "cols": 5
+    }
+  ],
+  "events": [
+    {
+      "action": "clicked_show",
+      "button": "&显示"
+    },
+    {
+      "action": "listview_rows_read",
+      "rows": 12
+    },
+    {
+      "action": "msg_panel_candidate",
+      "hwnd": 372837876,
+      "cls": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "",
+      "rect": [
+        912,
+        499,
+        1656,
+        901
+      ]
+    },
+    {
+      "action": "closed_msg_panel",
+      "hwnd": 372837876
+    },
+    {
+      "action": "sent_ctrl_q_and_f5"
+    }
+  ],
+  "outputs": {
+    "db": [],
+    "att": [],
+    "rsr": [],
+    "kna": [],
+    "npe": [],
+    "fzp": [],
+    "err": []
+  },
+  "work_files": [
+    "HXL_Xifeng_BASE.inpx",
+    "HXL_Xifeng_OPT.inpx"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "phase": "phase4-stage-a",
+  "runs": [
+    {
+      "scenario_id": "Xifeng_Rd__Year_5_with_HXL__BASE",
+      "syn": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__BASE.syn",
+      "ok": false,
+      "stale_history_removed": 0,
+      "sim_prepatch": {
+        "patched": false,
+        "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__BASE.sim",
+        "found_existing_intsel": true,
+        "changes": []
+      },
+      "utdf_to_syn": {
+        "ok": true,
+        "utdf": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__BASE.utdf.csv",
+        "syn": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__BASE.syn",
+        "launch_mode": "cmdline",
+        "pid": 52968
+      },
+      "launch": {
+        "ok": true,
+        "action": "launch_simtraffic"
+      },
+      "error": "Timed out waiting for SimTraffic 11 main frame (TST7FrameWnd).",
+      "elapsed_sec": 75.15
+    }
+  ],
+  "ok_count": 0,
+  "total": 1,
+  "batch_audit": {
+    "total_reports": 7,
+    "valid_queue_reports": 0,
+    "all_8_passed": false,
+    "scenarios": [
+      {
+        "simtraffic_data_available": false,
+        "report_bytes": 1273,
+        "has_page_zero": true,
+        "max_queue_m": null,
+        "avg_queue_m": null,
+        "q95_queue_m": null,
+        "network_queuing_penalty": 0.0,
+        "scenario": "Xibu_Dadao__Current_with_HXL__BASE",
+        "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Current_with_HXL__BASE__SIMTRAFFIC.txt"
+      },
+      {
+        "simtraffic_data_available": false,
+        "report_bytes": 1273,
+        "has_page_zero": true,
+        "max_queue_m": null,
+        "avg_queue_m": null,
+        "q95_queue_m": null,
+        "network_queuing_penalty": 0.0,
+        "scenario": "Xibu_Dadao__Current_with_HXL__OPT",
+        "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Current_with_HXL__OPT__SIMTRAFFIC.txt"
+      },
+      {
+        "simtraffic_data_available": false,
+        "report_bytes": 1273,
+        "has_page_zero": true,
+        "max_queue_m": null,
+        "avg_queue_m": null,
+        "q95_queue_m": null,
+        "network_queuing_penalty": 0.0,
+        "scenario": "Xibu_Dadao__Year_5_with_HXL__BASE",
+        "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__BASE__SIMTRAFFIC.txt"
+      },
+      {
+        "simtraffic_data_available": false,
+        "report_bytes": 1273,
+        "has_page_zero": true,
+        "max_queue_m": null,
+        "avg_queue_m": null,
+        "q95_queue_m": null,
+        "network_queuing_penalty": 0.0,
+        "scenario": "Xibu_Dadao__Year_5_with_HXL__OPT",
+        "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__OPT__SIMTRAFFIC.txt"
+      },
+      {
+        "simtraffic_data_available": false,
+        "report_bytes": 1273,
+        "has_page_zero": true,
+        "max_queue_m": null,
+        "avg_queue_m": null,
+        "q95_queue_m": null,
+        "network_queuing_penalty": 0.0,
+        "scenario": "Xifeng_Rd__Current_with_HXL__BASE",
+        "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Current_with_HXL__BASE__SIMTRAFFIC.txt"
+      },
+      {
+        "simtraffic_data_available": false,
+        "report_bytes": 1273,
+        "has_page_zero": true,
+        "max_queue_m": null,
+        "avg_queue_m": null,
+        "q95_queue_m": null,
+        "network_queuing_penalty": 0.0,
+        "scenario": "Xifeng_Rd__Current_with_HXL__OPT",
+        "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Current_with_HXL__OPT__SIMTRAFFIC.txt"
+      },
+      {
+        "simtraffic_data_available": false,
+        "report_bytes": 1273,
+        "has_page_zero": true,
+        "max_queue_m": null,
+        "avg_queue_m": null,
+        "q95_queue_m": null,
+        "network_queuing_penalty": 0.0,
+        "scenario": "Xifeng_Rd__Year_5_with_HXL__OPT",
+        "file": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__OPT__SIMTRAFFIC.txt"
+      }
+    ]
+  }
+}

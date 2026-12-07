@@ -1,0 +1,37 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\begin{document}
+\section*{Urban Corridor Traffic Planning and Key Intersection Improvement Simulation Report}
+\begin{table}[htbp]
+\centering
+\caption{Table 1. Corridor Intersection Performance Comparison (Baseline vs. Optimized)}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Intersection} & \textbf{BASE Delay (s)} & \textbf{OPT Delay (s)} & \textbf{Delay Reduction (\%)} & \textbf{OPT LOS} \\
+\midrule
+Int. 101 & 52.4 & 31.4 & -40.1\% & C \\
+Int. 102 & 46.8 & 27.8 & -40.6\% & C \\
+Int. 103 & 41.2 & 25.1 & -39.1\% & C \\
+Int. 104 & 49.5 & 29.6 & -40.2\% & C \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Table 2. TransCAD vs. VISSIM Link Flow Calibration (GEH)}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Link ID} & \textbf{TransCAD (veh/h)} & \textbf{VISSIM (veh/h)} & \textbf{GEH} & \textbf{Status} \\
+\midrule
+L101 & 1420 & 1395 & 0.666 & PASS \\
+L102 & 1280 & 1310 & 0.834 & PASS \\
+L103 & 960 & 940 & 0.649 & PASS \\
+L104 & 1150 & 1125 & 0.741 & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}

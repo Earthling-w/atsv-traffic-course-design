@@ -1,0 +1,83 @@
+{
+  "1280x1392@dpi1.00": {
+    "synchro_ribbon_tabs/Transfer": {
+      "rx": 0.18153,
+      "ry": 0.03738,
+      "matched": "Transfer"
+    },
+    "synchro_ribbon_tabs/Optimize": {
+      "rx": 0.24257,
+      "ry": 0.03738,
+      "matched": "Optimize"
+    },
+    "synchro_ribbon_tabs/Reports": {
+      "rx": 0.30203,
+      "ry": 0.03738,
+      "matched": "Reports"
+    },
+    "synchro_ribbon_actions/Report_Intersection": {
+      "rx": 0.03599,
+      "ry": 0.08411,
+      "matched": "Intersection"
+    },
+    "synchro_ribbon_actions/Report_HCM6th": {
+      "rx": 0.15649,
+      "ry": 0.09633,
+      "matched": "6th"
+    },
+    "synchro_ribbon_actions/Transfer_UTDF_Import": {
+      "rx": 0.19014,
+      "ry": 0.09633,
+      "matched": "Combined"
+    },
+    "simtraffic_controls/Menu_Reports": {
+      "rx": 0.31064,
+      "ry": 0.03738,
+      "matched": "Reports"
+    }
+  },
+  "1280x1376@dpi1.00": {
+    "synchro_ribbon_tabs/Reports": {
+      "rx": 0.30203,
+      "ry": 0.03738,
+      "matched": "Reports"
+    },
+    "synchro_ribbon_actions/Report_Intersection": {
+      "rx": 0.03599,
+      "ry": 0.08411,
+      "matched": "Intersection"
+    },
+    "simtraffic_controls/Menu_Reports": {
+      "rx": 0.38841,
+      "ry": 0.04717,
+      "matched": "Reports"
+    },
+    "synchro_ribbon_tabs/Transfer": {
+      "rx": 0.22709,
+      "ry": 0.04644,
+      "matched": "Transfer"
+    },
+    "synchro_ribbon_actions/Transfer_UTDF_Import": {
+      "rx": 0.23806,
+      "ry": 0.12119,
+      "matched": "Combined"
+    },
+    "synchro_ribbon_actions/Report_HCM6th": {
+      "rx": 0.15649,
+      "ry": 0.09633,
+      "matched": "6th"
+    }
+  },
+  "1280x1360@dpi1.00": {
+    "synchro_ribbon_tabs/Reports": {
+      "rx": 0.30203,
+      "ry": 0.03738,
+      "matched": "Reports"
+    },
+    "synchro_ribbon_actions/Report_Intersection": {
+      "rx": 0.04542,
+      "ry": 0.10775,
+      "matched": "Intersection"
+    }
+  }
+}

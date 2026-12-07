@@ -1,0 +1,26 @@
+{
+  "ok_count": 1,
+  "total": 1,
+  "queue_available_count": 0,
+  "audits": [
+    {
+      "simtraffic_data_available": false,
+      "empty_reason": "page_zero_empty_report",
+      "report_bytes": 1273,
+      "has_page_zero": true,
+      "max_queue_m": null,
+      "avg_queue_m": null,
+      "q95_queue_m": null,
+      "max_link_distance_m": null,
+      "network_queuing_penalty": 0.0,
+      "queue_row_values_count": 0,
+      "scenario_id": "Xifeng_Rd__Year_5_with_HXL__BASE"
+    }
+  ],
+  "orchestrator_rc": 0,
+  "patch_install": {
+    "installed": true,
+    "already": false,
+    "probe": "<repo-root>\\phase3_fix_kit\\ATSV_Workbuddy_Phase3_Fix_v1.00\\simtraffic_fix\\simtraffic_empty_report_probe.py"
+  }
+}

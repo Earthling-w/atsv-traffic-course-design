@@ -1,0 +1,55 @@
+{
+  "schema_version": "3.0",
+  "description": "Resolution- and window-size-independent UI atlas for Synchro 11 and SimTraffic 11. Each target defines Win32 control hints, dynamic OCR keywords + relative ROI [x1, y1, x2, y2], and fallback normalized client-area ratios [rx, ry] (plus ribbon fixed-height fallback).",
+  "window_classes": {
+    "synchro_main": "TfrmSynchroMain",
+    "synchro_splash": "TfrmSplash",
+    "report_setup": "TfrmReportSetup",
+    "report_preview": "SIM_ReportPreview",
+    "file_dialog": "#32770",
+    "node_status": "pnlNodeIntersection",
+    "simtraffic_main": ["SimTraffic", "Afx:", "TfrmSimTraffic"]
+  },
+  "synchro_ribbon_tabs": {
+    "File":     {"ocr": ["File"],     "roi": [0.0, 0.0, 0.65, 0.10], "fallback_abs_y": 51, "fallback_rx": 0.022, "fallback_ry": 0.037},
+    "Home":     {"ocr": ["Home"],     "roi": [0.0, 0.0, 0.65, 0.10], "fallback_abs_y": 51, "fallback_rx": 0.071, "fallback_ry": 0.037},
+    "Options":  {"ocr": ["Options"],  "roi": [0.0, 0.0, 0.65, 0.10], "fallback_abs_y": 51, "fallback_rx": 0.123, "fallback_ry": 0.037},
+    "Transfer": {"ocr": ["Transfer"], "roi": [0.0, 0.0, 0.65, 0.10], "fallback_abs_y": 51, "fallback_rx": 0.181, "fallback_ry": 0.037},
+    "Optimize": {"ocr": ["Optimize"], "roi": [0.0, 0.0, 0.65, 0.10], "fallback_abs_y": 51, "fallback_rx": 0.241, "fallback_ry": 0.037},
+    "Reports":  {"ocr": ["Reports"],  "roi": [0.0, 0.0, 0.65, 0.10], "fallback_abs_y": 51, "fallback_rx": 0.302, "fallback_ry": 0.037},
+    "Help":     {"ocr": ["Help"],     "roi": [0.0, 0.0, 0.65, 0.10], "fallback_abs_y": 51, "fallback_rx": 0.351, "fallback_ry": 0.037}
+  },
+  "synchro_ribbon_actions": {
+    "Optimize_Splits":      {"tab": "Optimize", "ocr": ["Splits", "Optimize Splits"],      "roi": [0.0, 0.04, 0.55, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.031, "fallback_ry": 0.086},
+    "Optimize_Cycle":       {"tab": "Optimize", "ocr": ["Cycle", "Network Cycle"],         "roi": [0.0, 0.04, 0.55, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.085, "fallback_ry": 0.086},
+    "Optimize_Offsets":     {"tab": "Optimize", "ocr": ["Offsets", "Network Offsets"],     "roi": [0.0, 0.04, 0.55, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.145, "fallback_ry": 0.086},
+    "Partition_Network":    {"tab": "Optimize", "ocr": ["Partition", "Partition Network"], "roi": [0.0, 0.04, 0.70, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.215, "fallback_ry": 0.086},
+    "Transfer_SimTraffic":  {"tab": "Transfer", "ocr": ["SimTraffic"],                     "roi": [0.0, 0.04, 0.45, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.035, "fallback_ry": 0.086},
+    "Transfer_UTDF_Import": {"tab": "Transfer", "ocr": ["Data Access", "Combined", "Import"], "roi": [0.0, 0.04, 0.55, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.120, "fallback_ry": 0.086},
+    "Report_Intersection":  {"tab": "Reports",  "ocr": ["Intersection", "Lanes"],          "roi": [0.0, 0.04, 0.55, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.037, "fallback_ry": 0.086},
+    "Report_HCM2000":       {"tab": "Reports",  "ocr": ["HCM 2000", "2000"],               "roi": [0.0, 0.04, 0.55, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.086, "fallback_ry": 0.086},
+    "Report_HCM2010":       {"tab": "Reports",  "ocr": ["HCM 2010", "2010"],               "roi": [0.0, 0.04, 0.55, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.121, "fallback_ry": 0.086},
+    "Report_HCM6th":        {"tab": "Reports",  "ocr": ["HCM 6th", "6th"],                 "roi": [0.0, 0.04, 0.55, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.156, "fallback_ry": 0.086},
+    "Report_Arterial":      {"tab": "Reports",  "ocr": ["Arterial", "Network"],            "roi": [0.0, 0.04, 0.65, 0.18], "fallback_abs_y": 120, "fallback_rx": 0.235, "fallback_ry": 0.086}
+  },
+  "dialogs": {
+    "TfrmReportSetup": {
+      "Save_Text": {"win32_text": ["Save Text", "Save &Text"], "ocr": ["Save Text"], "roi": [0.30, 0.60, 0.85, 0.95], "fallback_rx": 0.51, "fallback_ry": 0.74},
+      "Preview":   {"win32_text": ["Preview", "&Preview"],     "ocr": ["Preview"],   "roi": [0.10, 0.60, 0.65, 0.95], "fallback_rx": 0.30, "fallback_ry": 0.74},
+      "Close":     {"win32_text": ["Close", "Cancel"],         "ocr": ["Close", "Cancel"], "roi": [0.55, 0.60, 0.98, 0.95], "fallback_rx": 0.75, "fallback_ry": 0.74}
+    },
+    "F5_Timing_Window": {
+      "Control_Type":   {"ocr": ["Control Type"],   "roi": [0.02, 0.18, 0.45, 0.50], "x_offset_ratio": 0.12, "fallback_rx": 0.195, "fallback_ry": 0.298},
+      "Cycle_Length":   {"ocr": ["Cycle Length"],   "roi": [0.02, 0.20, 0.45, 0.55], "x_offset_ratio": 0.12, "fallback_rx": 0.213, "fallback_ry": 0.312},
+      "Optimize_Cycle": {"ocr": ["Optimize Cycle"], "roi": [0.02, 0.22, 0.45, 0.58], "x_offset_ratio": 0.00, "fallback_rx": 0.189, "fallback_ry": 0.345}
+    }
+  },
+  "simtraffic_controls": {
+    "Menu_Options":   {"ocr": ["Options"],    "roi": [0.0, 0.0, 0.60, 0.12], "fallback_rx": 0.15, "fallback_ry": 0.04},
+    "Menu_Simulate":  {"ocr": ["Simulate"],   "roi": [0.0, 0.0, 0.60, 0.12], "fallback_rx": 0.22, "fallback_ry": 0.04},
+    "Menu_Reports":   {"ocr": ["Reports"],    "roi": [0.0, 0.0, 0.60, 0.12], "fallback_rx": 0.30, "fallback_ry": 0.04},
+    "Action_Record":  {"ocr": ["Record"],     "roi": [0.0, 0.03, 0.60, 0.35], "fallback_rx": 0.22, "fallback_ry": 0.12},
+    "Action_Intervals": {"ocr": ["Intervals", "Seeding"], "roi": [0.0, 0.03, 0.60, 0.35], "fallback_rx": 0.15, "fallback_ry": 0.12},
+    "Dialog_SaveText": {"win32_text": ["Save Text", "Save"], "ocr": ["Save Text", "Save"], "roi": [0.20, 0.55, 0.90, 0.95], "fallback_rx": 0.52, "fallback_ry": 0.78}
+  }
+}

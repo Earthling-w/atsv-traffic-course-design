@@ -1,0 +1,669 @@
+{
+  "phase": "Phase 9",
+  "version": "v1.00",
+  "started": "2026-12-05 22:00:03",
+  "simulation_rerun": false,
+  "inpx_repairs": {
+    "BASE": {
+      "links_total": 120,
+      "connectors_total": 48,
+      "connectors_repaired": 48,
+      "connectors_already_correct": 0,
+      "connectors_ambiguous": 0,
+      "objectref_edits": 192,
+      "ambiguous_link_ids": [],
+      "nodeEval_removed": 1,
+      "nodeResults_enabled": 1,
+      "writeDatabase_disabled": 1,
+      "source": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_BASE.inpx",
+      "output": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase9_clean\\HXL_Xifeng_BASE.inpx",
+      "encoding": "utf-8",
+      "source_sha256": "ad0dd62e3eee5a42fa0175e2a75c4243072dda73faaa7583e059b5c5d72eb8df",
+      "output_sha256": "b2e7683d5f3de44b3a09b4675fb0b7c76dcb80281f91cddb9708ecb497a1f332",
+      "bytes_source": 373380,
+      "bytes_output": 373305,
+      "element_tree_reserialised": false,
+      "idempotent": true,
+      "wellformed": true,
+      "wellformed_detail": "ok"
+    },
+    "OPT": {
+      "links_total": 120,
+      "connectors_total": 48,
+      "connectors_repaired": 48,
+      "connectors_already_correct": 0,
+      "connectors_ambiguous": 0,
+      "objectref_edits": 288,
+      "ambiguous_link_ids": [],
+      "nodeEval_removed": 1,
+      "nodeResults_enabled": 1,
+      "writeDatabase_disabled": 1,
+      "source": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models\\HXL_Xifeng_OPT.inpx",
+      "output": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase9_clean\\HXL_Xifeng_OPT.inpx",
+      "encoding": "utf-8",
+      "source_sha256": "da0a0eec43d2cb1f9e087204211c42ab0bdb97434b92143eb6fce0b309e7a6ff",
+      "output_sha256": "fd6e696deae70aaf11c7781a9535872a66c197ca6302eeeeff1bf9a4f6528339",
+      "bytes_source": 384950,
+      "bytes_output": 384875,
+      "element_tree_reserialised": false,
+      "idempotent": true,
+      "wellformed": true,
+      "wellformed_detail": "ok"
+    }
+  },
+  "repairs_versus_phase8b": {
+    "BASE": {
+      "reference": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_BASE.inpx",
+        "sha256": "95bf7c3e793f2413f361e69452626eada38458f3d6e78f2443601761872e0017",
+        "links_total": 120,
+        "connectors_total": 48,
+        "connectors_with_lane_aliasing": 0,
+        "connectors_ambiguous": 0,
+        "nodeEval_present": true,
+        "nodeResults_collectData": "false",
+        "writeDatabase_true_count": 0,
+        "databaseConnection_empty": true
+      },
+      "candidate": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase9_clean\\HXL_Xifeng_BASE.inpx",
+        "sha256": "b2e7683d5f3de44b3a09b4675fb0b7c76dcb80281f91cddb9708ecb497a1f332",
+        "links_total": 120,
+        "connectors_total": 48,
+        "connectors_with_lane_aliasing": 0,
+        "connectors_ambiguous": 0,
+        "nodeEval_present": false,
+        "nodeResults_collectData": "true",
+        "writeDatabase_true_count": 0,
+        "databaseConnection_empty": true
+      },
+      "identical_repairs": false,
+      "diffs": {
+        "nodeEval_present": {
+          "reference": true,
+          "candidate": false
+        },
+        "nodeResults_collectData": {
+          "reference": "false",
+          "candidate": "true"
+        }
+      },
+      "byte_identical": false
+    },
+    "OPT": {
+      "reference": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_OPT.inpx",
+        "sha256": "c9b9241e7b8da9ff01b412cf62688889f08a6e7dd953ba980d6a846d2cf96512",
+        "links_total": 120,
+        "connectors_total": 48,
+        "connectors_with_lane_aliasing": 0,
+        "connectors_ambiguous": 0,
+        "nodeEval_present": true,
+        "nodeResults_collectData": "false",
+        "writeDatabase_true_count": 0,
+        "databaseConnection_empty": true
+      },
+      "candidate": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase9_clean\\HXL_Xifeng_OPT.inpx",
+        "sha256": "fd6e696deae70aaf11c7781a9535872a66c197ca6302eeeeff1bf9a4f6528339",
+        "links_total": 120,
+        "connectors_total": 48,
+        "connectors_with_lane_aliasing": 0,
+        "connectors_ambiguous": 0,
+        "nodeEval_present": false,
+        "nodeResults_collectData": "true",
+        "writeDatabase_true_count": 0,
+        "databaseConnection_empty": true
+      },
+      "identical_repairs": false,
+      "diffs": {
+        "nodeEval_present": {
+          "reference": true,
+          "candidate": false
+        },
+        "nodeResults_collectData": {
+          "reference": "false",
+          "candidate": "true"
+        }
+      },
+      "byte_identical": false
+    }
+  },
+  "queue_unit_audit": {
+    "verdict": "m",
+    "verdict_statement": "QLEN and QLENMAX are queue LENGTHS in the network short length unit (unitLenShort = METERS); they are not vehicle counts. QSTOPS is the separate queue-stop counter.",
+    "models": {
+      "BASE": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_BASE.inpx",
+        "inpx_sha256": "95bf7c3e793f2413f361e69452626eada38458f3d6e78f2443601761872e0017",
+        "unitLenShort": "METERS",
+        "unitLenLong": "KILOMETERS",
+        "unitLenVeryShort": "MILLIMETERS",
+        "unitSpeed": "KILOMETERSPERHOUR",
+        "qlen_physical_unit": "m",
+        "qlen_verdict_basis": "netPara.unitLenShort=METERS",
+        "length_factor_to_metre": 1.0,
+        "queue_config": {
+          "queueBeginSpeed": "5",
+          "queueEndSpeed": "10",
+          "queueMaxLength": "500",
+          "queueMaxClear": "20",
+          "queueConsiderAdjacentLanes": "true",
+          "autoCreateResultColumns": "true"
+        },
+        "db_queue_summary": {
+          "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_BASE.results\\1.db",
+          "exists": true,
+          "queue_table": true,
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "OBJECT_ID",
+            "QLEN",
+            "QLENMAX",
+            "QSTOPS"
+          ],
+          "queue_counters": 36,
+          "time_intervals": 1,
+          "QLEN": {
+            "n": 36,
+            "min": 0.0,
+            "max": 2.3467,
+            "mean": 0.68
+          },
+          "QLENMAX": {
+            "n": 36,
+            "min": 0.0,
+            "max": 7.2382,
+            "mean": 3.5004
+          },
+          "QSTOPS": {
+            "n": 36,
+            "min": 0.0,
+            "max": 3.0,
+            "mean": 0.8056
+          }
+        },
+        "evidence": [
+          "<netPara unitLenShort=\"METERS\"> declares the short length unit as m.",
+          "Queue-counter configuration queueMaxLength=500 is a length threshold in m, not a vehicle count (PTV VISSIM queue counters stop measuring at this physical distance).",
+          "queueMaxClear=20 m (clearance distance between separated queue segments).",
+          "queueBeginSpeed=5 / queueEndSpeed=10 km/h are speed thresholds used to decide whether a vehicle is queued; they do not change the output unit.",
+          "SQLite QUEUECOUNTER_EvaluationTimeInterval exposes QLEN / QLENMAX / QSTOPS with no separate vehicle-count column, so queue length and queue stop count are reported separately.",
+          "Observed QLENMAX ceiling is 7.24, i.e. about 1.01 standard passenger-car lengths including headway (7.14 m); a vehicle-count reading would be non-integral and inconsistent with this table."
+        ],
+        "note": "PTV VISSIM QUEUECOUNTER QLEN/QLENMAX are queue LENGTHS expressed in unitLenShort (m); they are not vehicle counts. QSTOPS is the separate queue-stop counter."
+      },
+      "OPT": {
+        "inpx": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_OPT.inpx",
+        "inpx_sha256": "c9b9241e7b8da9ff01b412cf62688889f08a6e7dd953ba980d6a846d2cf96512",
+        "unitLenShort": "METERS",
+        "unitLenLong": "KILOMETERS",
+        "unitLenVeryShort": "MILLIMETERS",
+        "unitSpeed": "KILOMETERSPERHOUR",
+        "qlen_physical_unit": "m",
+        "qlen_verdict_basis": "netPara.unitLenShort=METERS",
+        "length_factor_to_metre": 1.0,
+        "queue_config": {
+          "queueBeginSpeed": "5",
+          "queueEndSpeed": "10",
+          "queueMaxLength": "500",
+          "queueMaxClear": "20",
+          "queueConsiderAdjacentLanes": "true",
+          "autoCreateResultColumns": "true"
+        },
+        "db_queue_summary": {
+          "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_OPT.results\\1.db",
+          "exists": true,
+          "queue_table": true,
+          "columns": [
+            "ARG_TIMEINTERVAL",
+            "OBJECT_ID",
+            "QLEN",
+            "QLENMAX",
+            "QSTOPS"
+          ],
+          "queue_counters": 36,
+          "time_intervals": 1,
+          "QLEN": {
+            "n": 36,
+            "min": 0.0,
+            "max": 3.0114,
+            "mean": 0.3222
+          },
+          "QLENMAX": {
+            "n": 36,
+            "min": 0.0,
+            "max": 6.9595,
+            "mean": 1.4681
+          },
+          "QSTOPS": {
+            "n": 36,
+            "min": 0.0,
+            "max": 4.0,
+            "mean": 0.4722
+          }
+        },
+        "evidence": [
+          "<netPara unitLenShort=\"METERS\"> declares the short length unit as m.",
+          "Queue-counter configuration queueMaxLength=500 is a length threshold in m, not a vehicle count (PTV VISSIM queue counters stop measuring at this physical distance).",
+          "queueMaxClear=20 m (clearance distance between separated queue segments).",
+          "queueBeginSpeed=5 / queueEndSpeed=10 km/h are speed thresholds used to decide whether a vehicle is queued; they do not change the output unit.",
+          "SQLite QUEUECOUNTER_EvaluationTimeInterval exposes QLEN / QLENMAX / QSTOPS with no separate vehicle-count column, so queue length and queue stop count are reported separately.",
+          "Observed QLENMAX ceiling is 6.96, i.e. about 0.97 standard passenger-car lengths including headway (7.14 m); a vehicle-count reading would be non-integral and inconsistent with this table."
+        ],
+        "note": "PTV VISSIM QUEUECOUNTER QLEN/QLENMAX are queue LENGTHS expressed in unitLenShort (m); they are not vehicle counts. QSTOPS is the separate queue-stop counter."
+      }
+    },
+    "measured_ranges": {
+      "BASE": {
+        "QLEN_mean_m": 0.68,
+        "QLEN_max_m": 2.3467,
+        "QLENMAX_max_m": 7.2382,
+        "QSTOPS_mean": 0.8056,
+        "queue_counters": 36
+      },
+      "OPT": {
+        "QLEN_mean_m": 0.3222,
+        "QLEN_max_m": 3.0114,
+        "QLENMAX_max_m": 6.9595,
+        "QSTOPS_mean": 0.4722,
+        "queue_counters": 36
+      }
+    }
+  },
+  "metrics": {
+    "exit_code": 0,
+    "json": "<repo-root>\\reports_v1_00_sim_real\\artifacts\\phase9_vissim_metrics.json",
+    "figure": "<repo-root>\\reports_v1_00_sim_real\\figures\\fig_vissim_base_vs_opt_300dpi.png"
+  },
+  "report_polish": {
+    "docx_path": "<repo-root>\\projects\\hxl_course_design_v1_00\\HXL_Integrated_Traffic_Design_Report_v1.00.docx",
+    "typographic": {
+      "percent_double_escapes_fixed": 0,
+      "road_name_fixes": 0,
+      "stage_label_fixes": 0,
+      "paragraphs_rewritten": 0
+    },
+    "debris": {
+      "moved_to_previous_section": [],
+      "removed_paragraphs": [],
+      "removed_word_total": 0
+    },
+    "replaced_paragraphs": [
+      "Microscopic verification of the optimized corridor was carried out in PTV VISSIM 2026 (SP 03) Studen",
+      "Two classes of model defect were eliminated before the production runs, and both are now enforced by",
+      "Averaged over the three replications, the optimized channelization and signal-coordination scheme ra",
+      "The queue columns deserve an explicit unit statement, because VISSIM reports them as lengths rather ",
+      "Two independent consistency checks support these findings. Link-level aggregation and the network-le"
+    ],
+    "new_paragraphs": 5,
+    "new_paragraph_words": 857,
+    "table_rows": 8,
+    "figure": {
+      "png": "<repo-root>\\reports_v1_00_sim_real\\figures\\fig_vissim_base_vs_opt_300dpi.png",
+      "display_width_in": 5.95,
+      "caption": "Figure 4.2. PTV VISSIM 2026 Student comparison of BASE and OPT over 600 s with three replications per case, read from the native .db archives: (a) network average speed; (b) total vehicle delay per replication; (c) mean queue length per queue counter (QLEN, m)."
+    },
+    "body_words_after": 4471
+  },
+  "report_polish_from_baseline": {
+    "docx_path": "C:\\Users\\EARTHL~1\\AppData\\Local\\Temp\\tmpb2n_sy9k\\baseline_replay.docx",
+    "typographic": {
+      "percent_double_escapes_fixed": 14,
+      "road_name_fixes": 4,
+      "stage_label_fixes": 1,
+      "paragraphs_rewritten": 11
+    },
+    "debris": {
+      "moved_to_previous_section": [
+        "Statistical Note on SimTraffic 11 95th-Percentile Queue vs. Observed Maximum Que"
+      ],
+      "removed_paragraphs": [
+        {
+          "preview": "{\n  \"stage_c_ok_count\": 0,\n  \"stage_c_total\": 2,\n  \"fresh_db_count\": 0,\n  \"inpx_audits\": [\n    {\n      \"model\": \"D:\\\\TRA",
+          "words": 485
+        },
+        {
+          "preview": "Phase 5 VISSIM 2026 Student status: the referential-integrity audit found no duplicate link IDs, no dangling connector, ",
+          "words": 98
+        },
+        {
+          "preview": "Phase 8 root-cause resolution: the Phase 6 and Phase 7 deadlock was not a dialog problem but a data problem. Clicking '&",
+          "words": 230
+        },
+        {
+          "preview": "Phase 8 real-machine results: with the repaired working copies, PTV VISSIM 2026 Student completed all three 600 s runs f",
+          "words": 140
+        }
+      ],
+      "removed_word_total": 953
+    },
+    "replaced_paragraphs": [],
+    "new_paragraphs": 5,
+    "new_paragraph_words": 857,
+    "table_rows": 8,
+    "figure": {
+      "png": "<repo-root>\\reports_v1_00_sim_real\\figures\\fig_vissim_base_vs_opt_300dpi.png",
+      "display_width_in": 5.95,
+      "caption": "Figure 4.2. PTV VISSIM 2026 Student comparison of BASE and OPT over 600 s with three replications per case, read from the native .db archives: (a) network average speed; (b) total vehicle delay per replication; (c) mean queue length per queue counter (QLEN, m)."
+    },
+    "body_words_after": 4471
+  },
+  "submission_audit": {
+    "passed": true,
+    "docx_path": "<repo-root>\\projects\\hxl_course_design_v1_00\\HXL_Integrated_Traffic_Design_Report_v1.00.docx",
+    "body_words": 4471,
+    "table_words": 268,
+    "total_words": 4739,
+    "size_mb": 1.717,
+    "paragraph_count": 66,
+    "table_count": 5,
+    "figure_count": 13,
+    "figures": [
+      {
+        "width_in": 5.95,
+        "height_in": 2.39
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 5.32
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 2.57
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 2.43
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 3.33
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 3.33
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 2.65
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 2.28
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 2.28
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 3.31
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 3.31
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 3.91
+      },
+      {
+        "width_in": 5.8,
+        "height_in": 3.07
+      }
+    ],
+    "raster_figures": [
+      {
+        "part": "/word/media/image11.png",
+        "px": [
+          2552,
+          1456
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image5.png",
+        "px": [
+          2400,
+          1380
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image6.png",
+        "px": [
+          2400,
+          1380
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image7.png",
+        "px": [
+          2985,
+          1365
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image8.png",
+        "px": [
+          3578,
+          1407
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image10.png",
+        "px": [
+          2552,
+          1456
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image9.png",
+        "px": [
+          3578,
+          1407
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image12.png",
+        "px": [
+          1828,
+          1233
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image13.png",
+        "px": [
+          2385,
+          1261
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image1.png",
+        "px": [
+          3960,
+          1500
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image2.png",
+        "px": [
+          2160,
+          1980
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image3.png",
+        "px": [
+          3120,
+          1380
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image4.png",
+        "px": [
+          3300,
+          1380
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      },
+      {
+        "part": "/word/media/image14.png",
+        "px": [
+          3060,
+          1230
+        ],
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "effective_dpi": 300.0
+      }
+    ],
+    "figures_below_300_dpi": [],
+    "percent_escapes_remaining": 0,
+    "legacy_road_names_remaining": [],
+    "section_4_2_states_qlen_unit": true,
+    "section_4_2_qlen_as_vehicle_count": false,
+    "body_font": "Times New Roman",
+    "body_font_size_pt": 12.0,
+    "line_spacing": 1.25,
+    "engineering_leaks": [],
+    "forbidden_words": [],
+    "remaining_mer": [],
+    "remaining_hst": [],
+    "dark_tables": [],
+    "has_section_4_2": true,
+    "has_figure_4_2_caption": true,
+    "protected_dirs": {
+      "<legacy-root>\\Synchro": {
+        "exists": true
+      },
+      "<legacy-root>\\VISSIM": {
+        "exists": true
+      },
+      "<legacy-root>\\file": {
+        "exists": true
+      }
+    },
+    "issues": []
+  },
+  "immutability": {
+    "original_models_unchanged": true,
+    "original_model_sha256": {
+      "HXL_Xifeng_BASE.inpx": "ad0dd62e3eee5a42fa0175e2a75c4243072dda73faaa7583e059b5c5d72eb8df",
+      "HXL_Xifeng_BASE__P3.inpx": "bef90b158180693fa715e1c29cba5ee85e9e77c62d93318b6bf1777f82516739",
+      "HXL_Xifeng_OPT.inpx": "da0a0eec43d2cb1f9e087204211c42ab0bdb97434b92143eb6fce0b309e7a6ff",
+      "HXL_Xifeng_OPT__P3.inpx": "65d45f64b917f2d94589d2e82679d5aee2816654976cc3a3e82ee61d5a293d7d",
+      "SOURCE_Exp4_Corridor_LeadLag.inpx": "dc305dfa2a95b6ab41033235dd7411c06eb8a35f3e15ebb0406ad51b466e6c5e"
+    },
+    "protected_dirs_before": {
+      "<legacy-root>\\Synchro": {
+        "exists": true,
+        "file_count": 1171,
+        "newest_mtime": "2026-12-04 22:50:34",
+        "newest_mtime_epoch": 1796395835.0
+      },
+      "<legacy-root>\\VISSIM": {
+        "exists": true,
+        "file_count": 1277,
+        "newest_mtime": "2026-11-25 15:02:26",
+        "newest_mtime_epoch": 1795590147.0
+      },
+      "<legacy-root>\\file": {
+        "exists": true,
+        "file_count": 387,
+        "newest_mtime": "2026-10-28 00:58:36",
+        "newest_mtime_epoch": 1793120317.0
+      }
+    },
+    "protected_dirs_after": {
+      "<legacy-root>\\Synchro": {
+        "exists": true,
+        "file_count": 1171,
+        "newest_mtime": "2026-12-04 22:50:34",
+        "newest_mtime_epoch": 1796395835.0
+      },
+      "<legacy-root>\\VISSIM": {
+        "exists": true,
+        "file_count": 1277,
+        "newest_mtime": "2026-11-25 15:02:26",
+        "newest_mtime_epoch": 1795590147.0
+      },
+      "<legacy-root>\\file": {
+        "exists": true,
+        "file_count": 387,
+        "newest_mtime": "2026-10-28 00:58:36",
+        "newest_mtime_epoch": 1793120317.0
+      }
+    },
+    "protected_dirs_touched": [],
+    "report_sha256_before": "5b097553002b72ad2165d2a40428e7dd7e4e4aa24c5fb78bbebc4fc1ac33933d",
+    "report_sha256_after": "9decf296c68030280e51d37435d074a43a768741637a8e94695e2ee097c97369"
+  },
+  "elapsed_s": 1.1,
+  "passed": true
+}

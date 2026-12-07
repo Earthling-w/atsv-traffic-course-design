@@ -1,0 +1,39 @@
+{
+  "python3_exe": "C:/path/to/software\\pycharm\\python\\3.8.10\\python.exe",
+  "venv_python_exe": ".venv\\Scripts\\python.exe",
+  "arcpy_py27_exe": "C:/path/to/software\\pycharm\\python\\ArcGISpython27\\ArcGIS10.8\\python.exe",
+  "arcmap_exe": "C:/path/to/software\\traffic\\ArcGIS\\ArcGIS\\Desktop10.8\\bin\\ArcMap.exe",
+  "transcad6_exe": "C:/path/to/software\\traffic\\TransCAD6.0\\tcw.exe",
+  "transcad6_rsccw": "C:/path/to/software\\traffic\\TransCAD6.0\\GISDK\\Toolbox\\rsccw.exe",
+  "transcad6_samples_dir": "C:/path/to/software\\traffic\\TransCAD6.0\\GISDK\\SAMPLES",
+  "transcad_preferred_channel": "com",
+  "synchro11_exe": "C:/path/to/software\\traffic\\SynchroplusSimTraffic\\Synchro11.exe",
+  "vissim2026_exe": "C:/path/to/software\\traffic\\VISSIM\\Exe\\Vissim260.exe",
+  "vissim_mode": "zero_com_student_gui",
+  "process_whitelist": [
+    "ArcMap.exe",
+    "tcw.exe",
+    "Synchro11.exe",
+    "Vissim260.exe"
+  ],
+  "vissim_student_limits": {
+    "max_sim_sec": 600,
+    "max_area_km2": 1.0,
+    "max_runtime_min": 45
+  },
+  "legacy_readonly_sources": {
+    "synchro_studio": "<legacy-root>\\Synchro\\synchro11_universal_studio",
+    "vissim_universal_skill": "<legacy-root>\\VISSIM\\skills\\universal-desktop-automation",
+    "vissim_scripts": "<legacy-root>\\VISSIM\\scripts"
+  },
+  "sandbox_fixtures": {
+    "siouxfalls_dbd": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.dbd",
+    "siouxfalls_shp_dir": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls_Shapefiles",
+    "synchro_exp1_utdf": "<legacy-root>\\Synchro\\raw_utdf\\exp1_base_fixed.csv",
+    "vissim_exp1_inpx": "<legacy-root>\\VISSIM\\experiments\\Exp1\\models\\Exp1_Base.inpx"
+  },
+  "report_limits": {
+    "max_docx_mb": 4.4,
+    "chart_dpi": 300
+  }
+}

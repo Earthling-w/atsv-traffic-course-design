@@ -1,0 +1,70 @@
+总体评价
+
+本片（第 2/3 片）涵盖主通道 REST 客户端、Playwright 兜底脚本、MCP 服务端及部分单元测试。bridge/gemini_api_client.py 整体克制、清晰，零第三方依赖且具备退避重试与状态码区分；相比之下，sandbox_tests/gemini_submit_doc.py 虽然修复了自查报告提到的部分问题，但状态机判定、输入注入与进程/文件清理仍存在明显脆弱点；mcp/atsv_mcp_server.py 则存在部分声明工具未实际路由（直接返回 dispatched）的隐蔽风险。
+
+分文件评审
+1. bridge/gemini_api_client.py
+
+优点
+
+仅使用标准库，在 429 / 500 / 503 与网络/超时异常上做了指数退避重试，utf-8-sig 读文避免 BOM 污染。
+
+GeminiApiError 携带 status，便于上层区分网络错误与 HTTP 状态码。
+
+问题与隐患
+
+API Key 经由请求头传递，但错误日志未脱敏：虽然使用 X-goog-api-key 请求头比 URL 查询参数更安全，但异常信息若拼接了原始响应或后续扩展请求构造，仍需确保永不打印 key；此外 detail = exc.read()... 在 exc 已被读取或流异常时可能抛次生异常，建议包裹 try/except。
+
+响应结构提取过于乐观：candidates[0].get("content") 为 None（例如安全拦截或空响应）时，parts 变成 []，最终 reply 为 "" 并触发 Empty candidate response；建议先检查 promptFeedback.blockReason 或 finishReason，给出更明确的诊断信息。
+
+长文档超长风险未前置提示：ask_gemini_rest 直接整篇 text 塞进 contents，未做字符数/大小提醒（虽然 meta 记录了 prompt_chars）。
+
+2. sandbox_tests/gemini_submit_doc.py
+
+优点
+
+采用无状态 launch + new_context 避免持久化 profile 锁冲突；输入后做长度校验；将配额检测缩小到对话区与输入框之外，降低了 prompt 自污染风险。
+
+问题与隐患（中高风险）
+
+log() 参数签名与调用不一致：def log(msg: str) -> None: 只接收单个参数，但文中多处调用 log("SENT_BUTTON:", sent)、log("STOP_SEEN:", swapped)、log("REPLY_CHARS:", len(reply))、log("URL:", page.url)。在 Python 中这会直接引发 TypeError: log() takes 1 positional argument but 2 were given，进而掉入外层 except Exception 被吞成 EXIT_NET（10）！这是本脚本最急需修复的 Bug。
+
+输入校验仅看长度不看首尾：docstring 提到“输入回读校验（>= 98% 且首尾片段匹配）”，但实际代码只检查了 len(actual) < 0.98 * len(text)，未校验首尾片段；若长文本中间截断或编码异常，可能漏检。
+
+前端 DOM 选择器高度依赖当前网页结构：div[contenteditable='true']、message-content、button[aria-label*='发送'] 等在 Gemini Web 更新或无障碍标签变化时极易失效；且 headless=False 在无桌面环境（如 CI / 远程无头服务器）会直接启动失败并归类为 EXIT_NET。
+
+三态判定存在竞态与假阳性：若模型响应极快，可能在 20s 轮询 STOP_SELECTORS 之前就已经生成完毕并出现 COPY_SELECTORS，此时 swapped 为 False，随后循环中若 COPY_SELECTORS 恰好未匹配或页面语言为其他语种，可能导致超时或提前结束。
+
+3. mcp/atsv_mcp_server.py
+
+优点
+
+JSON-RPC 2.0 协议骨架清晰，initialize、tools/list、tools/call 路径明确，gemini_consult_doc 已正确捕获 GeminiApiError 并返回结构化错误信息。
+
+问题与隐患
+
+部分工具存在“空壳分发（dispatched）”：TOOLS 声明了 15 个工具，但 handle_tool_call 只显式实现了其中 11 个；其余如 synchro_build_utdf、synchro_run_simtraffic、vissim_run_zero_com、atsv_run_pipeline 会落入末尾 return {"status": "dispatched", "tool": name, "args": args}。若上层或测试误以为这些工具已真实执行，会产生“假成功/已调度”错觉。
+
+全局 sys.path.insert(0, ...) 与模块导入副作用：在模块导入阶段就批量导入多个子系统适配器；若某个子模块存在环境依赖缺失，会导致整个 MCP Server 启动失败。
+
+main() 逐行解析 JSON 缺少单行容错：若 stdin 出现空行已跳过，但若某一行非法 JSON，会在 handle_jsonrpc_request 之外直接抛 JSONDecodeError 导致进程退出（handle_jsonrpc_request 内部有 try/except，但 json.loads(line) 在它外面）。
+
+4. 测试片段（tests/test_atsv_v2_production_suite.py & tests/test_atsv_offline_suite.py）
+
+优点
+
+覆盖了 tools/list 数量与 gemini_consult_doc 名称断言，并在缺少 GEMINI_API_KEY 时验证了异常与错误返回结构。
+
+问题与隐患
+
+缺少 REST 成功路径与重试路径的 Mock 测试：当前 test_09 只测了缺 GEMINI_API_KEY 的失败分支，未覆盖 200 OK 写文件（.md 与 .meta.json）、429/503 重试后成功、以及 401/400 不重试直接抛 GeminiApiError 的核心逻辑。
+
+兜底脚本 gemini_submit_doc.py 缺乏单元测试：尤其是上文指出的 log() 多参数调用问题，若没有针对 run_web_fallback 或 log 的测试，很难在离线阶段提前发现。
+
+优先修改建议
+
+立即修复 sandbox_tests/gemini_submit_doc.py 中的 log() 多参数调用（改为 def log(*args: object) -> None: print(*args, flush=True)），避免正常流程因 TypeError 被误判为 EXIT_NET。
+
+明确 mcp/atsv_mcp_server.py 中未实现工具的状态：对尚未接入真实执行的工具，返回显式的 not_implemented 状态或错误，而不是容易混淆的 dispatched。
+
+补充 ask_gemini_rest 的正常响应与重试单测，确保主通道在真实接口返回变化时也能稳定回归。

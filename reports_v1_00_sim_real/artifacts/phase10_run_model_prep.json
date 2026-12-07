@@ -1,0 +1,33 @@
+{
+  "HXL_Xifeng_BASE": {
+    "source": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase9_clean\\HXL_Xifeng_BASE.inpx",
+    "output": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_BASE.inpx",
+    "encoding": "utf-8",
+    "nodeEval_restored_for_runner": true,
+    "nodeResults_window": "<nodeResults collectData=\"true\" fromTime=\"120\" interval=\"480\" toTime=\"600\" />",
+    "delays_window": "<delays collectData=\"true\" fromTime=\"120\" interval=\"480\" toTime=\"600\" />",
+    "vehicle_inputs": 24,
+    "total_veh_h": 3600.0,
+    "sha256": "17019ae677d0d53dd35daab935de5ba346a7070b0abb7f579a3f40dd4495c80c",
+    "wellformed": [
+      true,
+      "ok"
+    ]
+  },
+  "HXL_Xifeng_OPT_eq3600": {
+    "source": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.inpx",
+    "output": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase10_eq3600\\HXL_Xifeng_OPT_eq3600.inpx",
+    "encoding": "utf-8",
+    "nodeEval_restored_for_runner": true,
+    "nodeResults_window": "<nodeResults collectData=\"true\" fromTime=\"120\" interval=\"480\" toTime=\"600\" />",
+    "delays_window": "<delays collectData=\"true\" fromTime=\"120\" interval=\"480\" toTime=\"600\" />",
+    "vehicle_inputs": 24,
+    "total_veh_h": 3600.0,
+    "sha256": "853baf5c96235bd5f05ae05263b1cf80df7a0f1829edea2eada17dc55a913763",
+    "wellformed": [
+      true,
+      "ok"
+    ]
+  },
+  "equal_demand": true
+}

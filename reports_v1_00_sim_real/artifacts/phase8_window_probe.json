@@ -1,0 +1,21 @@
+{
+  "filter_hwnd": 1183162,
+  "filter_title": "",
+  "filter_children": [],
+  "msg_candidates": [],
+  "filter_children_of_top": [],
+  "main_candidates": [
+    {
+      "hwnd": 58657672,
+      "cls": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+      "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+      "rect": [
+        -8,
+        -8,
+        2568,
+        1400
+      ],
+      "child_count": 119
+    }
+  ]
+}

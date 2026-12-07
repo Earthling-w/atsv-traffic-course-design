@@ -1,0 +1,289 @@
+下面针对 TransCAD 6.0 无人值守执行挂起（问题 A） 与 ArcGIS 10.8 32 位 arcpy 偶发 0xC0000409/0xC0000005 崩溃（问题 B） 逐条给出根因分析、工程化修复方案与验证标准。
+
+1. TransCAD 无人值守启动参数与自动退出机制
+根因说明
+
+tcw.exe 是 Windows GUI 程序（32 位）：即使传入 -q（quiet，抑制部分启动提示/Splash），tcw.exe 仍会创建消息循环并等待交互或显式退出指令；-ai 只负责在加载 UI 库后自动调用指定宏，不会在宏返回后自动关闭 tcw.exe。
+
+标准/常见 GISDK 命令行开关语义（Caliper TransCAD 6.x 体系）：
+
+-q：静默/减少启动交互提示（不保证完全无任何模态框）。
+
+-a <ui_dbd>：启动时附加/加载指定的 UI 数据库（.dbd 及其配套段文件 .1–.6、.rsc 等）。
+
+-ai <MacroName> [arg]：加载 UI 库后立即运行 <MacroName>（部分版本支持紧跟参数或通过外部配置/INI 传参；若参数解析或宏内部异常/弹窗发生，进程会停留在事件循环中）。
+
+-s / -r：在 Caliper 桌面/GISDK 工具链中通常分别与启动脚本/状态或恢复/静默选项相关，但不能替代宏内显式退出；在无人值守自动化场景中，Caliper 官方推荐优先使用 Automation Server（COM）驱动，若必须走 CLI 批处理，则必须在宏末尾显式调用退出函数，并配合外部进程超时与兜底清理。
+
+宏内自动退出写法（GISDK）
+
+在 GISDK 宏中，执行完成并写出结果文件后，显式调用 Exit()（或 Quit()，视版本支持；Exit() 是 GISDK 退出 TransCAD 应用的标准函数，注意放在错误保护与文件关闭之后）：
+
+代码段
+Macro "ATSV_RunFourStep" (job_ini_path)
+    on error do
+        // 写入错误日志文件（禁止无人值守下 ShowMessage 阻塞）
+        err_msg = GetLastError()
+        _ATSV_WriteLog(job_ini_path, "ERROR: " + err_msg)
+        Exit()
+    end
+
+    // ... 业务处理与导出 CSV ...
+
+    _ATSV_WriteLog(job_ini_path, "OK: exported to " + out_csv)
+    Exit()
+EndMacro
+
+
+关键点：确保 CloseView / CloseMap / 文件句柄关闭在 Exit() 之前执行，避免文件锁或缓冲区未刷盘；同时在 tcad_driver.py 中仍保留 timeout 与 finally 兜底 taskkill /F /IM tcw.exe，防止 ShowMessage 或未捕获异常导致 Exit() 未被执行。
+
+2. 宏内无弹窗日志、图层索引定位与 ExportView 批处理写法
+2.1 替代 ShowMessage 的无人值守日志/状态落盘
+
+无人值守环境下 ShowMessage() 会弹出模态对话框阻塞宏线程。应改为追加写日志文件（例如与 job_ini_path 同目录的 atsv_macro_status.log 或 done.flag），由 Python 侧在进程退出后读取状态文件判断成功/失败：
+
+代码段
+Macro "_ATSV_WriteLog" (job_ini_path, msg)
+    log_path = "<repo-root>\\sandbox_tests\\atsv_macro_status.log"
+    if job_ini_path <> null then do
+        // 若传入 ini 路径，可按约定派生同目录日志路径，或直接使用固定/配置路径
+    end
+    f = OpenFile(log_path, "a")
+    if f <> null then do
+        WriteLine(f, FormatDateTime("yyyy-mm-dd hh:nn:ss", GetDateTime()) + " | " + msg)
+        CloseFile(f)
+    end
+EndMacro
+
+2.2 GetDBLayers 索引基准与稳健的路段层定位
+
+索引基准：GISDK 数组/列表通常为 1-based 索引（layers[1] 常为节点层或首层，layers[2] 依赖具体 .dbd 图层顺序，硬编码 layers[2] 在不同路网库中极易错位或越界）。
+
+稳健定位策略：先获取 layers = GetDBLayers(input_dbd)，遍历 layers 检查图层名称或几何类型（如使用 GetLayerType / 名称匹配 Link / Line / 排除 Node），找不到时写日志并返回 False：
+
+代码段
+    layers = GetDBLayers(input_dbd)
+    if layers = null or ArrayLength(layers) = 0 then do
+        _ATSV_WriteLog(job_ini_path, "ERROR: no layers in DBD")
+        Return(False)
+    end
+
+    link_layer = null
+    for i = 1 to ArrayLength(layers) do
+        lname = layers[i]
+        // 优先匹配包含 "link"（不区分大小写可用 Lower），或非 "node" 的线层
+        low = Lower(lname)
+        if Position(low, "link") > 0 and Position(low, "node") = 0 then do
+            link_layer = lname
+            break
+        end
+    end
+
+    // 回退：若无显式 link 命名，取第一个非 node 图层
+    if link_layer = null then do
+        for i = 1 to ArrayLength(layers) do
+            if Position(Lower(layers[i]), "node") = 0 then do
+                link_layer = layers[i]
+                break
+            end
+        end
+    end
+
+    if link_layer = null then do
+        _ATSV_WriteLog(job_ini_path, "ERROR: link layer not found")
+        Return(False)
+    end
+
+2.3 ExportView 批处理导出 CSV 参数
+
+导出视图到 CSV 时，确保目标目录已存在，路径使用双反斜杠或正斜杠规范化，并显式传入字段/选项参数（视 TransCAD 6.0 ExportView 签名，常见形式为 ExportView(view_set, "CSV", out_csv, field_list, options)）：
+
+代码段
+    view_name = OpenTable("ATSV_Links", "FFB", {input_dbd, link_layer})
+    if view_name = null then do
+        _ATSV_WriteLog(job_ini_path, "ERROR: OpenTable failed for layer " + link_layer)
+        Return(False)
+    end
+    // 导出全部字段可用 null，选项传入 CSV Header
+    ExportView(view_name + "|", "CSV", out_csv, null, {{"CSV Header", "True"}})
+    CloseView(view_name)
+
+3. 仅有 BMP_SVR 示例库时构造可用 UI 库的方法
+
+为什么只复制 BMP_SVR.DBD 不会写入新资源：rsccw.exe -c -u <target.dbd> <macro.rsc> 更新 UI 库时依赖同名的段文件家族（.1–.6、.rsc 等，与 .dbd 位于同一目录且同基名）。只拷贝单个 .dbd 缺少配套段文件时，编译器可能无法正常更新段或静默跳过。必须完整复制整组同名文件（BMP_SVR.*）并重命名为目标基名（如 atsv_ui.dbd + atsv_ui.1..atsv_ui.6 等）。
+
+是否需要精简 INTERFACE 或增加非 DDE 资源：
+
+BMP_SVR 是 DDE 示例库，通常包含少量示例菜单/宏/界面定义。只要编译后的 .1/.5 段中包含目标宏名（你实测已看到 ATSV_RunFourStep 写入 .1 和 .5），不一定必须大改 INTERFACE，但要注意：若原 UI 库带有启动宏（如 OnOpen / AppActivate）或 DDE 初始化逻辑，可能在 -ai 启动时抢占焦点或产生弹窗。
+
+工程建议：每次构建 UI 库前，先将种子家族完整拷贝到隔离工作目录，执行 rsccw.exe -c -u <work_ui.dbd> <macro.rsc>，校验 returncode == 0 且宏名存在于编译产物中；不要直接复用被污染的 UI 库反复增量编译，每次从干净种子重新生成可避免段碎片或残留状态。
+
+4. 改用 COM（TransCAD.AutomationServer）的完整调用序列与工程注意事项
+
+既然本机 COM 实测 srv.Function("GetProgram") 已成功且稳定，COM 通道是 TransCAD 6.0 自动化最可控的方式（无需依赖 -ai 进程退出行为，可在 Python 中精确控制生命周期与异常）。
+
+标准调用序列（网络准备 → 四阶段 → 转向/路段流量导出）
+Python
+import gc
+import time
+from pathlib import Path
+import pythoncom
+import win32com.client
+from core.desktop_guard import ModalDialogWatchdog, terminate_whitelisted_process
+
+
+def run_transcad_com_pipeline(
+    net_dbd: str,
+    out_link_csv: str,
+    out_turn_csv: str,
+    timeout_sec: int = 300,
+) -> dict:
+    start_ts = time.monotonic()
+    watchdog = ModalDialogWatchdog(("tcw.exe",))
+    watchdog.start()
+    pythoncom.CoInitialize()
+
+    srv = None
+    try:
+        srv = win32com.client.Dispatch("TransCAD.AutomationServer")
+        # 1. 网络准备：打开路网库/图层，检查节点与路段层
+        # 视具体 TransCAD 6.0 宏或 COM 方法调用：
+        # 推荐将核心计算封装进已编译的 UI 库宏，通过 COM 调用宏执行（便于复用 GISDK 四阶段算子）
+        # 示例：若 UI 库已加载或通过宏执行：
+        ret = srv.Function("ATSV_RunFourStep_COM", net_dbd, out_link_csv, out_turn_csv)
+        if time.monotonic() - start_ts > timeout_sec:
+            raise TimeoutError("TransCAD COM execution exceeded %ss" % timeout_sec)
+        return {"ok": True, "return_value": ret, "watchdog_events": watchdog.events}
+    finally:
+        # 2. 显式释放 COM 包装对象与垃圾回收，避免 RCW 持有 LocalServer32 句柄
+        srv = None
+        gc.collect()
+        pythoncom.CoUninitialize()
+        watchdog.stop()
+        # 3. 清理残留进程与临时文件
+        terminate_whitelisted_process("tcw.exe")
+        _cleanup_transcad_temp()
+
+
+def _cleanup_transcad_temp() -> None:
+    import os
+    temp_dir = Path(os.environ.get("LOCALAPPDATA", "")) / "Temp" / "TransCAD"
+    if temp_dir.exists():
+        for p in temp_dir.glob("~*"):
+            try:
+                p.unlink(missing_ok=True)
+            except OSError:
+                pass
+
+COM 工程注意事项
+
+跨位宽：主控 Python 3.8 为 64 位，TransCAD.AutomationServer 为 32 位 tcw.exe（LocalServer32 跨进程 COM），win32com.client.Dispatch 通过 COM 编组（marshaling）跨进程调用，无需主控进程切 32 位，但参数类型尽量使用基础字符串/数值/简单数组，避免传递复杂对象引用。
+
+超时与卡死兜底：COM 调用是同步阻塞的；若 tcw.exe 内部卡死，单线程 Dispatch 会等调用返回。建议把 COM 执行放进独立工作线程或子进程，主控按 timeout_sec 等待，超时后强制 terminate_whitelisted_process("tcw.exe")，再回收线程/进程。
+
+转向流量导出：若路网含转向惩罚/转向表（Turn Penalty / Turn Table），在四阶段分配（Traffic Assignment）完成后，通过 GISDK 导出分配结果视图/转向表为 CSV，注意关闭所有打开的视图与地图后再退出/释放。
+
+5. ArcPy 10.8 32 位在 Windows 11 Build 26200 上偶发 0xC0000409 / 0xC0000005 的根因与修复手段
+已知根因分析
+
+0xC0000409 (STATUS_STACK_BUFFER_OVERRUN / FastFail) 与 0xC0000005 (STATUS_ACCESS_VIOLATION) 出现在 import arcpy 阶段且 stderr 为空，说明崩溃发生在 Native C/C++ DLL 加载或初始化阶段（arcgisscripting / AfCore / CRT / 第三方钩子注入），绕过了 Python 异常机制直接被 Windows 内核/加载器终止。
+
+在 ArcGIS Desktop 10.8（2019–2020 年代产品）运行于 Windows 11 24H2/25H2/26H1（Build 26200） 上，常见触发因素包括：
+
+32 位进程地址空间与 DLL 基址冲突 / ASLR / 兼容性差异：ArcGIS 10.8 官方支持至 Windows 10；Win11 新构建版本在加载器、安全缓解或 32 位 WoW64 子系统中偶发内存/基址或 TLS 初始化冲突。
+
+外部 DLL 注入 / 安全软件 / 输入法 / 屏幕或窗口钩子：杀毒软件、EDR、显卡/录屏/辅助工具注入 32 位 python.exe 后，在 arcgisscripting 初始化期间触发堆/栈/指针异常。
+
+环境变量残留或 PATH 污染：即使清除了 PYTHONPATH/PYTHONHOME，若系统 PATH 中混有其他 64 位/32 位 GDAL、SQLite、MSVC 运行时或 GIS 软件目录，可能被 LoadLibrary 抢先命中同名 DLL。
+
+ArcGIS 10.8 补丁状态：确认是否安装了 ArcGIS 10.8.x 补丁（如 ArcGIS 10.8.1 / 10.8.2 或相关 Windows 兼容性补丁）。
+
+可落地的修复与加固措施
+
+净化子进程 PATH 与工作目录：在 _build_clean_env() 中不仅剔除 Python 环境变量，还将 ArcGIS 10.8 的 bin 目录（如 <ArcGIS10.8安装目录>\Desktop10.8\bin）前置到 PATH 最前面，避免加载到冲突的同名 DLL：
+
+Python
+def _build_clean_env(self) -> Dict[str, str]:
+    clean = {k: v for k, v in os.environ.items() if k.upper() not in STRIP_ENV_KEYS}
+    clean["PYTHONIOENCODING"] = "utf-8"
+    # 将 ArcGIS Desktop 10.8 bin 放在 PATH 首位（按实际安装路径调整）
+    arcgis_bin = str(Path(self.py27_exe).resolve().parent.parent.parent / "Desktop10.8" / "bin")
+    if Path(arcgis_bin).exists():
+        clean["PATH"] = arcgis_bin + os.pathsep + clean.get("PATH", "")
+    return clean
+
+
+检查 ArcGIS 10.8 补丁与兼容设置：为 ArcGIS 10.8 安装可用补丁；若仍偶发，可在测试环境对比 python.exe 兼容性设置（如 Windows 8 / Windows 10 兼容模式或禁用全屏优化——注意兼容模式对命令行子进程有时生效有限，优先以补丁和 PATH 隔离为主）。
+
+排查第三方注入：临时将 arcpy_worker_py27.py 或项目目录加入杀软/安全软件排除列表，观察复现率是否明显下降。
+
+重试策略修正（关键 Bug 修复）：你当前 bridge_py3.py 第 78 行判断的是 "DLL load failed" in last_err or "arcgisscripting" in last_err，但当进程 fail-fast（rc=3221226505）且 res_path 不存在时，last_err 是 "ArcPy worker exited without result (rc=3221226505): "，并不包含 "DLL load failed" 或 "arcgisscripting"！这导致部分 0xC0000409/0xC0000005 失败未能按预期触发重试。应将 3221226505（0xC0000409）和 3221225477（0xC0000005）纳入瞬时崩溃重试条件（建议 3 次重试 + 指数/固定退避，同时记录每次 attempt 的 rc）。
+
+6. arcpy 无 GUI 启动方式与 32 位受限下的替代方案
+
+官方“无 GUI”执行方式：
+
+arcpy 本身在脚本中 import arcpy 即可直接调用地理处理工具，无需打开 ArcMap 窗口（你当前的 arcpy_worker_py27.py 已经是无 GUI 命令行子进程模式）。
+
+若机器上有 ArcGIS Pro（64 位 Python 3 环境，如 conda 中的 arcgispro-py3），其 arcpy 为 64 位架构，内存空间与现代系统兼容性更好；但注意 ArcGIS Pro 的 arcpy.mp 与 ArcMap 10.8 的 arcpy.mapping API 不兼容，迁移涉及脚本改写。课程设计若已绑定 ArcMap 10.8 .mxd 模板与 10.8 工具，继续使用 ArcMap 10.8 Python 2.7 + 崩溃重试/隔离是最务实的。
+
+只读检查场景的轻量替代方案（降级/预检）：
+
+对于 inspect_workspace 这类纯读取 Shapefile 元数据、字段名（检查 DBF 10 字符限制）、要素数量与空间参考（.prj）的任务，可在 Python 3.8 主控进程中优先用 pyshp（shapefile）或 osgeo/gdal（若已安装）做快速只读检查或预校验，仅在真正需要 ArcMap 10.8 专属 GP 工具（如 SpatialJoin_analysis、ExportToPNG 渲染 .mxd 专题图）时才拉起 arcpy_worker_py27.py。这样既能减少 32 位 arcpy 的启动次数，也能在 arcpy 偶发崩溃时保留基础元数据能力。
+
+7. “无输出、无堆栈”故障的进程级检测、超时分级与清理顺序
+进程级检测与超时分级策略
+
+针对 tcw.exe 与 arcpy 子进程“无输出、无堆栈”的静默挂起/崩溃：
+
+超时分级：
+
+编译/探测级（15–20 s）：如 rsccw.exe 编译、COM 探活，快速失败避免阻塞主流水线。
+
+单步作业级（按任务量设软/硬超时，如冒烟 60–90 s，完整四阶段/制图 300–600 s）：建议在监控循环中每 1–2 s 检查一次子进程状态与心跳/输出文件变化（如 CSV/PNG 文件大小与 mtime 是否仍在增长、~* 临时文件是否活跃），若长时间无任何输出且无文件增长，提前判定卡死并进入清理流程。
+
+诊断信息留存：
+
+每次调用子进程时，将 stdout 与 stderr 重定向到独立日志文件（而非仅在内存 PIPE 中超时后丢弃），并记录 returncode（含十六进制 0x{:08X}）、attempt 编号与耗时，便于复盘定位。
+
+清理顺序（防残留 tcw.exe、~* 临时文件与锁）
+
+停止看门狗线程：先调用 watchdog.stop() 结束窗口轮询线程，避免线程仍在枚举已销毁窗口句柄。
+
+结束目标进程：对超时或异常退出的白名单进程执行 terminate_whitelisted_process("tcw.exe")（taskkill /F /IM tcw.exe），确保释放文件句柄与 COM 占用。
+
+清理临时目录与锁文件：等待约 0.5–1 s 让系统释放句柄后，清理 %LOCALAPPDATA%\Temp\TransCAD\~*、工作目录中的临时 .dbd 副本及未完成的临时输出文件。
+
+8. 每项修复的验证标准与最小复现脚本
+8.1 TransCAD 修复验证
+
+最小验证：
+
+用完整种子家族编译 ATSV_RunFourStep（含 Exit() 与日志写入、稳健图层定位）。
+
+执行 tcw.exe -q -a <compiled.dbd> -ai ATSV_RunFourStep <job.ini>（设 timeout_sec=60）。
+
+判定条件与通过阈值：
+
+timed_out 为 False，进程在超时前自行退出（returncode 非空）。
+
+目标 out_csv 存在且非空（含表头与数据行）。
+
+Get-Process tcw 无残留进程，%LOCALAPPDATA%\Temp\TransCAD\~* 无残留。
+
+连续运行 5 次，5/5（100%） 正常退出并产出 CSV。
+
+8.2 ArcPy 桥接修复验证
+
+最小验证：运行 repro_arcpy_dll.py（或主控 bridge.run_job("inspect_workspace", ...)），分别测试 attempts=1（观察单次失败率与 rc 日志）和 attempts=3（验证崩溃自动重试）。
+
+判定条件与通过阈值：
+
+当子进程返回 3221226505（0xC0000409）或 3221225477（0xC0000005）时，重试逻辑能正确触发并记录每次 attempt 的退出码。
+
+开启 attempts=3 后，连续执行 10 轮 inspect_workspace（每轮 6 次调用，共 60 次作业），60/60（100%） 最终返回有效 JSON 结果且无残留 python.exe 僵尸进程或未清理的 atsv_arcpy_* 临时目录。
+
+下一步我们可以继续推进：
+重构 tcad_driver.py 与宏的退出和日志逻辑
+修复 bridge_py3.py 崩溃重试与 PATH 隔离
+编写无人值守回归测试与清理校验脚本

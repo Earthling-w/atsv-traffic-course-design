@@ -1,0 +1,303 @@
+{
+  "phase": "v1.00-sim-real",
+  "runs": [
+    {
+      "scenario_id": "Xifeng_Rd__Year_5_with_HXL__BASE",
+      "utdf": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__BASE.utdf.csv",
+      "syn": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__BASE.syn",
+      "ok": true,
+      "syn_result": {
+        "ok": true,
+        "bytes": 15405,
+        "attempt": 1
+      },
+      "simtraffic": {
+        "ok": true,
+        "record_mult": {
+          "ok": true,
+          "dialog_seen": true,
+          "clicked_ok": true,
+          "num_runs": 3,
+          "start_run": 1
+        },
+        "wait": {
+          "ok": true,
+          "elapsed_sec": 33.5,
+          "dlg_hwnd": 10293768,
+          "save_btn": {
+            "hwnd": 40702506,
+            "class": "TButton",
+            "text": "Save &Text",
+            "rect": [
+              815,
+              488,
+              904,
+              513
+            ],
+            "center": [
+              859,
+              500
+            ]
+          },
+          "save_text_enabled": true
+        },
+        "save": {
+          "ok": true,
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__BASE__SIMTRAFFIC.txt",
+          "size_bytes": 1338
+        }
+      },
+      "hcm_import": {
+        "ok": true,
+        "launched_with_utdf": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__BASE.utdf.csv"
+      },
+      "hcm_export": {
+        "ok": true,
+        "merged_path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__BASE__HCM6.txt",
+        "effective_hcm": "HCM 6th"
+      },
+      "network_export": {
+        "ok": true,
+        "out_txt": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__BASE__NETWORK.txt",
+        "scope": "Entire Network"
+      },
+      "metrics": {
+        "scenario_id": "Xifeng_Rd__Year_5_with_HXL__BASE",
+        "cycle_s": 120.0,
+        "control_delay_s": 316.4,
+        "vc_ratio": 1.95,
+        "los": "F",
+        "max_queue_m": null,
+        "simtraffic_data_available": false,
+        "source_hcm": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__BASE__HCM6.txt",
+        "source_sim": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__BASE__SIMTRAFFIC.txt"
+      },
+      "data_completeness": "simtraffic_queue_unavailable",
+      "elapsed_sec": 136.82
+    },
+    {
+      "scenario_id": "Xifeng_Rd__Year_5_with_HXL__OPT",
+      "utdf": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__OPT.utdf.csv",
+      "syn": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__OPT.syn",
+      "ok": true,
+      "syn_result": {
+        "ok": true,
+        "bytes": 15853,
+        "attempt": 1
+      },
+      "simtraffic": {
+        "ok": true,
+        "record_mult": {
+          "ok": true,
+          "dialog_seen": true,
+          "clicked_ok": true,
+          "num_runs": 3,
+          "start_run": 1
+        },
+        "wait": {
+          "ok": true,
+          "elapsed_sec": 21.8,
+          "dlg_hwnd": 3216146,
+          "save_btn": {
+            "hwnd": 113050002,
+            "class": "TButton",
+            "text": "Save &Text",
+            "rect": [
+              815,
+              488,
+              904,
+              513
+            ],
+            "center": [
+              859,
+              500
+            ]
+          },
+          "save_text_enabled": true
+        },
+        "save": {
+          "ok": true,
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__OPT__SIMTRAFFIC.txt",
+          "size_bytes": 1338
+        }
+      },
+      "hcm_import": {
+        "ok": true,
+        "launched_with_utdf": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xifeng_Rd__Year_5_with_HXL__OPT.utdf.csv"
+      },
+      "hcm_export": {
+        "ok": true,
+        "merged_path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__OPT__HCM6.txt",
+        "effective_hcm": "HCM 6th"
+      },
+      "network_export": {
+        "ok": true,
+        "out_txt": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__OPT__NETWORK.txt",
+        "scope": "Entire Network"
+      },
+      "metrics": {
+        "scenario_id": "Xifeng_Rd__Year_5_with_HXL__OPT",
+        "cycle_s": 120.0,
+        "control_delay_s": 40.3,
+        "vc_ratio": 1.22,
+        "los": "D",
+        "max_queue_m": null,
+        "simtraffic_data_available": false,
+        "source_hcm": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__OPT__HCM6.txt",
+        "source_sim": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xifeng_Rd__Year_5_with_HXL__OPT__SIMTRAFFIC.txt"
+      },
+      "data_completeness": "simtraffic_queue_unavailable",
+      "elapsed_sec": 113.91
+    },
+    {
+      "scenario_id": "Xibu_Dadao__Year_5_with_HXL__BASE",
+      "utdf": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xibu_Dadao__Year_5_with_HXL__BASE.utdf.csv",
+      "syn": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xibu_Dadao__Year_5_with_HXL__BASE.syn",
+      "ok": true,
+      "syn_result": {
+        "ok": true,
+        "bytes": 15405,
+        "attempt": 1
+      },
+      "simtraffic": {
+        "ok": true,
+        "record_mult": {
+          "ok": true,
+          "dialog_seen": true,
+          "clicked_ok": true,
+          "num_runs": 3,
+          "start_run": 1
+        },
+        "wait": {
+          "ok": true,
+          "elapsed_sec": 21.4,
+          "dlg_hwnd": 13043968,
+          "save_btn": {
+            "hwnd": 1902266,
+            "class": "TButton",
+            "text": "Save &Text",
+            "rect": [
+              815,
+              488,
+              904,
+              513
+            ],
+            "center": [
+              859,
+              500
+            ]
+          },
+          "save_text_enabled": true
+        },
+        "save": {
+          "ok": true,
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__BASE__SIMTRAFFIC.txt",
+          "size_bytes": 1338
+        }
+      },
+      "hcm_import": {
+        "ok": true,
+        "launched_with_utdf": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xibu_Dadao__Year_5_with_HXL__BASE.utdf.csv"
+      },
+      "hcm_export": {
+        "ok": true,
+        "merged_path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__BASE__HCM6.txt",
+        "effective_hcm": "HCM 6th"
+      },
+      "network_export": {
+        "ok": true,
+        "out_txt": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__BASE__NETWORK.txt",
+        "scope": "Entire Network"
+      },
+      "metrics": {
+        "scenario_id": "Xibu_Dadao__Year_5_with_HXL__BASE",
+        "cycle_s": 120.0,
+        "control_delay_s": 168.1,
+        "vc_ratio": 1.47,
+        "los": "F",
+        "max_queue_m": null,
+        "simtraffic_data_available": false,
+        "source_hcm": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__BASE__HCM6.txt",
+        "source_sim": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__BASE__SIMTRAFFIC.txt"
+      },
+      "data_completeness": "simtraffic_queue_unavailable",
+      "elapsed_sec": 112.23
+    },
+    {
+      "scenario_id": "Xibu_Dadao__Year_5_with_HXL__OPT",
+      "utdf": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xibu_Dadao__Year_5_with_HXL__OPT.utdf.csv",
+      "syn": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xibu_Dadao__Year_5_with_HXL__OPT.syn",
+      "ok": true,
+      "syn_result": {
+        "ok": true,
+        "bytes": 15773,
+        "attempt": 1
+      },
+      "simtraffic": {
+        "ok": true,
+        "record_mult": {
+          "ok": true,
+          "dialog_seen": true,
+          "clicked_ok": true,
+          "num_runs": 3,
+          "start_run": 1
+        },
+        "wait": {
+          "ok": true,
+          "elapsed_sec": 19.2,
+          "dlg_hwnd": 26413996,
+          "save_btn": {
+            "hwnd": 9638106,
+            "class": "TButton",
+            "text": "Save &Text",
+            "rect": [
+              815,
+              488,
+              904,
+              513
+            ],
+            "center": [
+              859,
+              500
+            ]
+          },
+          "save_text_enabled": true
+        },
+        "save": {
+          "ok": true,
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__OPT__SIMTRAFFIC.txt",
+          "size_bytes": 1338
+        }
+      },
+      "hcm_import": {
+        "ok": true,
+        "launched_with_utdf": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\Xibu_Dadao__Year_5_with_HXL__OPT.utdf.csv"
+      },
+      "hcm_export": {
+        "ok": true,
+        "merged_path": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__OPT__HCM6.txt",
+        "effective_hcm": "HCM 6th"
+      },
+      "network_export": {
+        "ok": true,
+        "out_txt": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__OPT__NETWORK.txt",
+        "scope": "Entire Network"
+      },
+      "metrics": {
+        "scenario_id": "Xibu_Dadao__Year_5_with_HXL__OPT",
+        "cycle_s": 130.1,
+        "control_delay_s": 30.9,
+        "vc_ratio": 0.82,
+        "los": "C",
+        "max_queue_m": null,
+        "simtraffic_data_available": false,
+        "source_hcm": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__OPT__HCM6.txt",
+        "source_sim": "<repo-root>\\projects\\hxl_course_design_v1_00\\synchro\\reports\\hxl_real\\Xibu_Dadao__Year_5_with_HXL__OPT__SIMTRAFFIC.txt"
+      },
+      "data_completeness": "simtraffic_queue_unavailable",
+      "elapsed_sec": 110.16
+    }
+  ],
+  "ok_count": 4,
+  "total": 4
+}

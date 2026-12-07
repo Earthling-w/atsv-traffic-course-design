@@ -1,0 +1,89 @@
+{
+  "platform_version": "3.5.0",
+  "synchro_exe": "C:/path/to/software\\Traffic\\SynchroplusSimTraffic\\Synchro11.exe",
+  "simtraffic_exe": "C:/path/to/software\\Traffic\\SynchroplusSimTraffic\\Synchro11.exe",
+  "simtraffic_args": "SimTraffic",
+  "tesseract_exe": "",
+  "window_policy": {
+    "dock_mode": "left_half",
+    "simtraffic_dock_mode": "left_half",
+    "comment": "Supported dock_mode: left_half (auto-fit monitor left half, e.g. 1280x1392 on 2560x1440), right_half, maximized, preserve, or custom_ratio",
+    "custom_ratio": [
+      0.0,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "min_width_px": 960,
+    "min_height_px": 680,
+    "ensure_visible_on_workarea": true
+  },
+  "aux_window_policy": {
+    "enabled": true,
+    "dock_mode": "left_half",
+    "target_classes": [
+      "TfrmSynchroMain",
+      "TST7FrameWnd",
+      "Tfrm3DViewer"
+    ],
+    "target_title_keywords": [
+      "Synchro",
+      "SimTraffic",
+      "3D Viewer"
+    ],
+    "exclude_classes": [
+      "#32770",
+      "TApplication",
+      "TfrmSplash",
+      "TfrmReportSetup",
+      "TfrmSimReportSetup",
+      "TRecordMult",
+      "TMessageForm"
+    ],
+    "min_area_px": 40000,
+    "watch_seconds": 1.5,
+    "allowed_process_names": [
+      "synchro11.exe",
+      "simtraffic11.exe",
+      "3dviewer11.exe",
+      "synchro.exe",
+      "simtraffic.exe"
+    ]
+  },
+  "locator_policy": {
+    "tier_order": [
+      "win32_control",
+      "ocr_dynamic",
+      "normalized_ratio"
+    ],
+    "ocr_upscale_factor": 3,
+    "ocr_psm": 6,
+    "enable_cache": true,
+    "cache_file": "config/ui_calibration_cache.json"
+  },
+  "safety_policy": {
+    "forbid_ctrl_a": true,
+    "numeric_clear_backspaces": 8,
+    "auto_close_stray_save_dialog": true,
+    "max_step_retries": 3,
+    "ui_settle_sec": 0.6,
+    "report_export_timeout_sec": 25.0,
+    "simtraffic_run_timeout_sec": 180.0,
+    "simtraffic_min_report_bytes": 350
+  },
+  "report_policy": {
+    "max_docx_mb": 4.4,
+    "chart_dpi": 150,
+    "dual_native_export_default": true,
+    "split_phasing_hcm_override": "HCM 2000"
+  },
+  "browser_policy": {
+    "always_new_window": true,
+    "forbid_reuse_existing_window": true,
+    "preferred_browsers": [
+      "msedge",
+      "chrome",
+      "firefox"
+    ]
+  }
+}

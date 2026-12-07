@@ -1,0 +1,1160 @@
+{
+  "phase": "phase6-dialog-rescue",
+  "models": [
+    {
+      "model": "HXL_Xifeng_BASE.inpx",
+      "tier2": {
+        "tier": "tier2_cli_quickmode",
+        "ok": false,
+        "outputs": {
+          "db": [],
+          "att": [],
+          "rsr": []
+        }
+      },
+      "rescue_actions": [
+        {
+          "title": "初始化过滤器 Vissim",
+          "action": "click_ignore"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        },
+        {
+          "title": "另存为",
+          "action": "inject_att_path",
+          "path": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase6\\HXL_Xifeng_BASE_eval.att"
+        }
+      ],
+      "modals": [
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Initializing license...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Initializing map tiles cache...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "读取设置...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Initialization of the rendering system for 3D visualization...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...dels\\Pedestrians\\Gen 2\\Man 21.u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...\\Pedestrians\\Gen 2\\Man Biz 22.u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Das Einlesen von Modell F:\\...Gen 2\\Woman 21 (fix textures).u3dm wurde erfolgreich abgeschlossen.",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...ls\\Pedestrians\\Gen 2\\Woman 22.u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...ls\\Pedestrians\\Gen 2\\Woman 23.u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...oad\\Bus - C2 G 3-doors - front.fbx...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...Car - Mercedes C Class (2021).u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 8783046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Das Einlesen von Modell F:\\...printer Panel Van L2H2 (2019).u3dm wurde erfolgreich abgeschlossen.",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "fov = 45.0",
+            "登录"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "路网编辑器",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "路网编辑器",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 7340978,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "读取文件",
+          "child_texts": [
+            "运行..",
+            "取消"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "路网编辑器",
+            "Bing 地图的用法",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 48302896,
+          "class": "#32770",
+          "title": "初始化过滤器 Vissim",
+          "child_texts": [
+            "&显示",
+            "&忽略"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "Chrome Legacy Window",
+            "路网编辑器",
+            "Bing 地图的用法",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "-2585426.7:661798.7"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "路网编辑器",
+            "Bing 地图的用法",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "-2585426.7:661798.7"
+          ]
+        },
+        {
+          "hwnd": 31134136,
+          "class": "#32770",
+          "title": "另存为",
+          "child_texts": [
+            "命名空间树状控制项",
+            "命名空间树状控制项",
+            "导航窗格",
+            "ShellView",
+            "保存(&S)",
+            "取消",
+            "帮助(&H)",
+            "导航按钮",
+            "上区段",
+            "地址: <legacy-root>\\ytlj\\runs\\ytlj_student\\S6_8slices",
+            "地址区段"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "路网编辑器",
+            "Bing 地图的用法",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "-2585426.7:661798.7"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "路网编辑器",
+            "Bing 地图的用法",
+            "登录",
+            "-2585426.7:661798.7"
+          ]
+        },
+        {
+          "hwnd": 60427440,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "登录",
+            "-2585426.7:661798.7"
+          ]
+        }
+      ],
+      "ok": false
+    },
+    {
+      "model": "HXL_Xifeng_OPT.inpx",
+      "tier2": {
+        "tier": "tier2_cli_quickmode",
+        "ok": false,
+        "outputs": {
+          "db": [],
+          "att": [],
+          "rsr": []
+        }
+      },
+      "rescue_actions": [
+        {
+          "title": "初始化过滤器 Vissim",
+          "action": "click_ignore"
+        }
+      ],
+      "modals": [
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Initializing license...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Initializing network editor...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "读取设置...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Initialization of the rendering system for 3D visualization...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...dels\\Pedestrians\\Gen 2\\Man 21.u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...\\Pedestrians\\Gen 2\\Man Biz 22.u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...ls\\Pedestrians\\Gen 2\\Woman 21.u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...Gen 2\\Woman 22 (fix textures).u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...Gen 2\\Woman 23 (fix textures).u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...hicles\\Road\\Bike - Cycle Woman.fbx...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...es\\Road\\Car - Fiat 500 (2018).u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Einlesen von Modell F:\\...GV - Tractor Box Volvo FM 370.u3dm...",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 32900764,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03)",
+          "child_texts": [
+            "Das Einlesen von Modell F:\\...printer Panel Van L2H2 (2019).u3dm wurde erfolgreich abgeschlossen.",
+            "版本 2026 (SP 03)"
+          ]
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "路网编辑器",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "路网编辑器",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 332925214,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "读取文件",
+          "child_texts": [
+            "运行..",
+            "取消"
+          ]
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "Chrome Legacy Window",
+            "路网编辑器",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "路网编辑器",
+            "Bing 地图的用法",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "fov = 45.0"
+          ]
+        },
+        {
+          "hwnd": 12324572,
+          "class": "WindowsForms10.Window.808.app.0.116cb88_r43_ad1",
+          "title": "仿真(&S) - 0",
+          "child_texts": []
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "Chrome Legacy Window",
+            "路网编辑器",
+            "Bing 地图的用法",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "-2585426.7:661798.7"
+          ]
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "路网编辑器",
+            "Bing 地图的用法",
+            "路网对象",
+            "层",
+            "背景",
+            "3D-信息牌",
+            "快速预览",
+            "鹰眼图",
+            "登录",
+            "-2585426.7:661798.7"
+          ]
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "起始页",
+            "技术支持服务",
+            "最近使用的文件",
+            "版本发布说明",
+            "下载",
+            "有新的升级包 (PTV Vissim 26.00-11).",
+            "路网编辑器",
+            "Bing 地图的用法",
+            "登录",
+            "-2585426.7:661798.7"
+          ]
+        },
+        {
+          "hwnd": 108990046,
+          "class": "WindowsForms10.Window.8.app.0.116cb88_r43_ad1",
+          "title": "PTV Vissim 2026 (SP 03) - 学生版本",
+          "child_texts": [
+            "登录",
+            "-2585426.7:661798.7"
+          ]
+        }
+      ],
+      "ok": false
+    }
+  ],
+  "ok_count": 0,
+  "total": 2
+}

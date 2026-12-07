@@ -1,0 +1,17 @@
+{
+  "opened": true,
+  "before_classes": [
+    "#32770",
+    "TfrmSynchroMain",
+    "TApplication",
+    "Internet Explorer_Hidden"
+  ],
+  "after_classes": [
+    "#32770",
+    "TfrmSynchroMain",
+    "TApplication",
+    "Internet Explorer_Hidden"
+  ],
+  "new_windows": [],
+  "report_setup_found": false
+}
