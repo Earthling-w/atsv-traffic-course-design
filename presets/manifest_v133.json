@@ -1,0 +1,47 @@
+{
+  "vault_version": "1.33",
+  "schema_version": "1.33",
+  "zero_overwrite_baseline": "v1.32",
+  "assets": [
+    {
+      "domain": "core",
+      "type": "py",
+      "path": "core/dag_engine_v133.py"
+    },
+    {
+      "domain": "core",
+      "type": "py",
+      "path": "core/hygiene_gates_v133.py"
+    },
+    {
+      "domain": "arcgis",
+      "type": "py",
+      "path": "adapters/arcmap_adapter/arcgis_v133_hardened.py"
+    },
+    {
+      "domain": "transcad",
+      "type": "py",
+      "path": "adapters/transcad_adapter/transcad_v133_hardened.py"
+    },
+    {
+      "domain": "vissim",
+      "type": "py",
+      "path": "adapters/vissim_adapter/vissim_v133_hardened.py"
+    },
+    {
+      "domain": "synchro",
+      "type": "py",
+      "path": "adapters/synchro_adapter/synchro_v133_hardened.py"
+    },
+    {
+      "domain": "mcp",
+      "type": "py",
+      "path": "mcp/atsv_mcp_server_v133.py"
+    },
+    {
+      "domain": "chaos",
+      "type": "py",
+      "path": "chaos/six_persona_uat_v133.py"
+    }
+  ]
+}

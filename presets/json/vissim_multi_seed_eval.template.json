@@ -1,0 +1,21 @@
+{
+  "_template_note": "PTV VISSIM 2026 Student multi-seed BASE vs OPT KPI comparison preset. Uses verified real filenames HXL_Xifeng_BASE.inpx and HXL_Xifeng_OPT_eq3600.inpx.",
+  "software": "VISSIM",
+  "student_prefix": "0662-DemoStudent",
+  "base_inpx": "projects/hxl_course_design_v1_00/vissim_models_phase10_eq3600/HXL_Xifeng_BASE.inpx",
+  "opt_inpx": "projects/hxl_course_design_v1_00/vissim_models_phase10_eq3600/HXL_Xifeng_OPT_eq3600.inpx",
+  "base_kpi_csv": "",
+  "opt_kpi_csv": "",
+  "student_limits": {
+    "max_sim_sec": 600.0,
+    "min_random_seeds": 3,
+    "max_area_km2": 1.0
+  },
+  "equal_demand_tolerance_veh_h": 0.001,
+  "kpi_columns": [
+    "avg_delay_s",
+    "avg_queue_m",
+    "avg_speed_kmh",
+    "stops_per_veh"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "vault_version": "1.30",
+  "schema_version": "1.30",
+  "zero_overwrite_baseline": "v1.09",
+  "assets": [
+    {
+      "domain": "core",
+      "type": "py",
+      "path": "core/dag_engine_v130.py"
+    },
+    {
+      "domain": "core",
+      "type": "py",
+      "path": "core/schema_contracts_v130.py"
+    },
+    {
+      "domain": "core",
+      "type": "py",
+      "path": "core/profile_manager_v130.py"
+    },
+    {
+      "domain": "core",
+      "type": "py",
+      "path": "core/py38_zero_warning_fixer_v130.py"
+    },
+    {
+      "domain": "core",
+      "type": "py",
+      "path": "core/ui_driver_v130.py"
+    },
+    {
+      "domain": "cross_software",
+      "type": "py",
+      "path": "ir/canonical_ir_v130.py"
+    },
+    {
+      "domain": "cross_software",
+      "type": "py",
+      "path": "ir/cross_software_bridges_v130.py"
+    },
+    {
+      "domain": "arcgis",
+      "type": "py",
+      "path": "adapters/arcmap_adapter/arcgis_v130_pipeline.py"
+    },
+    {
+      "domain": "transcad",
+      "type": "py",
+      "path": "adapters/transcad_adapter/transcad_v130_dual_engine.py"
+    },
+    {
+      "domain": "vissim",
+      "type": "py",
+      "path": "adapters/vissim_adapter/vissim_v130_xml_and_sqlite.py"
+    },
+    {
+      "domain": "synchro",
+      "type": "py",
+      "path": "adapters/synchro_adapter/synchro_v130_utdf_and_hcm.py"
+    },
+    {
+      "domain": "knowledge",
+      "type": "py",
+      "path": "knowledge/rule_mutation_engine_v130.py"
+    },
+    {
+      "domain": "delivery",
+      "type": "py",
+      "path": "scripts/build_week3_vissim_report_v130.py"
+    },
+    {
+      "domain": "delivery",
+      "type": "py",
+      "path": "scripts/generate_holistic_report_v130.py"
+    },
+    {
+      "domain": "mcp",
+      "type": "py",
+      "path": "mcp/atsv_mcp_server_v130.py"
+    },
+    {
+      "domain": "config",
+      "type": "json",
+      "path": "config/machine_profile_v130.json"
+    },
+    {
+      "domain": "config",
+      "type": "json",
+      "path": "config/project_profile_v130.json"
+    },
+    {
+      "domain": "workflows",
+      "type": "json",
+      "path": "workflows/week1_arcgis_v130.json"
+    },
+    {
+      "domain": "workflows",
+      "type": "json",
+      "path": "workflows/week2_transcad_v130.json"
+    },
+    {
+      "domain": "workflows",
+      "type": "json",
+      "path": "workflows/week3_vissim_v130.json"
+    },
+    {
+      "domain": "workflows",
+      "type": "json",
+      "path": "workflows/week4_synchro_v130.json"
+    },
+    {
+      "domain": "workflows",
+      "type": "json",
+      "path": "workflows/full_4week_e2e_v130.json"
+    }
+  ]
+}

@@ -46,7 +46,7 @@ EXPECTED_SYNCHRO_8_TOOLS = {
 def test_01_static_purity_no_banned_gui_lib_no_private_paths() -> None:
     gui = "pyauto" + "gui"
     banned = ("import " + gui, "from " + gui, gui + ".")
-    private = ("TRAFFIC" + "_STUDY", "F:" + "\\Study", "C:" + "\\Users\\" + "Earthling")
+    private = ("TRAFFIC" + "_STUDY", "F:" + "\\Study", "C:" + "\\Users\\" + "<user>")
     scanned = 0
     for pkg in ("core", "adapters", "orchestrator", "mcp"):
         for dp, _dirs, files in os.walk(os.path.join(ROOT, pkg)):

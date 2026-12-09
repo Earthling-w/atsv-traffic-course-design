@@ -6,6 +6,7 @@
 
 - 运行环境：Windows 10 / 11 + Python 3.8.10（核心链路零第三方依赖，报告链路按 `requirements.txt` 安装）
 - 设计取向：**先证据、后结论**。任何指标必须能追到某次运行的产物文件，不允许凭经验补数
+- 当前版本：**v1.38**（护栏体系见下文「版本演进与护栏体系」）
 
 ## 定位与边界
 
@@ -33,19 +34,26 @@
 ## 目录
 
 ```
-adapters/         桌面软件适配层（TransCAD / Synchro / VISSIM / ArcMap）
-analytics/        指标计算：GEH、延误、行程时间
-bridge/           格式桥接 + Gemini 双通道
-core/             配置加载、通用校验
-course_design/    课设业务规则与物理门禁
-diagnostics/      故障诊断与现场取证
-orchestrator/     各阶段脚本与一镜到底编排
-release_v101/     发布前门禁
-submission_v101/  提交包装配与 OOXML 校验
-reporting/        报告渲染
-tests/            离线回归套件
-sandbox_tests/    单点探针与真实调用脚本
-config/           环境与路径配置
+atsv.py            命令行根入口（preflight / gate / deliver / lesson / utdf / selftest）
+adapters/          桌面软件适配层（TransCAD / Synchro / VISSIM / ArcMap）+ 统一抽象
+analytics/         指标计算：GEH、延误、行程时间
+bridge/            格式桥接 + Gemini 双通道
+core/              配置加载、通用校验、DAG 引擎、守卫与自学习内核
+ir/                跨软件规范中间表示（Canonical IR）与桥接器
+chaos/             红队混沌注入、六角色 UAT 模拟器、过夜守护进程
+course_design/     课设业务规则与物理门禁
+diagnostics/       故障诊断与现场取证
+knowledge/         坑位知识库、预防规则与规则变异引擎
+orchestrator/      各阶段脚本与一镜到底编排
+presets/           参数预设库（JSON 模板 + 可执行 preset + 提示词）
+scripts/           验收 / 复现 / 报告构建脚本（v1.30 ~ v1.38）
+workflows/         四周全流程工作流定义（JSON）
+release_v101/      发布前门禁
+submission_v101/   提交包装配与 OOXML 校验
+reporting/         报告渲染
+tests/             离线回归套件（373 用例）
+sandbox_tests/     单点探针与真实调用脚本
+config/            环境与路径配置（仓库内为虚构示例值）
 ```
 
 ## 快速开始
@@ -54,12 +62,18 @@ config/           环境与路径配置
 :: 1) 依赖
 py -3.8 -m pip install -r requirements.txt
 
-:: 2) 配置外部软件路径（仓库内是占位符，须改成你自己的安装位置）
+:: 2) 配置外部软件路径（仓库内是虚构示例值，须改成你自己的安装位置与课设信息）
 notepad config\env_paths.json
+notepad config\project_profile_v130.json
 
 :: 3) 离线回归（不联网、不启动浏览器、不启动商业软件）
 py -3.8 -m unittest discover -s tests -p "test_*.py"
+
+:: 4) 单点自检
+py -3.8 atsv.py selftest
 ```
+
+`config/` 下所有 profile 的姓名、学号、班级、指导教师均为**虚构示例值**（`Wang Demo` / `2024000062`），仅用于让 schema 校验的格式约束成立，不代表任何真实个人；替换成自己的信息即可使用。
 
 外部软件（TransCAD 6.0、Synchro 11、VISSIM、ArcGIS Desktop 10.8 + 32 位 Python 2.7）**不在本仓库内**，也不随仓库分发。未安装时离线回归照样跑通；涉及真实软件调用的脚本会明确报「未安装 / 未授权」，不静默降级。
 
@@ -72,13 +86,41 @@ py -3.8 -m unittest discover -s tests -p "test_*.py"
 
 ## 回归基线
 
-```
-Ran 103 tests in 7.2s
+在本仓库副本、Python 3.8.10、未安装任何商业软件的环境下实测：
 
-OK (skipped=6)
+```
+Ran 373 tests in 107s
+
+FAILED (failures=3, errors=1, skipped=6)
 ```
 
-全部用例离线执行：不联网、不启动浏览器、不启动商业软件。跳过的 6 个用例需要 VISSIM 模型文件或预排版归档（`.inpx` / `.db` / 历史 docx），这些二进制大件不随仓库分发，用例会以明确的 skip 原因退出，不会伪装通过。
+365 个用例通过。全部用例离线执行：不联网、不启动浏览器、不启动商业软件。剩余 10 个非通过项分两类，都直接源于「仓库内不含二进制资产」这一裁剪决定：
+
+| 类别 | 数量 | 原因 |
+| :--- | :--- | :--- |
+| skipped | 6 | 需要 VISSIM 模型（`.inpx` / `.db`）或预排版归档 docx；二进制大件不随仓库分发，用例以明确 skip 原因退出，不伪装通过 |
+| 失败 / 出错 | 4 | 3 个是前置校验类用例（母版 docx、模板 docx、本机软件路径在仓库中不存在）；1 个 `test_01_cycles_zero_respects_max_minutes` 为过夜守护进程的时序敏感用例，在开发机原目录同样失败 |
+
+这里如实列出而非把用例改绿：门禁类用例的价值恰恰是「前提不成立时必须报错」，放宽断言等于掩盖问题。补齐二进制资产后应全数通过。
+
+## 版本演进与护栏体系
+
+这是一套持续加固了 38 个版本的工具链，核心变化不在功能多少，而在**失败处理方式的演化**——从「出错就停」演进到「预先拒绝危险动作」。
+
+| 版本 | 关键动作 |
+| :--- | :--- |
+| v1.03 | 四软件统一适配层，自反思钩子把失败沉淀成知识库条目 |
+| v1.05 ~ v1.09 | 预防守卫前置到动作执行前；参数预设库；原子暂存提交；规则健康度审计 |
+| v1.30 | Canonical IR（`ir/`）统一跨软件数据表示；DAG 引擎替代线性脚本 |
+| v1.32 | 红队混沌注入（`chaos/`），主动攻击自己的护栏 |
+| v1.33 | 红队暴露的 43 项缺陷（8 S0 / 18 S1 / 7 S2 / 10 S3）逐类根治，内置 6 角色 × 4 软件 UAT 模拟器 |
+| v1.34 | 根治 S0-09 删源风险：源/目标目录重叠即拒（`os.path.commonpath` 判定） |
+| v1.35 | 用 `.atsv_managed_files.json` 托管清单替代无条件 `rmtree`，重跑只清理自己产出的文件 |
+| v1.36 | 文档版面门禁收紧：数值句不再误判为标题，路径规范化 |
+| v1.37 | Q-01~Q-04 清零；历史作业隔离门禁，压测绝不触碰本次课设文件 |
+| v1.38 | 真正 8 小时后台过夜守护：`--detach` 原生分离、随机混沌注入、磁盘占用恒定有界 |
+
+对应的逐版说明见根目录 `00_ATSV_v1*.md`（改动清单）与 `01_Workbuddy_v1*.md`（执行提示词）。
 
 ## 文档索引
 
@@ -89,6 +131,8 @@ OK (skipped=6)
 | `02_HXL_WEEK1_TO_WEEK4_SOP.md` | 课设四周推进节奏 |
 | `03_TROUBLESHOOTING_AND_RECOVERY.md` | 故障排查与恢复 |
 | `04_HXL_COURSE_DESIGN_MODEL_SPEC.md` | 路网与需求数据规格 |
+| `00_ATSV_v133_*.md` ~ `00_ATSV_v138_*.md` | 各版本缺陷根治清单与压测结论 |
+| `planning_backlog/` | 架构矩阵与后续优化 backlog |
 | `01_TRAE_ONE_SHOT_*.md` | 交给 Agent 的一次性执行提示词 |
 
 根目录其余 `ATSV_*.md` 是各轮排查与验收的过程记录，保留下来作为设计取舍的依据。
@@ -103,6 +147,8 @@ OK (skipped=6)
 
 另有三份完整成品 docx 随仓库提供（`projects/`、`reports_v1_00_sim_real/`），用于版面门禁与 OOXML 校验的用例；已确认不含姓名、学号等个人信息。
 
+`reports_phase3/` 与 `reports_arcgis_bus/` 是 v1.30 之后各阶段的实测汇报（Synchro OPT 修复、SimTraffic 排队恢复、VISSIM 2026 诊断、西安公交线网清洗与覆盖率实测），用来展示「每条结论都能落到一次运行」的记录方式。
+
 原始工程数据（课设路网、公交 GIS 提取、VISSIM 模型）不在仓库中。
 
 ## 已知边界
@@ -110,6 +156,7 @@ OK (skipped=6)
 - 桌面自动化依赖软件自身的 UI 与 COM 接口，同一脚本在不同版本上可能因控件名称变化而失效；`diagnostics/` 下的探针用于现场定位。
 - VISSIM 学生版有路段数与仿真时长限制，脚本先校验再运行。
 - 报告链路的版面门禁按 A4 页面计算，改版式需同步调整阈值。
+- `chaos/overnight_daemon_v138.py` 的轮次断言对机器性能敏感：单轮耗时受磁盘与 CPU 影响，慢机器上「固定时长内至少完成 2 轮」可能不成立，属已知的测试脆弱性而非功能缺陷。
 
 ## 免责声明
 

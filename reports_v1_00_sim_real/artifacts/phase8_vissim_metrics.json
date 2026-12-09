@@ -42,7 +42,7 @@
       {
         "db": "<repo-root>\\projects\\hxl_course_design_v1_00\\vissim_models_phase8b\\HXL_Xifeng_BASE.results\\1.db",
         "size_bytes": 315392,
-        "sum_distance_m": 126279.18957055436,
+        "sum_distance_m": 126279.<phone>,
         "sum_travel_time_s": 12977.382520710602,
         "sum_delay_veh_s": 4488.23074847056,
         "avg_speed_kmh": 35.03056812330927,

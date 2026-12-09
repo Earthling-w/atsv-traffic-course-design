@@ -1,0 +1,137 @@
+{
+  "version": "1.01",
+  "lessons": [
+    {
+      "id": "PIT-001",
+      "software": "ArcGIS",
+      "title": "本机 ArcGIS 10.8 安装于非默认盘符 F:\\，硬编码 C:\\ 路径必然报 FileNotFoundError",
+      "symptom": "调用 C:\\Python27\\ArcGIS10.8\\python.exe 或 C:\\Program Files (x86)\\ArcGIS 失败。",
+      "reasoning_process": "不要猜测软件默认盘符；先查 Windows 注册表 HKLM\\SOFTWARE\\WOW6432Node\\ESRI\\Desktop10.8 的 InstallDir，再把真实路径固化到 config/machine_env_profile.json 供所有脚本共享。",
+      "root_cause": "本机 ArcGIS Desktop 10.8 安装在 C:/path/to/software\\Traffic\\ArcGIS\\ArcGIS\\Desktop10.8，Python 2.7 在 C:/path/to/software\\pycharm\\python\\ArcGISpython27\\ArcGIS10.8\\python.exe。",
+      "verified_fix": "统一从 config/machine_env_profile.json 或 ESRI 注册表解析真实路径，严禁硬编码 C:\\。",
+      "hit_count": 4,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-002",
+      "software": "ArcGIS",
+      "title": "国内公交 shapefile 混用 WGS-84 几何与 GCJ-02 属性列导致 450–500 m 静默偏移",
+      "symptom": "站点缺少 .prj 文件，且属性表 X/Y 与 .shp 几何坐标不一致。",
+      "reasoning_process": "计算 2,961 个站点的有符号坐标残差（属性 X/Y − 几何 X/Y），测得中位偏移 Δlon=+0.004713°、Δlat=−0.001520°，与西安理论 WGS-84→GCJ-02 偏移（+0.004585°/−0.001628°）吻合在 0.00013° 以内，从而确证几何是真 WGS-84。",
+      "root_cause": "原始导出脚本把高德 GCJ-02 文本列写进了 WGS-84 矢量文件，并丢失了 .prj。",
+      "verified_fix": "在工作副本上补写 GCS_WGS_1984 .prj，严禁使用属性表 X/Y 重建点，统一投影至 WGS_1984_UTM_Zone_49N (EPSG:32649)。",
+      "hit_count": 5,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-003",
+      "software": "ArcGIS",
+      "title": "把项目红线面积（0.4536 km²）误当整个七路研究区并硬切 4×4 棋盘格 TAZ",
+      "symptom": "地图里研究区变成 673 m 正方形 + 均分 4×4 豆腐块，与说明书 Figure 2 / Figure 7 严重不符。",
+      "reasoning_process": "比对说明书第 7/9/13 页边界路名与跨度，区分“项目用地（HXL 0.4536 km²）”与“七路围合研究区（12.676 km²）”；同时发现直接 FeatureToPolygon 会切出 80 个路口碎屑，改用沿真实干道中心线递归二分法生成 16 个均衡 TAZ（0.33–1.21 km²）。",
+      "root_cause": "混淆两级空间口径，且对多线 OSM 路网直接成面产生大量碎面。",
+      "verified_fix": "始终区分 Study Area 与 HXL Core Site 两个独立图层；用递归干道二分法 + 最小面积/紧致度阈值构建 16 TAZ。",
+      "hit_count": 3,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-004",
+      "software": "ArcGIS",
+      "title": "Intersect 统计各 TAZ 路网密度导致边界干道被相邻两区重复计数",
+      "symptom": "16 个 TAZ 路长之和（236.44 km）显著大于研究区实际路网总长（215.56 km）。",
+      "reasoning_process": "检查 TAZ 边界恰好就是主干道中心线，Intersect 会把公共边界线分别计入左右两个多边形各一次；改用路段中点归属 + 共享边界 50%/50% 均分，总路长与全网实测严格对齐。",
+      "root_cause": "面线相交对公共边界线产生双倍归属。",
+      "verified_fix": "统一使用中点归属 + 边界均分法计算各 TAZ 路网密度，并在表注中说明 OSM 双幅主辅路中心线口径。",
+      "hit_count": 2,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-005",
+      "software": "Capture",
+      "title": "ImageGrab.grab 截屏混入 NVIDIA/GPU 监控浮窗，且各软件窗口尺寸不统一",
+      "symptom": "工作空间截图顶部出现 FPS/GPU/CPU 悬浮条，不同截图有全屏、半屏、自由窗混杂。",
+      "reasoning_process": "屏幕合成层抓图必然包含顶层悬浮窗；改用 Windows API PrintWindow(hwnd, hdc, PW_RENDERFULLCONTENT=2) 直采目标进程帧缓冲，并对 ArcMap 的 XTP TOC/状态栏子窗口按相对坐标合成、对 .NET 属性弹窗采用 RedrawWindow + 4 次墨量择优。",
+      "root_cause": "桌面级截屏无法隔离外部覆盖层，且未在截图前统一窗口几何。",
+      "verified_fix": "所有软件截图统一调用 core/window_capture_core.py（统一 1920×1080 或最大化 + PrintWindow）。",
+      "hit_count": 4,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-006",
+      "software": "DOCX",
+      "title": "Windows 下重打包 DOCX 写入反斜杠 ZIP 路径导致 Microsoft Word 报错“文件损坏”",
+      "symptom": "生成的 .docx 在 Word 中弹出无法打开/内容损坏提示。",
+      "reasoning_process": "用 zipfile 检查 ZipInfo.orig_filename 发现 word\\_rels\\ 等反斜杠条目和空目录条目，违反 ECMA-376 POSIX 规范。",
+      "root_cause": "Windows os.path.join 在打包 OOXML 时生成反斜杠路径分隔符。",
+      "verified_fix": "所有 .docx 生成后强制执行 core/report_delivery_core.py 中的 posix_ooxml_gate，确保 0 反斜杠、0 目录条目。",
+      "hit_count": 6,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-007",
+      "software": "DOCX",
+      "title": "自动插表注时锚定到 Figure 标题导致表注掉进下一张图的图片与图注之间",
+      "symptom": "Page 12 出现“图片 → Table Note → Figure Caption”的错位排版。",
+      "reasoning_process": "向 Figure 标题段落执行 insert_paragraph_before 时，实际插在了紧挨标题上方的图片段落之后。",
+      "root_cause": "将表注挂载到了下游图注，而非直接绑定在表格对象生成函数尾部。",
+      "verified_fix": "表注必须作为 add_three_line_table(..., note=...) 的参数紧跟表格结束立即写入。",
+      "hit_count": 2,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-008",
+      "software": "TransCAD",
+      "title": "现状PA.docx 与 ODMatrix 已是机动车 PCU/h，重复乘以方式划分系数会导致全网流量缩水 8 倍",
+      "symptom": "分配后全网 V/C 异常偏低（约 0.05，全为 LOS A），与表 2 实测 3,914 pcu/h 严重脱节。",
+      "reasoning_process": "交叉比对 ODMatrix 的 Sheet4 与说明书表 2，发现 11 条实测断面流量与分配结果误差在 0.13 pcu/h 以内，直接确证原始矩阵和现状 PA 已是 PCU/h。",
+      "root_cause": "未验证原始数据量纲即套用人次→车辆折算。",
+      "verified_fix": "以现状 PA (30,210 pcu/h) 为机动车基准，未来年无项目按背景增长率×方式机动化弹性比 (1.1321) 推算，仅对 HXL 新增人次乘以归一化未来折算系数 (0.14523) 叠加至 TAZ 6。",
+      "hit_count": 2,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-009",
+      "software": "TransCAD",
+      "title": "ODMatrix 20241120.xlsx Sheet1 存在 =SUM(A2:Q2) 误加 TAZ ID 与 74 个 100 种子格残留",
+      "symptom": "Sheet1 行和 (37,470.87) 与 Sheet2 (30,207.61) 及现状PA (30,210) 差额达 7,263。",
+      "reasoning_process": "用 openpyxl 读取公式与数值双视图，发现 R 列公式包含 A 列编号 1..16 (+136)，且每行差值恰好等于该行值为 100 的单元格个数 × 99.99。",
+      "root_cause": "教师 ODME 原始表未清理未标定种子值 100 且求和框选多框了 ID 列。",
+      "verified_fix": "先将 100 种子格置为 0.01，再用双约束 Fratar 法平衡至现状 PA (30,210.00 pcu/h，残差 < 1e-6) 后再导入 TransCAD。",
+      "hit_count": 2,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-010",
+      "software": "TransCAD",
+      "title": "课设说明书表 1 未来年方式划分占比总和为 107.8%（超 100%）",
+      "symptom": "直接套用表 1 未来年比例会使总出行量凭空放大 +7.8%。",
+      "reasoning_process": "建模前对所有百分比表做 Σp = 100% 守恒门禁校验，第一时间发现 22.1+20.3+4.7+21.2+21.2+16.0+2.3 = 107.8%。",
+      "root_cause": "原始课设说明书排版中地铁 21.2% 叠入后未同步缩减其他方式比例。",
+      "verified_fix": "强制按 p_i / 107.8% 归一化至 100.00% 并在报告中如实披露。",
+      "hit_count": 3,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-011",
+      "software": "VISSIM",
+      "title": "VISSIM 对比方案若输入需求不等，改善幅度失去可比性",
+      "symptom": "基准方案与优化方案输入车流量不一致，导致延误和速度对比被质疑。",
+      "reasoning_process": "建立“同需求对比”红线（3,600 = 3,600 veh/h，3 随机种子重复仿真），并对节点排队与全网指标做双表复核。",
+      "root_cause": "调参时未锁定 Vehicle Inputs 流量口径。",
+      "verified_fix": "仿真批处理脚本内置等需求校验断言（abs(base_in - opt_in) == 0），且提交包严禁包含 *.mer 临时文件。",
+      "hit_count": 3,
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "PIT-012",
+      "software": "Synchro",
+      "title": "Synchro 提交包混入 *.hst 历史文件导致体积暴涨违规",
+      "symptom": "Synchro ZIP 体积过大且违反说明书第 17 页红字禁令。",
+      "reasoning_process": "对照说明书第 17 页 Note: Please DON'T include the '*.hst' file，将 .hst/.mer/.lock/.tmp 全部写死在统一打包器的黑名单里。",
+      "root_cause": "手动打包未过滤仿真缓存文件。",
+      "verified_fix": "统一使用 core/report_delivery_core.py 中的 pack_clean_submission_zip，自动剔除 .hst/.mer/.tmp/.lock。",
+      "hit_count": 2,
+      "updated_at": "2026-12-08"
+    }
+  ]
+}

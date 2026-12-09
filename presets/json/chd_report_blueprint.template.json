@@ -1,0 +1,20 @@
+{
+  "_template_note": "Chang'an University Bilingual Class English Academic Report preflight blueprint across Weeks 1-4.",
+  "software": "DOCX",
+  "institution": "School of Transportation Engineering, Chang'an University",
+  "student_name": "Wang Demo",
+  "student_id": "2024000062",
+  "class_id": "2024000106",
+  "file_prefix": "0662-DemoStudent",
+  "docx_path": "output/0662-DemoStudent-TransCAD-Report.docx",
+  "figures_dir": "charts_300dpi",
+  "gates": {
+    "max_docx_mb": 4.4,
+    "require_posix_ooxml": true,
+    "require_figure_count_match": true,
+    "min_word_count": 2000,
+    "font_family": "Times New Roman",
+    "body_pt": 12,
+    "line_spacing": 1.25
+  }
+}

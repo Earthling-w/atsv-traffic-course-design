@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.05",
+  "description": "Executable active prevention rules mapped from verified ATSV pitfalls across ArcGIS 10.8, TransCAD 6.0, VISSIM 2026 Student, Synchro 11, DOCX/ZIP delivery, and Windows CMD hygiene.",
+  "updated_at": "2026-12-08T12:56:08Z",
+  "rules": [
+    {
+      "rule_id": "GUARD-ARC-001",
+      "pitfall_id": "PIT-001",
+      "software": "arcgis",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block ArcGIS shapefiles missing .prj or not projected in WGS 1984 UTM Zone 49N",
+      "check_type": "arcgis_shp_utm49n",
+      "params": {
+        "epsg": 32649
+      },
+      "remediation": "Reproject all study-area shapefiles to WGS_1984_UTM_Zone_49N (EPSG:32649) before computing area, length, or density.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-ARC-002",
+      "pitfall_id": "PIT-002",
+      "software": "arcgis",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block incomplete ArcGIS shapefile sets missing .dbf or .shx sidecars",
+      "check_type": "arcgis_shp_sidecars",
+      "params": {},
+      "remediation": "Copy the full shapefile family (.shp, .dbf, .shx, .prj) together; never move .shp alone.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-ARC-003",
+      "pitfall_id": "PIT-003",
+      "software": "arcgis",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block blank, pure-black, or low-resolution (<800px) ArcMap exported figures",
+      "check_type": "image_non_blank_stddev",
+      "params": {
+        "min_width_px": 800,
+        "min_gray_stddev": 2.0
+      },
+      "remediation": "Re-export via ArcPy ExportToPNG(resolution=300) or composite_arcmap_xtp capture and verify stddev > 2.0.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-TC-001",
+      "pitfall_id": "PIT-021",
+      "software": "transcad",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block TransCAD .map files stuck in B08 tcnoproj / eqc(0,0) instead of UTM Zone 49N",
+      "check_type": "transcad_map_utm49n_b08",
+      "params": {
+        "epsg": 32649
+      },
+      "remediation": "Open 0662Map.map in TransCAD 6.0 GUI -> Map -> Properties -> Projection -> UTM Zone 49N (WGS84) and save.",
+      "prevented_count": 1,
+      "last_prevented_at": "2026-12-08T12:56:08Z"
+    },
+    {
+      "rule_id": "GUARD-TC-002",
+      "pitfall_id": "PIT-018",
+      "software": "transcad",
+      "severity": "warn",
+      "enabled": true,
+      "title": "Warn on TransCAD .lok / .tmp lock files inside model directory before packaging",
+      "check_type": "forbidden_extensions",
+      "params": {
+        "extensions": [
+          ".lok",
+          ".lock",
+          ".tmp"
+        ]
+      },
+      "remediation": "Close TransCAD cleanly and strip .lok/.lock/.tmp via report_delivery_core clean ZIP packer.",
+      "prevented_count": 1,
+      "last_prevented_at": "2026-12-08T12:56:08Z"
+    },
+    {
+      "rule_id": "GUARD-TC-003",
+      "pitfall_id": "PIT-006",
+      "software": "transcad",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block TransCAD OD matrix CSVs containing negative or NaN trip cells",
+      "check_type": "transcad_od_csv_sanity",
+      "params": {},
+      "remediation": "Re-run Fratar / Gravity balancing with non-negativity clamping and verify row/column sums against verified PA totals.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-VIS-001",
+      "pitfall_id": "PIT-008",
+      "software": "vissim",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block VISSIM 2026 Student .inpx exceeding 600 s simulation period limit",
+      "check_type": "vissim_student_600s",
+      "params": {
+        "max_sim_sec": 600.0
+      },
+      "remediation": "Set simulation simPeriod <= 600 s in VISSIM 2026 Student edition before batch execution.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-VIS-002",
+      "pitfall_id": "PIT-009",
+      "software": "vissim",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block unequal total vehicle demand between VISSIM BASE and OPT .inpx models",
+      "check_type": "vissim_equal_demand",
+      "params": {
+        "tolerance_veh_h": 0.001
+      },
+      "remediation": "Align all vehicleInputs volumes so total BASE demand equals total OPT demand (e.g., 3600.0 = 3600.0 veh/h).",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-VIS-003",
+      "pitfall_id": "PIT-010",
+      "software": "vissim",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block VISSIM .mer raw simulation measurement files from entering submission packages",
+      "check_type": "forbidden_extensions",
+      "params": {
+        "extensions": [
+          ".mer"
+        ]
+      },
+      "remediation": "Exclude .mer files when packaging Week 3 VISSIM deliverables; keep only .inpx, .layx, summary tables, and figures.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-SYN-001",
+      "pitfall_id": "PIT-011",
+      "software": "synchro",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block Synchro/SimTraffic .hst history files from entering submission packages",
+      "check_type": "forbidden_extensions",
+      "params": {
+        "extensions": [
+          ".hst"
+        ]
+      },
+      "remediation": "Delete or exclude .hst files before zipping Week 4 Synchro submissions.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-SYN-002",
+      "pitfall_id": "PIT-012",
+      "software": "synchro",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block incomplete or empty Synchro 11 UTDF 5-file CSV bundles",
+      "check_type": "synchro_utdf_five_files",
+      "params": {},
+      "remediation": "Regenerate via `run_atsv.cmd atsv.py utdf --spec <json> --out-dir <dir>` so all 5 CSVs have >= 1 data row.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-DOC-001",
+      "pitfall_id": "PIT-013",
+      "software": "docx",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block Word .docx archives containing Windows backslash OOXML entry paths",
+      "check_type": "docx_posix_ooxml",
+      "params": {},
+      "remediation": "Rebuild DOCX using python-docx or repack ZIP entries with POSIX forward slashes '/' via report_delivery_core.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-DOC-002",
+      "pitfall_id": "PIT-014",
+      "software": "docx",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block Word .docx exceeding 4.4 MB submission ceiling",
+      "check_type": "docx_max_size_mb",
+      "params": {
+        "max_mb": 4.4
+      },
+      "remediation": "Run `atsv.py deliver` stepped image downsampling (300 -> 200 -> 150 DPI) to stay under 4.4 MB.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-CMD-001",
+      "pitfall_id": "PIT-019",
+      "software": "cmd",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block non-ASCII characters inside Windows .cmd/.bat scripts (OEM codepage mojibake)",
+      "check_type": "cmd_ascii_only",
+      "params": {},
+      "remediation": "Keep .cmd/.bat strictly ASCII and use `git add -- \":(glob)*.md\"` instead of Chinese filenames in FOR loops.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-HYG-001",
+      "pitfall_id": "PIT-016",
+      "software": "hygiene",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block unfinished TODO placeholder comments in repository scripts or docs",
+      "check_type": "no_todo_placeholders",
+      "params": {
+        "marker_codepoints": [
+          [
+            47,
+            47,
+            32,
+            84,
+            79,
+            68,
+            79
+          ],
+          [
+            35,
+            32,
+            84,
+            79,
+            68,
+            79
+          ]
+        ]
+      },
+      "remediation": "Replace all placeholder markers with complete, tested implementation code.",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    },
+    {
+      "rule_id": "GUARD-HYG-002",
+      "pitfall_id": "PIT-020",
+      "software": "hygiene",
+      "severity": "block",
+      "enabled": true,
+      "title": "Block restricted closure wording across repository .py, .md, and .json files",
+      "check_type": "forbidden_terms_scan",
+      "params": {
+        "term_codepoints": [
+          [
+            23436,
+            32467
+          ],
+          [
+            26368,
+            32456,
+            29256
+          ],
+          [
+            26368,
+            32456
+          ],
+          [
+            25910,
+            23614
+          ]
+        ]
+      },
+      "remediation": "Rephrase status wording to versioned milestone terms (e.g., v1.05 / verified / submission-ready).",
+      "prevented_count": 0,
+      "last_prevented_at": null
+    }
+  ]
+}

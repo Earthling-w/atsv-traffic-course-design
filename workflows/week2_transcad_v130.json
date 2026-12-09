@@ -1,0 +1,40 @@
+{
+  "workflow_id": "week2_transcad_4step_v130",
+  "version": "1.30",
+  "steps": [
+    {
+      "step_id": "guard_transcad_proj_b08",
+      "description": "Check .map UTM 49N projection & zero .lok",
+      "software": "TransCAD-6.0",
+      "depends_on": [],
+      "required": false
+    },
+    {
+      "step_id": "balance_od_fratar_b12",
+      "description": "Doubly-constrained OD balance + 1e-6 disclosure",
+      "software": "TransCAD-6.0",
+      "depends_on": [
+        "guard_transcad_proj_b08"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "run_dual_ue_assignment_b01",
+      "description": "Full TCB or Python Frank-Wolfe UE assignment",
+      "software": "TransCAD-6.0",
+      "depends_on": [
+        "balance_od_fratar_b12"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "scenario_vc_los_diff",
+      "description": "3-scenario V/C & LOS diff with relief_note guard",
+      "software": "TransCAD-6.0",
+      "depends_on": [
+        "run_dual_ue_assignment_b01"
+      ],
+      "required": true
+    }
+  ]
+}

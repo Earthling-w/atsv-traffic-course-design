@@ -1,0 +1,20 @@
+{
+  "vault_version": "1.07",
+  "description": "ATSV v1.07 incremental preset registration for B21 VISSIM 2026 SQLite .db introspector and KPI extractor.",
+  "software_presets": {
+    "vissim": {
+      "label": "PTV VISSIM 2026 Student Equal-Demand, SQLite .db & KPI Comparison",
+      "json_templates": [],
+      "py_runners": [
+        "presets/python/preset_vissim_sqlite_kpi.py"
+      ],
+      "prompt_templates": [],
+      "prevention_rules": []
+    }
+  },
+  "cross_software_presets": {
+    "json_templates": [],
+    "py_runners": [],
+    "prevention_rules": []
+  }
+}

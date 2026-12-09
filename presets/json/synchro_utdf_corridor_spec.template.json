@@ -1,0 +1,32 @@
+{
+  "_template_note": "SYNTHETIC TEMPLATE FOR SYNCHRO 11 UTDF GENERATION. Replace turning-movement volumes with verified Week 3/4 field or TransCAD turning counts before formal Week 4 submission.",
+  "software": "Synchro",
+  "corridors": ["Xifeng Rd.", "Xibu Dadao"],
+  "utdf_out_dir": "output/synchro_utdf_bundle",
+  "submission_dir_or_zip": "",
+  "forbidden_extensions": [".hst"],
+  "intersections": [
+    {
+      "int_id": 101,
+      "name": "Xifeng Rd & Yanhuan Rd",
+      "x_m": 303230,
+      "y_m": 3784620,
+      "cycle_s": 120,
+      "offset_s": 0,
+      "lanes": {"EBL": 1, "EBT": 2, "EBR": 1, "WBL": 1, "WBT": 2, "WBR": 1, "NBL": 1, "NBT": 3, "NBR": 1, "SBL": 1, "SBT": 3, "SBR": 1},
+      "volumes": {"EBL": 140, "EBT": 520, "EBR": 110, "WBL": 130, "WBT": 490, "WBR": 95, "NBL": 210, "NBT": 1420, "NBR": 160, "SBL": 195, "SBT": 1380, "SBR": 150},
+      "splits": {"P1": 18, "P2": 46, "P3": 16, "P4": 40, "P5": 18, "P6": 46, "P7": 16, "P8": 40}
+    },
+    {
+      "int_id": 102,
+      "name": "Xifeng Rd & Xibu Dadao",
+      "x_m": 303237,
+      "y_m": 3784174,
+      "cycle_s": 120,
+      "offset_s": 28,
+      "lanes": {"EBL": 1, "EBT": 3, "EBR": 1, "WBL": 1, "WBT": 3, "WBR": 1, "NBL": 1, "NBT": 3, "NBR": 1, "SBL": 1, "SBT": 3, "SBR": 1},
+      "volumes": {"EBL": 185, "EBT": 1140, "EBR": 145, "WBL": 175, "WBT": 1090, "WBR": 135, "NBL": 225, "NBT": 1480, "NBR": 170, "SBL": 215, "SBT": 1410, "SBR": 165},
+      "splits": {"P1": 20, "P2": 44, "P3": 18, "P4": 38, "P5": 20, "P6": 44, "P7": 18, "P8": 38}
+    }
+  ]
+}

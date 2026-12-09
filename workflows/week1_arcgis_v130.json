@@ -1,0 +1,40 @@
+{
+  "workflow_id": "week1_arcgis_spatial_v130",
+  "version": "1.30",
+  "steps": [
+    {
+      "step_id": "doctor_preflight",
+      "description": "Environment & Py3.8 preflight",
+      "software": "ATSV-Core",
+      "depends_on": [],
+      "required": true
+    },
+    {
+      "step_id": "audit_shp_utm49n",
+      "description": "Verify 8 Shapefiles & WGS 1984 UTM Zone 49N",
+      "software": "ArcGIS-10.8",
+      "depends_on": [
+        "doctor_preflight"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "split_exports_b20",
+      "description": "Atomic Staging-then-Commit publication vs evidence split",
+      "software": "ArcGIS-10.8",
+      "depends_on": [
+        "audit_shp_utm49n"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "export_ir_geojson",
+      "description": "Publish spatial network to ATSV-IR GeoJSON bus",
+      "software": "Cross-Software-IR",
+      "depends_on": [
+        "split_exports_b20"
+      ],
+      "required": true
+    }
+  ]
+}

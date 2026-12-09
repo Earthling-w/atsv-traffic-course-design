@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.37",
+  "name": "ATSV_v137_OvernightSoak_And_ConcurrencySafe_Kit",
+  "python_target": "3.8.10",
+  "zero_overwrite_protected_range": "v1.05..v1.36",
+  "fixes_addressed": [
+    "Q-01",
+    "Q-02",
+    "Q-03",
+    "Q-04",
+    "hygiene-exclude-prefixes",
+    "current-coursework-isolation",
+    "overnight-unattended-soak"
+  ],
+  "file_count": 23,
+  "files": [
+    {
+      "path": "00_ATSV_v137_Q04清零与无人值守长时压测说明.md",
+      "sha256": "937db34147775aaed2718cc4da866c24d9f1bf37649031eace5e9653dbb79dec",
+      "bytes": 1917
+    },
+    {
+      "path": "01_Workbuddy_v137_历史作业隔离与无人值守过夜六用户压测提示词.md",
+      "sha256": "e3197a387125daddf3ac57eadf3bd984f42bc4026a31d629f3bdba8fe024ceeb",
+      "bytes": 4278
+    },
+    {
+      "path": "__init__.py",
+      "sha256": "ed8eba6248bec00d15bf9b1496f1061ff98018926595a3df9cc8c0a37899c8f3",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/__init__.py",
+      "sha256": "ed8eba6248bec00d15bf9b1496f1061ff98018926595a3df9cc8c0a37899c8f3",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/arcmap_adapter/__init__.py",
+      "sha256": "ed8eba6248bec00d15bf9b1496f1061ff98018926595a3df9cc8c0a37899c8f3",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/arcmap_adapter/arcgis_v137_soak_safe.py",
+      "sha256": "0138c525a0360f03832bec308e1deb3a94299c6519c127a93bc5bab2aa57e433",
+      "bytes": 12713
+    },
+    {
+      "path": "adapters/synchro_adapter/__init__.py",
+      "sha256": "ed8eba6248bec00d15bf9b1496f1061ff98018926595a3df9cc8c0a37899c8f3",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/synchro_adapter/synchro_v137_soak_safe.py",
+      "sha256": "0622c326eeb7cc3c64603ec670fbbc0b91477e1588652c52bd59ce8d32ac571e",
+      "bytes": 7804
+    },
+    {
+      "path": "adapters/transcad_adapter/__init__.py",
+      "sha256": "ed8eba6248bec00d15bf9b1496f1061ff98018926595a3df9cc8c0a37899c8f3",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/transcad_adapter/transcad_v137_soak_safe.py",
+      "sha256": "03e76ef3623890eb25d105acf18ae6ab0d0f481a7023903e07e3f574b0b9ddf9",
+      "bytes": 5603
+    },
+    {
+      "path": "adapters/vissim_adapter/__init__.py",
+      "sha256": "ed8eba6248bec00d15bf9b1496f1061ff98018926595a3df9cc8c0a37899c8f3",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/vissim_adapter/vissim_v137_soak_safe.py",
+      "sha256": "b44ead242c1266be3651ac4947cfc2ae760e86a9b526832e43cdb5c11d0f7220",
+      "bytes": 6275
+    },
+    {
+      "path": "chaos/__init__.py",
+      "sha256": "ed8eba6248bec00d15bf9b1496f1061ff98018926595a3df9cc8c0a37899c8f3",
+      "bytes": 26
+    },
+    {
+      "path": "chaos/overnight_soak_6user_v137.py",
+      "sha256": "7d7be76c92ed785c1cca3f350fa0832f7b3616f8fc2d4ce60881f7389b4efcf4",
+      "bytes": 16155
+    },
+    {
+      "path": "core/__init__.py",
+      "sha256": "ed8eba6248bec00d15bf9b1496f1061ff98018926595a3df9cc8c0a37899c8f3",
+      "bytes": 26
+    },
+    {
+      "path": "core/coursework_isolation_guard_v137.py",
+      "sha256": "0ab4471a22dfe2abbeeebed8dbc15f9753f6f14691639548852013d1312d5c01",
+      "bytes": 3687
+    },
+    {
+      "path": "core/hygiene_gates_v137.py",
+      "sha256": "13101bc3f5931f5eb8a8f1e2d123d6c98659cfbbbf2936f4d1d8a51ce8f410be",
+      "bytes": 10805
+    },
+    {
+      "path": "init_git_v137.cmd",
+      "sha256": "d577f540e94f8e4242f1dc25665c7b46ea8eb6f38c02db3031a242125eac4e48",
+      "bytes": 417
+    },
+    {
+      "path": "mcp/__init__.py",
+      "sha256": "ed8eba6248bec00d15bf9b1496f1061ff98018926595a3df9cc8c0a37899c8f3",
+      "bytes": 26
+    },
+    {
+      "path": "mcp/atsv_mcp_server_v137.py",
+      "sha256": "4a43e650ce85e6950b14c03b95f2ed689a3407f2c5e9b3c59a195c477c6b5df1",
+      "bytes": 7098
+    },
+    {
+      "path": "start_overnight_soak_v137.cmd",
+      "sha256": "2855b113d991fdb43750564f1199acc20f25b669bccd473832ae7ad51464de78",
+      "bytes": 482
+    },
+    {
+      "path": "tests/test_atsv_v137_soak_and_concurrency.py",
+      "sha256": "f7752a3b79ee707ba3893643e1c59f5f16db573a7b97f08cd69a2cf0dd1a630c",
+      "bytes": 7972
+    }
+  ]
+}

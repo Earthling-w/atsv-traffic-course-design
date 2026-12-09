@@ -1,0 +1,40 @@
+{
+  "workflow_id": "week4_synchro_signal_v130",
+  "version": "1.30",
+  "steps": [
+    {
+      "step_id": "validate_real_turns",
+      "description": "Anti-placeholder 12-movement field count check",
+      "software": "Synchro-11",
+      "depends_on": [],
+      "required": true
+    },
+    {
+      "step_id": "write_utdf_atomic",
+      "description": "Staging-then-Commit UTDF 5-table write (zero .hst)",
+      "software": "Synchro-11",
+      "depends_on": [
+        "validate_real_turns"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "webster_or_synchro_opt",
+      "description": "Signal cycle/split optimization & HCM .rpt parse",
+      "software": "Synchro-11",
+      "depends_on": [
+        "write_utdf_atomic"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "sync_timing_to_vissim_ir",
+      "description": "Closed-loop sync optimal signal plan to VISSIM .inpx",
+      "software": "Cross-Software-IR",
+      "depends_on": [
+        "webster_or_synchro_opt"
+      ],
+      "required": true
+    }
+  ]
+}

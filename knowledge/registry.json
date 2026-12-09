@@ -1,0 +1,67 @@
+{
+  "registry_version": "1.05",
+  "owner": "ATSV Unified Smart Platform",
+  "memory_spaces": {
+    "verified_pitfalls": {
+      "path": "knowledge/known_pitfalls.json",
+      "rendered_view": "knowledge/KNOWN_PITFALLS.md",
+      "policy": "Only verified fixes with reproducible evidence may enter; IDs allocated by max+1 atomic write."
+    },
+    "pending_reflection_drafts": {
+      "path": "knowledge/pending_lessons.json",
+      "policy": "Auto-populated by AtsvPipeline._reflect_failure and CLI gates; open drafts without verified fixes stay open."
+    },
+    "active_prevention_rules": {
+      "path": "knowledge/prevention_rules.json",
+      "engine": "core/prevention_guard.py",
+      "policy": "Executable pre-flight guardrails mapped to verified pitfalls; tracks prevented_count atomically to stop repeat errors before execution."
+    },
+    "learning_telemetry": {
+      "path": "knowledge/learning_feedback_report.py",
+      "policy": "Generates JSON and Markdown learning coverage and repeat-prevention diagnostics across all 4 software."
+    },
+    "diagnostic_playbook": {
+      "path": "knowledge/01_问题诊断思维链与排雷决策树.md",
+      "policy": "5-step root-cause reasoning workflow across all 4 traffic software platforms."
+    },
+    "backup_archive_dir": {
+      "path": "knowledge/archive/",
+      "policy": "Stores historical backup-before-*.json snapshots cleanly away from active files."
+    }
+  },
+  "preset_vault": {
+    "manifest_v104": "presets/manifest.json",
+    "manifest_v105": "presets/manifest_v105.json",
+    "scaffolder": "presets/scaffold.py",
+    "word_master_template": "templates/CHD_Report_Master_Template.docx",
+    "prompt_library": "prompts/00_高效Agent提示词库与实战分析.md",
+    "software_prompts_dir": "presets/prompts/",
+    "skills_dir": "skills/"
+  },
+  "four_software_matrix": {
+    "arcgis": {
+      "adapter": "adapters.ArcGISAdapter",
+      "cli": "atsv.py check-arcgis",
+      "guard_cli": "atsv.py guard --software arcgis",
+      "preset_key": "arcgis"
+    },
+    "transcad": {
+      "adapter": "adapters.TransCADAdapter",
+      "cli": "atsv.py check-transcad",
+      "guard_cli": "atsv.py guard --software transcad",
+      "preset_key": "transcad"
+    },
+    "vissim": {
+      "adapter": "adapters.VISSIMAdapter",
+      "cli": "atsv.py check-vissim",
+      "guard_cli": "atsv.py guard --software vissim",
+      "preset_key": "vissim"
+    },
+    "synchro": {
+      "adapter": "adapters.SynchroAdapter",
+      "cli": "atsv.py utdf",
+      "guard_cli": "atsv.py guard --software synchro",
+      "preset_key": "synchro"
+    }
+  }
+}

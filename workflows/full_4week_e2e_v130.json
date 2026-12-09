@@ -1,0 +1,49 @@
+{
+  "workflow_id": "atsv_full_4week_closed_loop_v130",
+  "version": "1.30",
+  "steps": [
+    {
+      "step_id": "w1_arcgis_spatial_to_ir",
+      "description": "ArcGIS UTM 49N spatial network -> ATSV-IR",
+      "software": "ArcGIS-10.8",
+      "depends_on": [],
+      "required": true
+    },
+    {
+      "step_id": "w2_transcad_demand_to_ir",
+      "description": "TransCAD 4-step UE demand -> ATSV-IR",
+      "software": "TransCAD-6.0",
+      "depends_on": [
+        "w1_arcgis_spatial_to_ir"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "w4_synchro_signal_opt",
+      "description": "ATSV-IR -> UTDF -> Synchro optimal timing",
+      "software": "Synchro-11",
+      "depends_on": [
+        "w2_transcad_demand_to_ir"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "w3_vissim_closed_loop_verify",
+      "description": "Sync demand+timing -> VISSIM .inpx -> SQLite -> DOCX",
+      "software": "VISSIM-2026-Student",
+      "depends_on": [
+        "w4_synchro_signal_opt"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "rule_mutation_and_holistic_report",
+      "description": "Rule mutation audit + v1.30 Holistic Status MD",
+      "software": "ATSV-Knowledge",
+      "depends_on": [
+        "w3_vissim_closed_loop_verify"
+      ],
+      "required": true
+    }
+  ]
+}

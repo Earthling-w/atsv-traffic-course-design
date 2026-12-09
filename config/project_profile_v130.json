@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.30",
+  "project_id": "HXL_Integrated_Traffic_Design_2026",
+  "study_site": "Hailiang Xinyingli (HXL) Residential Development, Southwestern Xi'an",
+  "crs_epsg": "EPSG:32649",
+  "crs_name": "WGS_1984_UTM_Zone_49N",
+  "origin_utm_easting": 297000.0,
+  "origin_utm_northing": 3788000.0,
+  "student": {
+    "name": "Wang Demo (示例学生)",
+    "student_id": "2024000062",
+    "class": "2024000106",
+    "school": "School of Transportation Engineering (运输工程学院)",
+    "instructors": "Instructor One (任课教师甲); Instructor Two (任课教师乙)"
+  },
+  "vissim_limits": {
+    "max_period_s": 600.0,
+    "max_area_km2": 1.0,
+    "equal_demand_veh_h": 3600.0,
+    "locked_queue_table": "QUEUECOUNTER_EvaluationTimeInterval",
+    "locked_queue_col": "QLENMAX"
+  },
+  "report_budget": {
+    "max_docx_mb": 4.4,
+    "dpi": 300,
+    "paper": "A4",
+    "font": "Times New Roman"
+  }
+}

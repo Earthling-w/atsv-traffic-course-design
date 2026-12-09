@@ -1,0 +1,23 @@
+{
+  "_template_note": "Standard TransCAD 6.0 Week 2 specification preset with B08 UTM49N projection gate & 6-file mandatory check.",
+  "software": "TransCAD",
+  "model_dir": "0662-TransCAD-model",
+  "charts_dir": "charts_300dpi",
+  "min_charts": 12,
+  "check_map_projection_utm49n": true,
+  "required_files": [
+    "Roads.dbd",
+    "Area.dbd",
+    "0662Map.map",
+    "base-year-volume.dvw",
+    "target-year-WITHOUT.dvw",
+    "target-year-WITH.dvw"
+  ],
+  "bpr_alignment": {
+    "vdf": "bpr.vdf",
+    "alpha": 0.15,
+    "beta": 4.0,
+    "max_iterations": 100,
+    "convergence_rg": 0.001
+  }
+}

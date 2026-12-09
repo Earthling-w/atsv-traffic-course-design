@@ -1,0 +1,71 @@
+{
+  "version": "1.03",
+  "drafts": [
+    {
+      "draft_id": "DRAFT-001",
+      "signature": "TransCAD|ATSV-T104|Map projection gate FAILED: detected tcnoproj/eqc(0,0) or missing UTM Zone 49N (",
+      "software": "TransCAD",
+      "stage": "validate_inputs",
+      "error_code": "ATSV-T104",
+      "symptom": "Map projection gate FAILED: detected tcnoproj/eqc(0,0) or missing UTM Zone 49N (zone=49 / lon_0=111).",
+      "context": {
+        "ok": false,
+        "map_path": "<repo-root>\\0662-TransCAD-model\\0662Map.map",
+        "has_tcnoproj": true,
+        "has_eqc_zero": true,
+        "has_utm": false,
+        "has_zone49_or_cm111": false,
+        "reason": "Map projection gate FAILED: detected tcnoproj/eqc(0,0) or missing UTM Zone 49N (zone=49 / lon_0=111)."
+      },
+      "status": "promoted",
+      "occurrences": 1,
+      "first_seen": "2026-12-08T20:07:20",
+      "last_seen": "2026-12-08T20:07:20",
+      "promoted_id": "PIT-021",
+      "promoted_at": "2026-12-08T20:07:52"
+    },
+    {
+      "draft_id": "DRAFT-002",
+      "signature": "TransCAD|ATSV-T201|Incomplete TransCAD submission (3 missing files): ['base-year-volume.dvw', 'targ",
+      "software": "TransCAD",
+      "stage": "verify_outputs",
+      "error_code": "ATSV-T201",
+      "symptom": "Incomplete TransCAD submission (3 missing files): ['base-year-volume.dvw', 'target-year-WITHOUT.dvw', 'target-year-WITH.dvw']",
+      "context": {
+        "missing": [
+          "base-year-volume.dvw",
+          "target-year-WITHOUT.dvw",
+          "target-year-WITH.dvw"
+        ]
+      },
+      "status": "open",
+      "occurrences": 1,
+      "first_seen": "2026-12-08T20:07:20",
+      "last_seen": "2026-12-08T20:07:20"
+    },
+    {
+      "draft_id": "DRAFT-003",
+      "signature": "Platform|ATSV-1004|preflight 未通过",
+      "software": "Platform",
+      "stage": "preflight",
+      "error_code": "ATSV-1004",
+      "symptom": "preflight 未通过",
+      "context": {
+        "fatal": [
+          {
+            "check": "template_exists",
+            "detail": "前置资源不可用"
+          }
+        ],
+        "run_id": "ATSV-20261209-214946-f258",
+        "run_dir": "C:\\Users\\EARTHL~1\\AppData\\Local\\Temp\\atsv_test_mrzk2kvd\\pipe\\run1",
+        "stage": "preflight",
+        "exception_type": "AtsvPreflightError"
+      },
+      "status": "open",
+      "occurrences": 1,
+      "first_seen": "2026-12-09T21:49:46",
+      "last_seen": "2026-12-09T21:49:46"
+    }
+  ]
+}

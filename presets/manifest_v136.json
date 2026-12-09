@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.36",
+  "name": "ATSV_v136_ZeroLeak_And_6User_UAT_Kit",
+  "python_target": "3.8.10",
+  "zero_overwrite_protected_range": "v1.05..v1.35",
+  "fixes_addressed": [
+    "P-01",
+    "P-02",
+    "P-03",
+    "P-04",
+    "P-05",
+    "P-06",
+    "P-07",
+    "P-08",
+    "P-09",
+    "P-10",
+    "P-11",
+    "P-12",
+    "N-01",
+    "S0-09",
+    "N-04-bool",
+    "N-05-extra-keys",
+    "N-11-timeint",
+    "S3-12-nested-parens"
+  ],
+  "file_count": 21,
+  "files": [
+    {
+      "path": "00_ATSV_v136_12项新缺陷清零与路径规范化说明.md",
+      "sha256": "a20d1784a470ff78e184d5f8d60182e4252bc0e1a9d0ce0d072160affe11179f",
+      "bytes": 3027
+    },
+    {
+      "path": "01_Workbuddy_v136_12项缺陷清零与六用户四软件六遍压测提示词.md",
+      "sha256": "2ec75c845dbe31da040c84d5bd6eb5a6b294ae18530b5f4c52454428bb8ce4bc",
+      "bytes": 3906
+    },
+    {
+      "path": "__init__.py",
+      "sha256": "5a358cf53d1daa9316d1d7ebf5cd0391de43df966b513a5bb37577d3403ef267",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/__init__.py",
+      "sha256": "5a358cf53d1daa9316d1d7ebf5cd0391de43df966b513a5bb37577d3403ef267",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/arcmap_adapter/__init__.py",
+      "sha256": "5a358cf53d1daa9316d1d7ebf5cd0391de43df966b513a5bb37577d3403ef267",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/arcmap_adapter/arcgis_v136_precision.py",
+      "sha256": "9831deb1779d498021a355276e16e24481d892ba4eb2fe7ffbf8ba006bca78d9",
+      "bytes": 11688
+    },
+    {
+      "path": "adapters/synchro_adapter/__init__.py",
+      "sha256": "5a358cf53d1daa9316d1d7ebf5cd0391de43df966b513a5bb37577d3403ef267",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/synchro_adapter/synchro_v136_precision.py",
+      "sha256": "9575901d902a8f21c1b78a9f670c5241f46045e1266aa8f0f2d2087fe74ded48",
+      "bytes": 5155
+    },
+    {
+      "path": "adapters/transcad_adapter/__init__.py",
+      "sha256": "5a358cf53d1daa9316d1d7ebf5cd0391de43df966b513a5bb37577d3403ef267",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/transcad_adapter/transcad_v136_precision.py",
+      "sha256": "e6b5b4bb9f88a7e1b98eab6bc98e5709d3422d05285dbecf3f159e7f6efa5108",
+      "bytes": 5576
+    },
+    {
+      "path": "adapters/vissim_adapter/__init__.py",
+      "sha256": "5a358cf53d1daa9316d1d7ebf5cd0391de43df966b513a5bb37577d3403ef267",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/vissim_adapter/vissim_v136_precision.py",
+      "sha256": "ab59de5c341f89fd7f52b0e61fd9fc54576bae6ed8308977294277c7f8219aa8",
+      "bytes": 7650
+    },
+    {
+      "path": "chaos/__init__.py",
+      "sha256": "5a358cf53d1daa9316d1d7ebf5cd0391de43df966b513a5bb37577d3403ef267",
+      "bytes": 26
+    },
+    {
+      "path": "chaos/six_persona_uat_v136.py",
+      "sha256": "cb212e68e4b9f3ae7f057d978e13a58040b01af5da4ad6b829d074187afde2ec",
+      "bytes": 11697
+    },
+    {
+      "path": "core/__init__.py",
+      "sha256": "5a358cf53d1daa9316d1d7ebf5cd0391de43df966b513a5bb37577d3403ef267",
+      "bytes": 26
+    },
+    {
+      "path": "core/hygiene_gates_v136.py",
+      "sha256": "93ea8628d86465788872f91d35126b3dc9b0c51aa8e3c817d504c419cd85ffaa",
+      "bytes": 16125
+    },
+    {
+      "path": "init_git_v136.cmd",
+      "sha256": "ef58f56d0fab99dc85b4379b1c5065dc7cb0a1402efa22ae88530409510f4bb6",
+      "bytes": 380
+    },
+    {
+      "path": "mcp/__init__.py",
+      "sha256": "5a358cf53d1daa9316d1d7ebf5cd0391de43df966b513a5bb37577d3403ef267",
+      "bytes": 26
+    },
+    {
+      "path": "mcp/atsv_mcp_server_v136.py",
+      "sha256": "f0c7bc7685ffe3cf3d64ef55b7db6aca16c57a4d6ecfb000eca6bd5cb35d0fe5",
+      "bytes": 7989
+    },
+    {
+      "path": "tests/test_atsv_v136_zero_leak_and_6user.py",
+      "sha256": "3f12fb624ead0cf3b15f2ca1b4fa1dde6089d752ff0ee9e5040cd9d20a48dc2e",
+      "bytes": 8733
+    }
+  ]
+}

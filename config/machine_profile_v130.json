@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.30",
+  "repo_root": "<repo-root>",
+  "python38_exe": "C:/path/to/software\\pycharm\\python\\3.8.10\\python.exe",
+  "arcgis_py27_exe": "C:/path/to/software\\pycharm\\python\\ArcGISpython27\\ArcGIS10.8\\python.exe",
+  "software_paths": {
+    "arcgis": "C:/path/to/software\\Traffic\\ArcGIS\\ArcGIS\\Desktop10.8\\bin\\ArcMap.exe",
+    "transcad": "C:/path/to/software\\Traffic\\TransCAD6.0\\tcw.exe",
+    "vissim": "C:/path/to/software\\Traffic\\VISSIM\\Exe\\Vissim260.exe",
+    "synchro": "C:/path/to/software\\Traffic\\SynchroplusSimTraffic\\Synchro11.exe"
+  },
+  "process_whitelist": [
+    "ArcMap.exe",
+    "tcw.exe",
+    "Synchro11.exe",
+    "Vissim260.exe"
+  ],
+  "browser_isolation": {
+    "require_new_window": true,
+    "flag": "--new-window"
+  }
+}

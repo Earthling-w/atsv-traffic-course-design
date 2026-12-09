@@ -1,0 +1,30 @@
+{
+  "_template_note": "Cross-software clean ZIP submission checklist for Weeks 1-4 (ArcGIS, TransCAD, VISSIM, Synchro).",
+  "student_prefix": "0662-DemoStudent",
+  "global_forbidden_extensions": [".hst", ".mer", ".lok", ".lock", ".tmp", ".bak"],
+  "weeks": {
+    "week1_arcgis": {
+      "zip_name": "0662-DemoStudent-GIS.zip",
+      "required_patterns": [".docx", ".pdf", ".shp", ".prj", ".dbf", ".shx"]
+    },
+    "week2_transcad": {
+      "zip_name": "0662-TransCAD-model.zip",
+      "required_files": [
+        "Roads.dbd",
+        "Area.dbd",
+        "0662Map.map",
+        "base-year-volume.dvw",
+        "target-year-WITHOUT.dvw",
+        "target-year-WITH.dvw"
+      ]
+    },
+    "week3_vissim": {
+      "zip_name": "0662-DemoStudent-VISSIM.zip",
+      "required_patterns": [".inpx", ".docx", ".pdf"]
+    },
+    "week4_synchro": {
+      "zip_name": "0662-DemoStudent-Synchro.zip",
+      "required_patterns": [".syn", ".docx", ".pdf"]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "workflow_id": "week3_vissim_microsim_v130",
+  "version": "1.30",
+  "steps": [
+    {
+      "step_id": "guard_inpx_student_limits",
+      "description": "GUARD-VIS-001 (600s) & GUARD-VIS-002 (3600=3600)",
+      "software": "VISSIM-2026-Student",
+      "depends_on": [],
+      "required": true
+    },
+    {
+      "step_id": "extract_sqlite_multiseed_b21",
+      "description": "Locked-table SQLite extraction + CI95 + Welch t",
+      "software": "VISSIM-2026-Student",
+      "depends_on": [
+        "guard_inpx_student_limits"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "render_300dpi_charts_v130",
+      "description": "300 DPI error-bar + scatter + 2x2 summary panel",
+      "software": "Report-Delivery",
+      "depends_on": [
+        "extract_sqlite_multiseed_b21"
+      ],
+      "required": true
+    },
+    {
+      "step_id": "build_pub_docx_b22",
+      "description": "Publication CHD DOCX + discussion + POSIX/visual gate",
+      "software": "Report-Delivery",
+      "depends_on": [
+        "render_300dpi_charts_v130"
+      ],
+      "required": true
+    }
+  ]
+}

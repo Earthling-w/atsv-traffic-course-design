@@ -1,0 +1,18 @@
+{
+  "_template_note": "Standard ArcGIS 10.8 task specification preset. Fill actual directories before running preset_arcgis_gate_runner.py.",
+  "software": "ArcGIS",
+  "target_crs": "WGS_1984_UTM_Zone_49N",
+  "epsg": 32649,
+  "require_utm49n_on_all_shps": true,
+  "shp_dir": "0662-DemoStudent-GIS/gis_utm49n",
+  "export_images": [
+    "0662-DemoStudent-GIS/figures/fig_01_study_area_roads_taz_300dpi.png",
+    "0662-DemoStudent-GIS/figures/fig_02_bus_coverage_300_500m_300dpi.png",
+    "0662-DemoStudent-GIS/figures/fig_03_taz_road_density_300dpi.png"
+  ],
+  "quality_gate": {
+    "min_width_px": 800,
+    "min_gray_stddev": 2.0,
+    "fallback_export_dpi": 300
+  }
+}

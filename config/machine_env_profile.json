@@ -1,0 +1,87 @@
+{
+  "profile_version": "1.02",
+  "legacy_env_paths_deprecated": true,
+  "student": {
+    "name_en": "Wang Demo",
+    "name_cn": "示例学生",
+    "student_id": "2024000062",
+    "class_id": "2024000106",
+    "class_code_2digit": "06",
+    "id_tail_2digit": "62",
+    "file_prefix": "0662-DemoStudent",
+    "school_en": "School of Transportation Engineering",
+    "school_cn": "运输工程学院",
+    "university_en": "Chang'an University",
+    "program_en": "Undergraduate Bilingual Bachelor Program in Transportation Engineering",
+    "instructors": "Instructor One (任课教师甲); Instructor Two (任课教师乙)"
+  },
+  "machine_paths": {
+    "venv_python": "<repo-root>\\.venv\\Scripts\\python.exe",
+    "arcgis_desktop_dir": "C:/path/to/software\\Traffic\\ArcGIS\\ArcGIS\\Desktop10.8",
+    "arcgis_python27": "C:/path/to/software\\pycharm\\python\\ArcGISpython27\\ArcGIS10.8\\python.exe",
+    "arcgis_exe": "C:/path/to/software\\Traffic\\ArcGIS\\ArcGIS\\Desktop10.8\\bin\\ArcMap.exe",
+    "transcad_exe": "C:/path/to/software\\Traffic\\TransCAD6.0\\tcw.exe",
+    "vissim_exe": "C:/path/to/software\\Traffic\\VISSIM\\Exe\\Vissim260.exe",
+    "synchro_exe": "C:/path/to/software\\Traffic\\SynchroplusSimTraffic\\Synchro11.exe"
+  },
+  "software_automation": {
+    "transcad_com_progid": "TransCAD.AutomationServer",
+    "transcad_com_timeout_s": 120,
+    "transcad_needs_watchdog": true,
+    "transcad_watchdog_dialog_class": "#32770",
+    "transcad_watchdog_dialog_title": "Note",
+    "vissim_student_limits": {
+      "max_sim_sec": 600,
+      "max_area_km2": 1.0,
+      "max_runtime_min": 45,
+      "verified_sufficient_for_week3": true
+    },
+    "synchro_mode": "utdf_text_plus_gui_native"
+  },
+  "spatial_standards": {
+    "crs_name": "WGS_1984_UTM_Zone_49N",
+    "epsg": 32649,
+    "hxl_area_m2": 453621.65,
+    "hxl_bbox_utm49n": [302900.53, 3783837.64, 303574.05, 3784511.16],
+    "road_standards": {
+      "freeway":        {"cap_per_lane": 1800, "speed_kmh": 120},
+      "expressway":     {"cap_per_lane": 1200, "speed_kmh": 70},
+      "major_arterial": {"cap_per_lane": 800,  "speed_kmh": 60},
+      "minor_arterial": {"cap_per_lane": 600,  "speed_kmh": 50},
+      "branch":         {"cap_per_lane": 400,  "speed_kmh": 40}
+    },
+    "bpr_defaults": {"alpha": 0.15, "beta": 4.0}
+  },
+  "window_capture_policy": {
+    "mode": "fixed",
+    "fixed_width": 1920,
+    "fixed_height": 1080,
+    "capture_api": "PrintWindow_PW_RENDERFULLCONTENT",
+    "exclude_overlays": true,
+    "trim_dwm_border": true
+  },
+  "report_format_policy": {
+    "page_size": "A4",
+    "margin_inches": 1.0,
+    "font_family": "Times New Roman",
+    "body_pt": 12,
+    "line_spacing": 1.25,
+    "table_style": "white_three_line",
+    "enforce_posix_ooxml": true,
+    "max_docx_mb": 4.4,
+    "downsample_dpi_ladder": [300, 200, 150],
+    "required_cover_fields": ["Student Name", "Student ID", "Class", "School", "Instructors"],
+    "table_note_prefixes": [
+      "注：", "注:",
+      "资料来源：", "资料来源:",
+      "数据来源：", "数据来源:",
+      "来源：", "来源:",
+      "Note:", "Note：",
+      "Source:", "Source：",
+      "Data source:", "Data source："
+    ],
+    "exclude_pack_dirs": [
+      "__pycache__", "_scratch", ".gdb", "unittest_smoke", "deploy_smoke"
+    ]
+  }
+}

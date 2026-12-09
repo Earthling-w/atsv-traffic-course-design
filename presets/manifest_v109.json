@@ -1,0 +1,23 @@
+{
+  "vault_version": "1.09",
+  "description": "ATSV v1.09 incremental preset registration: Week 3 VISSIM chart/report builder, holistic status reporter, and Py3.8 AST guard.",
+  "software_presets": {
+    "vissim": {
+      "label": "PTV VISSIM 2026 Student SQLite KPI, 300 DPI Charts & Report Builder",
+      "json_templates": [],
+      "py_runners": [
+        "scripts/build_week3_vissim_charts_and_report.py"
+      ],
+      "prompt_templates": [],
+      "prevention_rules": []
+    }
+  },
+  "cross_software_presets": {
+    "json_templates": [],
+    "py_runners": [
+      "scripts/generate_holistic_status_report.py",
+      "core/py38_ast_guard.py"
+    ],
+    "prevention_rules": []
+  }
+}

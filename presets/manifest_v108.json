@@ -1,0 +1,39 @@
+{
+  "vault_version": "1.08",
+  "description": "ATSV v1.08 incremental registration for B21 same-source SQLite auditor and four-software weekly workflows.",
+  "software_presets": {
+    "arcgis": {
+      "label": "ArcGIS Desktop 10.8 Spatial Modeling & 300 DPI Cartography",
+      "json_templates": ["workflows/week1_arcgis.json"],
+      "py_runners": [],
+      "prompt_templates": [],
+      "prevention_rules": []
+    },
+    "transcad": {
+      "label": "TransCAD 6.0 Four-Step Demand Modeling & BPR UE",
+      "json_templates": ["workflows/week2_transcad.json"],
+      "py_runners": [],
+      "prompt_templates": [],
+      "prevention_rules": []
+    },
+    "vissim": {
+      "label": "PTV VISSIM 2026 Student Equal-Demand, SQLite .db & Same-Source Audit",
+      "json_templates": ["workflows/week3_vissim.json"],
+      "py_runners": ["presets/python/preset_vissim_same_source_audit.py"],
+      "prompt_templates": [],
+      "prevention_rules": []
+    },
+    "synchro": {
+      "label": "Synchro 11 / SimTraffic 11 UTDF 5-File & HCM LOS Signal Optimization",
+      "json_templates": ["workflows/week4_synchro.json"],
+      "py_runners": [],
+      "prompt_templates": [],
+      "prevention_rules": []
+    }
+  },
+  "cross_software_presets": {
+    "json_templates": [],
+    "py_runners": [],
+    "prevention_rules": []
+  }
+}

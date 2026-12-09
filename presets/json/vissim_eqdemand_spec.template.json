@@ -1,0 +1,14 @@
+{
+  "_template_note": "Standard PTV VISSIM 2026 Student specification preset enforcing 600s limit, equal-demand red line (3600=3600 veh/h), and zero .mer files. NOTE (v1.04 fix): original template pointed at HXL_Xifeng_BASE_eq3600.inpx, which does not exist on this machine; the real BASE file is HXL_Xifeng_BASE.inpx (only OPT carries the _eq3600 suffix).",
+  "software": "VISSIM",
+  "base_inpx": "projects/hxl_course_design_v1_00/vissim_models_phase10_eq3600/HXL_Xifeng_BASE.inpx",
+  "opt_inpx": "projects/hxl_course_design_v1_00/vissim_models_phase10_eq3600/HXL_Xifeng_OPT_eq3600.inpx",
+  "submission_dir_or_zip": "",
+  "student_limits": {
+    "max_sim_sec": 600.0,
+    "max_area_km2": 1.0,
+    "min_random_seeds": 3
+  },
+  "equal_demand_tolerance_veh_h": 0.001,
+  "forbidden_extensions": [".mer"]
+}

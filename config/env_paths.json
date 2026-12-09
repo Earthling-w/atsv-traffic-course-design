@@ -1,6 +1,6 @@
 {
   "python3_exe": "C:/path/to/software\\pycharm\\python\\3.8.10\\python.exe",
-  "venv_python_exe": "C:/path/to/ATSV/.venv\\Scripts\\python.exe",
+  "venv_python_exe": "<repo-root>\\.venv\\Scripts\\python.exe",
   "arcpy_py27_exe": "C:/path/to/software\\pycharm\\python\\ArcGISpython27\\ArcGIS10.8\\python.exe",
   "arcgis_bin_dir": "C:/path/to/software\\traffic\\ArcGIS\\ArcGIS\\Desktop10.8\\bin",
   "arcmap_exe": "C:/path/to/software\\traffic\\ArcGIS\\ArcGIS\\Desktop10.8\\bin\\ArcMap.exe",
@@ -25,15 +25,15 @@
     "max_runtime_min": 45
   },
   "legacy_readonly_sources": {
-    "synchro_studio": "C:/path/to/Synchro\\synchro11_universal_studio",
-    "vissim_universal_skill": "C:/path/to/VISSIM\\skills\\universal-desktop-automation",
-    "vissim_scripts": "C:/path/to/VISSIM\\scripts"
+    "synchro_studio": "<legacy-root>\\Synchro\\synchro11_universal_studio",
+    "vissim_universal_skill": "<legacy-root>\\VISSIM\\skills\\universal-desktop-automation",
+    "vissim_scripts": "<legacy-root>\\VISSIM\\scripts"
   },
   "sandbox_fixtures": {
     "siouxfalls_dbd": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls.dbd",
     "siouxfalls_shp_dir": "C:/path/to/software\\traffic\\transCAD\\file\\SiouxFalls_Shapefiles",
-    "synchro_exp1_utdf": "C:/path/to/Synchro\\raw_utdf\\exp1_base_fixed.csv",
-    "vissim_exp1_inpx": "C:/path/to/VISSIM\\experiments\\Exp1\\models\\Exp1_Base.inpx"
+    "synchro_exp1_utdf": "<legacy-root>\\Synchro\\raw_utdf\\exp1_base_fixed.csv",
+    "vissim_exp1_inpx": "<legacy-root>\\VISSIM\\experiments\\Exp1\\models\\Exp1_Base.inpx"
   },
   "report_limits": {
     "max_docx_mb": 4.4,

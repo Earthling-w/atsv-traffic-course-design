@@ -18,6 +18,15 @@ logs/
 .staging_*/
 _*_unzip/
 *.zip
+output/
+runs/
+charts_300dpi/
+transcad_captures/
+*.jsonl
+
+# ---- 根目录临时快照 ----
+_v1*_pre_*_snapshot.json
+_v1*_pre_uat_snapshot.json
 
 # ---- 仿真中间件（体积大、可由源数据重跑）----
 projects/*/vissim_models*/

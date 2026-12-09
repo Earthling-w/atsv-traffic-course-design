@@ -185,8 +185,13 @@ class TestWorkbuddyRulingsAndSimV100(unittest.TestCase):
         ]
         todo_marker = "TO" + "DO"
         # 与 test_course_design_v1_00 口径一致：第三方依赖、历史归档、导入资产与定义禁止词的测试文件不纳入用词红线扫描
-        skip_dirs = {".venv", ".workbuddy", "vendor_imported", "05_archive_runs", "04_archive_runs"}
-        skip_files = {"test_atsv_v1_00_suite.py", "test_course_design_v1_00.py"}
+        skip_dirs = {".venv", ".workbuddy", "vendor_imported", "05_archive_runs", "04_archive_runs",
+                     "output", "_week2_kit"}
+        # 与 test_course_design_v1_00 口径一致：第三方依赖、历史归档、生成物与**定义/引用禁止词的文档**
+        # 不纳入用词红线扫描。prompts 提示词库整篇在讲"禁止占位标记"，扫它必然自指误报。
+        # 注意：本注释不能写出那个占位标记的字面量，否则本文件会扫到自己。
+        skip_files = {"test_atsv_v1_00_suite.py", "test_course_design_v1_00.py",
+                      "00_高效Agent提示词库与实战分析.md"}
         for p in sorted(KIT_ROOT.rglob("*")):
             if p.is_dir() or "__pycache__" in p.parts:
                 continue

@@ -1,0 +1,25 @@
+{
+  "workflow_id": "week1_arcgis_spatial_delivery",
+  "software": "ArcGIS",
+  "description": "Week 1 ArcGIS 10.8 declarative workflow: pre-flight guard -> B20 figure/evidence split -> layer & UTM 49N audit.",
+  "steps": [
+    {
+      "id": "guard_arcgis",
+      "script": "presets/python/preset_cross_software_guard.py",
+      "args": ["--software", "arcgis", "--target", "07_week1_arcmap_delivery/package/gis_utm49n"],
+      "required": true
+    },
+    {
+      "id": "split_b20_exports_dryrun",
+      "script": "presets/python/preset_arcgis_delivery_splitter.py",
+      "args": ["--src-dir", "07_week1_arcmap_delivery/package/arcmap_exports", "--dry-run"],
+      "required": true
+    },
+    {
+      "id": "audit_layers_utm49n",
+      "script": "presets/python/preset_arcgis_layer_audit.py",
+      "args": ["--shp-dir", "07_week1_arcmap_delivery/package/gis_utm49n"],
+      "required": true
+    }
+  ]
+}

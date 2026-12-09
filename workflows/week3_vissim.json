@@ -1,0 +1,27 @@
+{
+  "workflow_id": "week3_vissim_microsim_delivery",
+  "software": "VISSIM",
+  "description": "Week 3 PTV VISSIM 2026 Student declarative workflow: 600s & equal-demand guard -> B21 same-source SQLite KPI audit.",
+  "steps": [
+    {
+      "id": "guard_vissim_equal_demand",
+      "script": "presets/python/preset_cross_software_guard.py",
+      "args": [
+        "--software", "vissim",
+        "--base", "projects/hxl_course_design_v1_00/vissim_models_phase10_eq3600/HXL_Xifeng_BASE.inpx",
+        "--opt", "projects/hxl_course_design_v1_00/vissim_models_phase10_eq3600/HXL_Xifeng_OPT_eq3600.inpx"
+      ],
+      "required": true
+    },
+    {
+      "id": "audit_b21_same_source_sqlite",
+      "script": "presets/python/preset_vissim_same_source_audit.py",
+      "args": [
+        "--base-results", "projects/hxl_course_design_v1_00/vissim_models_phase10_eq3600/HXL_Xifeng_BASE.results",
+        "--opt-results", "projects/hxl_course_design_v1_00/vissim_models_phase10_eq3600/HXL_Xifeng_OPT_eq3600.results",
+        "--queue-table", "QUEUECOUNTER_EvaluationTimeInterval"
+      ],
+      "required": true
+    }
+  ]
+}

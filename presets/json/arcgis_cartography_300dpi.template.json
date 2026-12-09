@@ -1,0 +1,23 @@
+{
+  "_template_note": "ArcGIS 10.8 300 DPI cartography and shapefile completeness preset. Update shp_dir and figures_dir for each new study area.",
+  "software": "ArcGIS",
+  "student_prefix": "0662-DemoStudent",
+  "target_crs": "WGS_1984_UTM_Zone_49N",
+  "epsg": 32649,
+  "shp_dir": "07_week1_arcmap_delivery/package/gis_utm49n",
+  "figures_dir": "07_week1_arcmap_delivery/package/figures",
+  "required_sidecars": [".shp", ".dbf", ".shx", ".prj"],
+  "cartography_gate": {
+    "dpi_target": 300,
+    "min_width_px": 1600,
+    "min_height_px": 1000,
+    "min_gray_stddev": 5.0
+  },
+  "map_elements_checklist": [
+    "North Arrow",
+    "Metric Scale Bar (m/km)",
+    "Legend (English labels)",
+    "UTM 49N Coordinate Grid",
+    "Title Block"
+  ]
+}

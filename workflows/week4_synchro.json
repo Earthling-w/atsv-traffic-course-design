@@ -1,0 +1,19 @@
+{
+  "workflow_id": "week4_synchro_signal_delivery",
+  "software": "Synchro",
+  "description": "Week 4 Synchro 11 declarative workflow: anti-placeholder turning check -> UTDF 5-file guard -> HCM LOS audit.",
+  "steps": [
+    {
+      "id": "guard_synchro_utdf_smoke",
+      "script": "presets/python/preset_synchro_turning_template_builder.py",
+      "args": ["--init-worksheet", "output/week4_turning_worksheet_template.csv"],
+      "required": true
+    },
+    {
+      "id": "guard_synchro_hygiene",
+      "script": "presets/python/preset_cross_software_guard.py",
+      "args": ["--software", "synchro", "--target", "output"],
+      "required": true
+    }
+  ]
+}

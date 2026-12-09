@@ -1,0 +1,17 @@
+{
+  "_template_note": "Synchro 11 / SimTraffic 11 arterial coordination and HCM LOS baseline-vs-optimized comparison preset.",
+  "software": "Synchro",
+  "student_prefix": "0662-DemoStudent",
+  "corridor_name": "Xifeng Rd. Arterial (Yanhuan Rd. to Xibu Dadao)",
+  "utdf_dir": "output/synchro_utdf_bundle",
+  "base_report_txt": "",
+  "opt_report_txt": "",
+  "hcm_signalized_los_sec": {
+    "A": 10.0,
+    "B": 20.0,
+    "C": 35.0,
+    "D": 55.0,
+    "E": 80.0
+  },
+  "forbidden_extensions": [".hst"]
+}

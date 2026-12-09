@@ -1,0 +1,57 @@
+{
+  "vault_version": "1.31",
+  "schema_version": "1.31",
+  "zero_overwrite_baseline": "v1.30",
+  "assets": [
+    {
+      "domain": "core",
+      "type": "py",
+      "path": "core/py38_api_compat_guard_v131.py"
+    },
+    {
+      "domain": "core",
+      "type": "py",
+      "path": "core/docx_visual_lint_v131.py"
+    },
+    {
+      "domain": "arcgis",
+      "type": "py",
+      "path": "adapters/arcmap_adapter/b03_layout_verifier_v131.py"
+    },
+    {
+      "domain": "transcad",
+      "type": "py",
+      "path": "adapters/transcad_adapter/b01_b08_closure_v131.py"
+    },
+    {
+      "domain": "vissim",
+      "type": "py",
+      "path": "adapters/vissim_adapter/vissim_batch_runner_v131.py"
+    },
+    {
+      "domain": "synchro",
+      "type": "py",
+      "path": "adapters/synchro_adapter/synchro_uia_workflow_v131.py"
+    },
+    {
+      "domain": "delivery",
+      "type": "py",
+      "path": "scripts/build_week3_vissim_report_v131.py"
+    },
+    {
+      "domain": "delivery",
+      "type": "py",
+      "path": "scripts/build_week4_synchro_report_v131.py"
+    },
+    {
+      "domain": "observability",
+      "type": "py",
+      "path": "scripts/build_observability_dashboard_v131.py"
+    },
+    {
+      "domain": "config",
+      "type": "json",
+      "path": "config/machine_profile_v131.json"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "workflow_id": "week2_transcad_4step_delivery",
+  "software": "TransCAD",
+  "description": "Week 2 TransCAD 6.0 declarative workflow: pre-flight B08 guard -> 3-scenario V/C diff -> report preflight.",
+  "steps": [
+    {
+      "id": "guard_transcad_model",
+      "script": "presets/python/preset_cross_software_guard.py",
+      "args": ["--software", "transcad", "--target", "0662-TransCAD-model"],
+      "required": false
+    },
+    {
+      "id": "diff_three_scenarios",
+      "script": "presets/python/preset_transcad_scenario_diff.py",
+      "args": ["--csv", "verified_data/All_Scenarios_Link_VC_LOS.csv"],
+      "required": true
+    },
+    {
+      "id": "preflight_week2_report",
+      "script": "presets/python/preset_chd_report_preflight.py",
+      "args": ["--docx", "output/0662-DemoStudent-TransCAD-Report.docx", "--figures-dir", "charts_300dpi"],
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "vault_version": "1.04",
+  "description": "Standardized multi-format presets (.json specs, .py runners, .docx master, .md prompts) across all 4 traffic software platforms.",
+  "presets": {
+    "arcgis": {
+      "label": "ArcGIS Desktop 10.8 Spatial Modeling & 300 DPI Cartography",
+      "json_template": "presets/json/arcgis_task_spec.template.json",
+      "py_runner": "presets/python/preset_arcgis_gate_runner.py",
+      "skill_doc": "skills/skill-arcgis-spatial/SKILL.md"
+    },
+    "transcad": {
+      "label": "TransCAD 6.0 Four-Step Demand Modeling & B08/6-File Gate",
+      "json_template": "presets/json/transcad_4step_spec.template.json",
+      "py_runner": "presets/python/preset_transcad_gate_runner.py",
+      "skill_doc": "skills/skill-transcad-4step/SKILL.md"
+    },
+    "vissim": {
+      "label": "PTV VISSIM 2026 Student Equal-Demand & 600s Limit Audit",
+      "json_template": "presets/json/vissim_eqdemand_spec.template.json",
+      "py_runner": "presets/python/preset_vissim_batch_audit.py",
+      "skill_doc": "skills/skill-vissim-synchro/SKILL.md"
+    },
+    "synchro": {
+      "label": "Synchro 11 / SimTraffic 11 UTDF 5-File Generator & .hst Gate",
+      "json_template": "presets/json/synchro_utdf_corridor_spec.template.json",
+      "py_runner": "presets/python/preset_synchro_utdf_pipeline.py",
+      "skill_doc": "skills/skill-vissim-synchro/SKILL.md"
+    }
+  }
+}

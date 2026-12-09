@@ -1,0 +1,22 @@
+{
+  "_template_note": "TransCAD 6.0 Four-Step OD Conservation & BPR User Equilibrium audit preset. Works offline even under Demo TCB restrictions.",
+  "software": "TransCAD",
+  "student_prefix": "0662-DemoStudent",
+  "od_csv_path": "verified_data/od_base_year.csv",
+  "pa_csv_path": "verified_data/pa_summary.csv",
+  "link_vc_csv_path": "verified_data/link_vc_summary.csv",
+  "balance_tolerance_pct": 1.0,
+  "bpr_parameters": {
+    "alpha": 0.15,
+    "beta": 4.0,
+    "convergence_rg_max": 0.001,
+    "max_iterations": 100
+  },
+  "los_vc_thresholds": {
+    "A": 0.35,
+    "B": 0.55,
+    "C": 0.75,
+    "D": 0.90,
+    "E": 1.00
+  }
+}

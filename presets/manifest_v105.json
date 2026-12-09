@@ -1,0 +1,83 @@
+{
+  "vault_version": "1.05",
+  "description": "Expanded multi-format ATSV presets catalog covering ArcGIS 10.8, TransCAD 6.0, VISSIM 2026 Student, Synchro 11, and cross-software reporting/prevention.",
+  "software_presets": {
+    "arcgis": {
+      "label": "ArcGIS Desktop 10.8 Spatial Modeling & 300 DPI Cartography",
+      "json_templates": [
+        "presets/json/arcgis_task_spec.template.json",
+        "presets/json/arcgis_cartography_300dpi.template.json"
+      ],
+      "py_runners": [
+        "presets/python/preset_arcgis_gate_runner.py",
+        "presets/python/preset_arcgis_layer_audit.py"
+      ],
+      "prompt_templates": [
+        "presets/prompts/prompt_week1_arcgis_cartography.md"
+      ],
+      "prevention_rules": ["GUARD-ARC-001", "GUARD-ARC-002", "GUARD-ARC-003"]
+    },
+    "transcad": {
+      "label": "TransCAD 6.0 Four-Step Demand Modeling, OD Audit & BPR UE",
+      "json_templates": [
+        "presets/json/transcad_4step_spec.template.json",
+        "presets/json/transcad_bpr_assignment.template.json"
+      ],
+      "py_runners": [
+        "presets/python/preset_transcad_gate_runner.py",
+        "presets/python/preset_transcad_od_balance_audit.py"
+      ],
+      "prompt_templates": [
+        "presets/prompts/prompt_week2_transcad_4step.md"
+      ],
+      "prevention_rules": ["GUARD-TC-001", "GUARD-TC-002", "GUARD-TC-003"]
+    },
+    "vissim": {
+      "label": "PTV VISSIM 2026 Student Equal-Demand, 600s Limit & KPI Comparison",
+      "json_templates": [
+        "presets/json/vissim_eqdemand_spec.template.json",
+        "presets/json/vissim_multi_seed_eval.template.json"
+      ],
+      "py_runners": [
+        "presets/python/preset_vissim_batch_audit.py",
+        "presets/python/preset_vissim_kpi_comparator.py"
+      ],
+      "prompt_templates": [
+        "presets/prompts/prompt_week3_vissim_microsim.md"
+      ],
+      "prevention_rules": ["GUARD-VIS-001", "GUARD-VIS-002", "GUARD-VIS-003"]
+    },
+    "synchro": {
+      "label": "Synchro 11 / SimTraffic 11 UTDF 5-File & HCM LOS Signal Optimization",
+      "json_templates": [
+        "presets/json/synchro_utdf_corridor_spec.template.json",
+        "presets/json/synchro_signal_timing_opt.template.json"
+      ],
+      "py_runners": [
+        "presets/python/preset_synchro_utdf_pipeline.py",
+        "presets/python/preset_synchro_los_parser.py"
+      ],
+      "prompt_templates": [
+        "presets/prompts/prompt_week4_synchro_signal.md"
+      ],
+      "prevention_rules": ["GUARD-SYN-001", "GUARD-SYN-002"]
+    }
+  },
+  "cross_software_presets": {
+    "json_templates": [
+      "presets/json/chd_report_blueprint.template.json",
+      "presets/json/submission_pack_manifest.template.json"
+    ],
+    "py_runners": [
+      "presets/python/preset_chd_report_preflight.py",
+      "presets/python/preset_cross_software_guard.py"
+    ],
+    "prevention_rules": [
+      "GUARD-DOC-001",
+      "GUARD-DOC-002",
+      "GUARD-CMD-001",
+      "GUARD-HYG-001",
+      "GUARD-HYG-002"
+    ]
+  }
+}

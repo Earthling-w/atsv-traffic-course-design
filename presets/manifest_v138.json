@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.38",
+  "name": "ATSV_v138_Overnight8h_Daemon_Kit",
+  "python_target": "3.8.10",
+  "zero_overwrite_protected_range": "v1.05..v1.37",
+  "default_soak_minutes": 480,
+  "default_cycles": 0,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "00_ATSV_v138_8小时后台过夜压测守护说明.md",
+      "sha256": "a5dec101c061ab0fcb87bf1bc29bf4627cf40c820298544d2fef2caebde3bdce",
+      "bytes": 1602
+    },
+    {
+      "path": "01_TRAE_v138_启动8小时无人值守过夜压测提示词.md",
+      "sha256": "263336f002757e988c91283073c0cf52923f131d593b9f1a8d803b29c8ecab60",
+      "bytes": 2607
+    },
+    {
+      "path": "__init__.py",
+      "sha256": "65c5a1c067bb9879025d3296a188eafe4566e2cfc8351f31d83cd6feff83a254",
+      "bytes": 26
+    },
+    {
+      "path": "chaos/__init__.py",
+      "sha256": "5a74acf208a243de5b5e0d6662739d54be1dcb93c9d6ff47d7d5e009c28d8e8b",
+      "bytes": 32
+    },
+    {
+      "path": "chaos/overnight_daemon_v138.py",
+      "sha256": "87eeae3d24e46d9d6c94755af542273db1b5f0d33a2130659074a1a09527cccb",
+      "bytes": 16580
+    },
+    {
+      "path": "check_overnight_status_v138.cmd",
+      "sha256": "48cdc0f8b55e7f2d640be700a11edcbc2d252c23b40813df41dc609bc3e4385b",
+      "bytes": 186
+    },
+    {
+      "path": "start_overnight_8h_v138.cmd",
+      "sha256": "ecf8a1c2e68ced29671f9c79a9f7bb7b2af173280c2d065253fceebff3247072",
+      "bytes": 559
+    },
+    {
+      "path": "start_overnight_8h_v138.ps1",
+      "sha256": "b8226458238a1fe5bbd71e31a13dd449595540632f5192b8dcc322439baad7dd",
+      "bytes": 564
+    },
+    {
+      "path": "stop_overnight_soak_v138.cmd",
+      "sha256": "9991e7b97291d830d6dc012c80cdf4f3f8f31cc2c26b6289232a1f666cf63987",
+      "bytes": 174
+    },
+    {
+      "path": "tests/test_atsv_v138_overnight_daemon.py",
+      "sha256": "f37117c3f51d1c3580a316a00819d5cbd6a851214e0754fa660dd8f5aa670f69",
+      "bytes": 6744
+    }
+  ]
+}

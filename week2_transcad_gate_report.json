@@ -1,0 +1,14 @@
+{
+  "model_dir": "<repo-root>\\0662-TransCAD-model",
+  "required_present": {
+    "Roads.dbd": 4288,
+    "Area.dbd": 4589,
+    "0662Map.map": 2329
+  },
+  "required_missing": [
+    "base-year-volume.dvw",
+    "target-year-WITHOUT.dvw",
+    "target-year-WITH.dvw"
+  ],
+  "gate_passed": false
+}

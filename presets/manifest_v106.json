@@ -1,0 +1,31 @@
+{
+  "vault_version": "1.06",
+  "description": "Incremental v1.06 catalog entries: the four real-data落地 runners (B20 delivery split, TransCAD three-scenario V/C diff, VISSIM .att extraction, Synchro anti-placeholder turning worksheet) plus the unified catalog runner itself. Merged additively on top of manifest.json (v1.04) and manifest_v105.json (v1.05).",
+  "software_presets": {
+    "arcgis": {
+      "py_runners": [
+        "presets/python/preset_arcgis_delivery_splitter.py"
+      ]
+    },
+    "transcad": {
+      "py_runners": [
+        "presets/python/preset_transcad_scenario_diff.py"
+      ]
+    },
+    "vissim": {
+      "py_runners": [
+        "presets/python/preset_vissim_att_extractor.py"
+      ]
+    },
+    "synchro": {
+      "py_runners": [
+        "presets/python/preset_synchro_turning_template_builder.py"
+      ]
+    }
+  },
+  "cross_software_presets": {
+    "py_runners": [
+      "presets/catalog_runner.py"
+    ]
+  }
+}
