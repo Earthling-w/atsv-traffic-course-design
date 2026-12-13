@@ -42,30 +42,6 @@
       "occurrences": 1,
       "first_seen": "2026-12-08T20:07:20",
       "last_seen": "2026-12-08T20:07:20"
-    },
-    {
-      "draft_id": "DRAFT-003",
-      "signature": "Platform|ATSV-1004|preflight 未通过",
-      "software": "Platform",
-      "stage": "preflight",
-      "error_code": "ATSV-1004",
-      "symptom": "preflight 未通过",
-      "context": {
-        "fatal": [
-          {
-            "check": "template_exists",
-            "detail": "前置资源不可用"
-          }
-        ],
-        "run_id": "ATSV-20261209-214946-f258",
-        "run_dir": "C:\\Users\\EARTHL~1\\AppData\\Local\\Temp\\atsv_test_mrzk2kvd\\pipe\\run1",
-        "stage": "preflight",
-        "exception_type": "AtsvPreflightError"
-      },
-      "status": "open",
-      "occurrences": 1,
-      "first_seen": "2026-12-09T21:49:46",
-      "last_seen": "2026-12-09T21:49:46"
     }
   ]
 }

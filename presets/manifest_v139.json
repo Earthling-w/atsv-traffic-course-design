@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.39",
+  "name": "ATSV_v139_ZeroDrift_Endurance_And_NapSoak_Kit",
+  "python_target": "3.8.10",
+  "zero_overwrite_protected_range": "v1.05..v1.38",
+  "fixes_addressed": [
+    "I-02a-nested-parens-stack",
+    "I-02b-ntfs-replace-retry",
+    "I-03-weakref-lock-zero-drift"
+  ],
+  "file_count": 20,
+  "files": [
+    {
+      "path": "00_ATSV_v139_I02与I03清零及午觉长时压测说明.md",
+      "sha256": "6c904ab77ea06f7581ff1814ec070d44a7e730f660815b95e94609f0d048f4f6",
+      "bytes": 1078
+    },
+    {
+      "path": "01_Workbuddy_v139_I02I03清零与午觉2小时无人值守压测提示词.md",
+      "sha256": "38c152cd313e58e033ab126a86c3f22580d7a1789ef7a0494c75643cafd01f54",
+      "bytes": 2379
+    },
+    {
+      "path": "__init__.py",
+      "sha256": "e543570f5a191fe929073039421134f3e363a0b6101a9fa681726469fcc41016",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/__init__.py",
+      "sha256": "e543570f5a191fe929073039421134f3e363a0b6101a9fa681726469fcc41016",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/synchro_adapter/__init__.py",
+      "sha256": "e543570f5a191fe929073039421134f3e363a0b6101a9fa681726469fcc41016",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/synchro_adapter/synchro_v139_endurance.py",
+      "sha256": "b614c4db4bed8d3e861479845f5da54dfa4b53d53461bae3c3408b5ade6ed686",
+      "bytes": 9940
+    },
+    {
+      "path": "adapters/transcad_adapter/__init__.py",
+      "sha256": "e543570f5a191fe929073039421134f3e363a0b6101a9fa681726469fcc41016",
+      "bytes": 26
+    },
+    {
+      "path": "adapters/transcad_adapter/transcad_v139_endurance.py",
+      "sha256": "41b680234463fbb9cc6d661ba5bac73f8f6604e5dbba861d9fd7ed150488edbb",
+      "bytes": 6047
+    },
+    {
+      "path": "chaos/__init__.py",
+      "sha256": "e543570f5a191fe929073039421134f3e363a0b6101a9fa681726469fcc41016",
+      "bytes": 26
+    },
+    {
+      "path": "chaos/endurance_daemon_v139.py",
+      "sha256": "dd8a4f322c15237b4f245ecbfb7803c5aeb467be2753e78d72e27cff06ff05f6",
+      "bytes": 20453
+    },
+    {
+      "path": "check_nap_soak_status_v139.cmd",
+      "sha256": "470007bb9b959e9301782a6c246aaae6b2489dd641ea8be5247a37103bc02921",
+      "bytes": 178
+    },
+    {
+      "path": "mcp/__init__.py",
+      "sha256": "e543570f5a191fe929073039421134f3e363a0b6101a9fa681726469fcc41016",
+      "bytes": 26
+    },
+    {
+      "path": "mcp/atsv_mcp_server_v139.py",
+      "sha256": "79356bcb9fc352dd2f99ab7658936c803f1f1b078eb6170932ce438aa7c30513",
+      "bytes": 7286
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "e543570f5a191fe929073039421134f3e363a0b6101a9fa681726469fcc41016",
+      "bytes": 26
+    },
+    {
+      "path": "scripts/atsv_v139_soak_summary.py",
+      "sha256": "b79213a592474a44f2af06da3b849f980c29a9e1e0ff6ed0ddb8320fa581c336",
+      "bytes": 3565
+    },
+    {
+      "path": "start_nap_soak_2h_v139.cmd",
+      "sha256": "faa93bf7d1e23b7a31d1732706a92cb33d9c724ab2310da72121773c8ad082f1",
+      "bytes": 548
+    },
+    {
+      "path": "start_nap_soak_2h_v139.ps1",
+      "sha256": "f3fd3abb396f85451e6923d9b759c4e741debb7b519dd228174dd2eb35140d20",
+      "bytes": 553
+    },
+    {
+      "path": "stop_nap_soak_v139.cmd",
+      "sha256": "ad13f5fe375cd48cde63ea2e8c3ec30a6837dc4f4b61a8e0deae4218ad8b269e",
+      "bytes": 123
+    },
+    {
+      "path": "tests/test_atsv_v139_zero_drift_endurance.py",
+      "sha256": "acf224254bcfab0dea0070f07b2e47a1ecb79be8e89bb7ec4137ff81df963d61",
+      "bytes": 7652
+    }
+  ]
+}

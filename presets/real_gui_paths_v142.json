@@ -1,0 +1,15 @@
+{
+  "version": "v1.42",
+  "executables": {
+    "arcgis": "C:/path/to/software\\Traffic\\ArcGIS\\ArcGIS\\Desktop10.8\\bin\\ArcMap.exe",
+    "transcad": "C:/path/to/software\\traffic\\TransCAD6.0\\tcw.exe",
+    "vissim": "C:/path/to/software\\traffic\\VISSIM\\Exe\\Vissim260.exe",
+    "synchro": "C:/path/to/software\\Traffic\\SynchroplusSimTraffic\\Synchro11.exe"
+  },
+  "process_whitelist": [
+    "ArcMap.exe",
+    "tcw.exe",
+    "Vissim260.exe",
+    "Synchro11.exe"
+  ]
+}

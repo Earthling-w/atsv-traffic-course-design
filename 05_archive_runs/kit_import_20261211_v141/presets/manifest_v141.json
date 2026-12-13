@@ -1,0 +1,15 @@
+{
+  "kit_version": "v1.41",
+  "title": "ATSV v1.41 Real-GUI 6-User x 4-Software Chaos & Breakaway Soak Kit",
+  "zero_overwrite": true,
+  "protected_versions": "v1.05~v1.40",
+  "python_target": "3.8.10",
+  "archive_drop_dir": "05_archive_runs/kit_import_20261211_v141",
+  "real_gui_apps": ["ArcMap.exe", "tcw.exe", "Vissim260.exe", "Synchro11.exe"],
+  "users_per_cycle": 6,
+  "software_per_user": 4,
+  "real_gui_runs_per_cycle": 24,
+  "live_report_path": "output/ATSV_v141_RealGUI_Live_Report.md",
+  "live_status_path": "output/_v141_real_gui_status.json",
+  "live_events_path": "output/_v141_real_gui_events.jsonl"
+}

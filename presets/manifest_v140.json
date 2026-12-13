@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.40",
+  "name": "ATSV_v140_10AM_Deadline_Soak_And_12Probe_Chaos_Kit",
+  "python_target": "3.8.10",
+  "zero_overwrite_protected_range": "v1.05..v1.39",
+  "default_stop_at_local": "09:50",
+  "chaos_probe_count": 12,
+  "legacy_profile_count": 6,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "00_ATSV_v140_明早10点截止过夜压测与12类混沌说明.md",
+      "sha256": "95f01e87346de9ec29c0032f0954c4abc7583c2b5fcd5dce4c4658e5781ad639",
+      "bytes": 1163
+    },
+    {
+      "path": "01_Workbuddy_v140_明早10点出结果的无控制台过夜压测提示词.md",
+      "sha256": "fe8fb6de79ef3bc18806bccda8fe9610643d9dbfff78b6aef5204984c8b854ea",
+      "bytes": 2392
+    },
+    {
+      "path": "__init__.py",
+      "sha256": "50f58c934145d4a181290683f3b8d142deeb2a74991f4b927981907c13bf7406",
+      "bytes": 26
+    },
+    {
+      "path": "chaos/__init__.py",
+      "sha256": "1f6aba260ef6f29904ac95218c2bdd74d7a057d663cecb56fae6e98c6818a0e6",
+      "bytes": 32
+    },
+    {
+      "path": "chaos/deadline_overnight_daemon_v140.py",
+      "sha256": "7cc4737b6c3de272f0f5c011ad6709ad98ed510c804abc381213bbc09ed3c02f",
+      "bytes": 33180
+    },
+    {
+      "path": "check_10am_report_v140.cmd",
+      "sha256": "81c48746997b27d5ef22f5a8807c4181534c5ed18cf15182098845720aa39845",
+      "bytes": 293
+    },
+    {
+      "path": "start_overnight_to_10am_v140.cmd",
+      "sha256": "5224bd7cbb362125a5420e5389c0c3b390f8c2ab340b1c896ea2a63e6d07d2b6",
+      "bytes": 707
+    },
+    {
+      "path": "start_overnight_to_10am_v140.ps1",
+      "sha256": "e7129002f5567f870a8ba2accea7f5b61c345bd3925d696c77f7ca130c9e2429",
+      "bytes": 721
+    },
+    {
+      "path": "stop_overnight_soak_v140.cmd",
+      "sha256": "9ee460386ba29fe3a29b17f5541359ac249319fb401619626d71a1b8472a1684",
+      "bytes": 171
+    },
+    {
+      "path": "tests/test_atsv_v140_deadline_soak.py",
+      "sha256": "77f63df9c2b0b9ec707082c1e5c6178cad643c3c0aa8147bd0697bb06a95c1ab",
+      "bytes": 7216
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "kit_version": "v1.42",
+  "title": "ATSV v1.42 Hardened Real-GUI 6-User x 4-Software Soak Kit",
+  "zero_overwrite": true,
+  "protected_versions": "v1.05~v1.41",
+  "python_target": "3.8.10",
+  "archive_drop_dir": "05_archive_runs/kit_import_20261211_v142",
+  "fixes_from_v141_live_run": [
+    "BUG-GUI-01: Verified machine paths preloaded",
+    "BUG-GUI-02: Splash & ArcMap TOC dock filtered out of main_hwnd selection",
+    "BUG-GUI-03: Native CLI extension filter (U04 retains intentional destructive CLI)",
+    "BUG-GUI-04: GetLastActivePopup modal unblocker fixes TransCAD Demo 6/6 WINDOW_HUNG",
+    "BUG-GUI-05: Native K32GetProcessMemoryInfo WorkingSetSize + owned-popup graceful WM_CLOSE"
+  ],
+  "live_report_path": "output/ATSV_v142_RealGUI_Live_Report.md",
+  "live_status_path": "output/_v142_real_gui_status.json",
+  "live_events_path": "output/_v142_real_gui_events.jsonl"
+}
