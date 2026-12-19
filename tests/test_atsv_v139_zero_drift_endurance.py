@@ -32,6 +32,7 @@ from chaos.endurance_daemon_v139 import (
     run_endurance_loop_v139,
 )
 from mcp.atsv_mcp_server_v139 import ATSVMCPServerV139
+from core.safe_tempdir_v143 import SafeDetachedTempDir
 
 
 class TestATSVv139ZeroDriftEndurance(unittest.TestCase):
@@ -130,7 +131,9 @@ class TestATSVv139ZeroDriftEndurance(unittest.TestCase):
     def test_07_daemon_v139_detach_and_graceful_stop(self) -> None:
         repo = Path(__file__).resolve().parent.parent
         daemon_py = repo / "chaos" / "endurance_daemon_v139.py"
-        with tempfile.TemporaryDirectory() as tmp:
+        # v1.43：同 v138 test_04，分离进程写盘与 TemporaryDirectory 清理竞争会抛
+        # NotADirectoryError: [WinError 267]，改用 SafeDetachedTempDir（清理只返回布尔、不抛）。
+        with SafeDetachedTempDir() as tmp:
             root = Path(tmp)
             st, ckp, stop_f, pid_f, log_f = root / "st.json", root / "ckp.jsonl", root / "soak.stop", root / "soak.pid", root / "soak.log"
             proc = subprocess.run(

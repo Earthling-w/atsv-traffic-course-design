@@ -1,5 +1,5 @@
 // ATSV TransCAD 6.0 Parameterized GISDK Macro (atsv_four_step.rsc)
-// Compile with: F:\study\traffic\TransCAD6.0\GISDK\Toolbox\rsccw.exe -c -u compiled.dbd atsv_four_step.rsc
+// Compile with: C:\path\to\software\traffic\TransCAD6.0\GISDK\Toolbox\rsccw.exe -c -u compiled.dbd atsv_four_step.rsc
 //
 // 生产硬化要点（真机压测结论）：
 //   1) 参数优先取 -ai 位置参数，其次取环境变量 ATSV_JOB_INI（-ai 不保证透传位置参数）；
@@ -10,7 +10,7 @@
 
 Macro "ATSV_RunFourStep" (arg_ini)
     log_path = GetEnvironmentVariable("ATSV_MACRO_LOG")
-    if log_path = null or log_path = "" then log_path = "D:\\TRAFFIC_STUDY\\ATSV\\sandbox_tests\\atsv_macro_status.log"
+    if log_path = null or log_path = "" then log_path = "<repo-root>\\sandbox_tests\\atsv_macro_status.log"
 
     on error do
         err_msg = GetLastError()

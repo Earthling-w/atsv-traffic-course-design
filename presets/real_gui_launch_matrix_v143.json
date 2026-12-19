@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.43",
+  "description": "ATSV v1.43 Real-GUI 4-Software Launch & Graceful-Close Matrix (Windows 11 verified paths).",
+  "global_policy": {
+    "driver_mode": "REAL_GUI",
+    "never_click_save_on_exit": true,
+    "require_zero_residual_processes": true,
+    "protect_coursework_zero_touch": true
+  },
+  "software": {
+    "arcgis": {
+      "display_name": "ArcMap 10.8",
+      "process_name": "ArcMap.exe",
+      "exe_path": "C:/path/to/software\\Traffic\\ArcGIS\\ArcGIS\\Desktop10.8\\bin\\ArcMap.exe",
+      "optional_mxd_fixture": "",
+      "launch_timeout_s": 45.0,
+      "ready_timeout_s": 35.0,
+      "close_timeout_s": 20.0,
+      "window_title_keywords": ["ArcMap"],
+      "modal_class_names": ["#32770"],
+      "dismiss_keywords": ["Getting Started", "ArcMap"],
+      "prefer_alt_f4_fallback": false
+    },
+    "transcad": {
+      "display_name": "TransCAD 6.0",
+      "process_name": "tcw.exe",
+      "exe_path": "C:/path/to/software\\traffic\\TransCAD6.0\\tcw.exe",
+      "com_prog_id": "TransCAD.AutomationServer",
+      "allow_visible_com_fallback": true,
+      "golden_profile_dir": "",
+      "launch_timeout_s": 45.0,
+      "ready_timeout_s": 35.0,
+      "close_timeout_s": 25.0,
+      "window_title_keywords": ["TransCAD"],
+      "modal_class_names": ["#32770"],
+      "dismiss_keywords": ["TransCAD", "Demo", "Tip"],
+      "prefer_alt_f4_fallback": false
+    },
+    "vissim": {
+      "display_name": "PTV VISSIM 2026 Student",
+      "process_name": "Vissim260.exe",
+      "exe_path": "C:/path/to/software\\traffic\\VISSIM\\Exe\\Vissim260.exe",
+      "launch_timeout_s": 40.0,
+      "ready_timeout_s": 30.0,
+      "close_timeout_s": 35.0,
+      "window_title_keywords": ["PTV Vissim", "Vissim"],
+      "modal_class_names": ["#32770", "Qt5QWindowIcon", "Qt6QWindowIcon", "QWidget"],
+      "dismiss_keywords": ["Exit", "Save changes", "Confirm", "Vissim", "Close"],
+      "prefer_alt_f4_fallback": true
+    },
+    "synchro": {
+      "display_name": "Synchro 11",
+      "process_name": "Synchro11.exe",
+      "exe_path": "C:/path/to/software\\Traffic\\SynchroplusSimTraffic\\Synchro11.exe",
+      "launch_timeout_s": 40.0,
+      "ready_timeout_s": 30.0,
+      "close_timeout_s": 35.0,
+      "window_title_keywords": ["Synchro"],
+      "modal_class_names": ["#32770"],
+      "dismiss_keywords": ["Confirm", "Save", "Synchro"],
+      "prefer_alt_f4_fallback": true
+    }
+  }
+}

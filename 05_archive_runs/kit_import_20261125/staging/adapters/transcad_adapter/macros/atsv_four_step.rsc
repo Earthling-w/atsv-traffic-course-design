@@ -1,5 +1,5 @@
 // ATSV TransCAD 6.0 Parameterized GISDK Macro (atsv_four_step.rsc)
-// Compile with: F:\study\traffic\TransCAD6.0\GISDK\Toolbox\rsccw.exe -c -u compiled.dbd atsv_four_step.rsc
+// Compile with: C:\path\to\software\traffic\TransCAD6.0\GISDK\Toolbox\rsccw.exe -c -u compiled.dbd atsv_four_step.rsc
 
 Macro "ATSV_RunFourStep" (job_ini_path)
     on error do

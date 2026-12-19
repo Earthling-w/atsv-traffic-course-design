@@ -40,7 +40,7 @@ decorator==5.3.1
 defusedxml==0.7.1
 dill==0.4.0
 docplex==2.25.236
-easyocr @ file:///C:/Users/EARTHL~1/AppData/Local/Temp/tmp9s_ycp68/easyocr-1.7.2-py3-none-any.whl#sha256=5be12f9b0e595d443c9c3d10b0542074b50f0ec2d98b141a109cd961fd1c177c
+easyocr @ file:///C:\Users\<user>/AppData/Local/Temp/tmp9s_ycp68/easyocr-1.7.2-py3-none-any.whl#sha256=5be12f9b0e595d443c9c3d10b0542074b50f0ec2d98b141a109cd961fd1c177c
 et-xmlfile==2.0.0
 eval-type-backport==0.4.0
 exceptiongroup==1.3.1
@@ -117,7 +117,7 @@ numpy==1.24.4
 nvidia-ml-py==13.610.43
 omegaconf==2.3.1
 onnx==1.17.0
-onnxruntime @ file:///C:/Users/EARTHL~1/AppData/Local/Temp/tmpkl7elfp1/onnxruntime-1.19.2-cp38-cp38-win_amd64.whl#sha256=016229660adea180e9a32ce218b95f8f84860a200f0f13b50070d7d90e92956c
+onnxruntime @ file:///C:\Users\<user>/AppData/Local/Temp/tmpkl7elfp1/onnxruntime-1.19.2-cp38-cp38-win_amd64.whl#sha256=016229660adea180e9a32ce218b95f8f84860a200f0f13b50070d7d90e92956c
 opencv-python==4.13.0.92
 opencv-python-headless==4.13.0.92
 openpyxl==3.1.5

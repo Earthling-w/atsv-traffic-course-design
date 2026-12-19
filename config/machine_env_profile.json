@@ -13,7 +13,7 @@
     "school_cn": "运输工程学院",
     "university_en": "Chang'an University",
     "program_en": "Undergraduate Bilingual Bachelor Program in Transportation Engineering",
-    "instructors": "Instructor One (任课教师甲); Instructor Two (任课教师乙)"
+    "instructors": "Instructor One (指导教师甲); Instructor Two (指导教师乙)"
   },
   "machine_paths": {
     "venv_python": "<repo-root>\\.venv\\Scripts\\python.exe",

@@ -64,7 +64,7 @@ RUNS_DIR = MODELS_DIR / "runs"
 ART_DIR = KIT_ROOT / "reports_v1_00_sim_real" / "artifacts"
 RESULTS_JSON = ART_DIR / "vissim_real_run_result.json"
 RESULTS_MD = ART_DIR / "vissim_real_run_modal_transcript.md"
-VISSIM_EXE = Path("C:/path/to/software/Traffic/VISSIM/Exe/Vissim260.exe")
+VISSIM_EXE = Path("C:\path\to\software/Traffic/VISSIM/Exe/Vissim260.exe")
 MODEL_NAMES = ("HXL_Xifeng_BASE.inpx", "HXL_Xifeng_OPT.inpx")
 
 

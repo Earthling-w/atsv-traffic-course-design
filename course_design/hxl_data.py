@@ -42,7 +42,8 @@ ROAD_CAP_PER_LANE: Dict[str, float] = {
 
 HXL_MODE_SPLIT_TABLE1: Dict[str, Any] = {
     "current_pct": {"Walk": 31.6, "Car": 14.0, "Taxi": 4.5, "Bus": 30.6, "Metro": 0.0, "Bike": 18.5, "Other": 0.8},
-    "future_pct": {"Walk": 22.1, "Car": 20.3, "Taxi": 4.7, "Bus": 21.2, "Metro": 21.2, "Bike": 16.0, "Other": 2.3},
+    # Instructor Three Week-2 official correction (v1.43): Metro 21.2 -> 13.4, future sum = 100.0.
+    "future_pct": {"Walk": 22.1, "Car": 20.3, "Taxi": 4.7, "Bus": 21.2, "Metro": 13.4, "Bike": 16.0, "Other": 2.3},
     "occupancy": {"Walk": 1.0, "Car": 1.8, "Taxi": 1.8, "Bus": 30.0, "Metro": 1.0, "Bike": 1.0, "Other": 1.0},
     "pcu_factor": {"Car": 1.0, "Taxi": 1.0, "Bus": 2.5, "Bike": 0.5},
 }

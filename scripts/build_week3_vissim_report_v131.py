@@ -266,7 +266,7 @@ def build_week3_docx_v131(
         ("Student ID", student_meta.get("student_id", "2024000062")),
         ("Class", student_meta.get("class", "2024000106")),
         ("School", student_meta.get("school", "School of Transportation Engineering (运输工程学院)")),
-        ("Instructors", student_meta.get("instructors", "Instructor One (任课教师甲); Instructor Two (任课教师乙)")),
+        ("Instructors", student_meta.get("instructors", "Instructor One (指导教师甲); Instructor Two (指导教师乙)")),
         ("Module", "WEEK 3 — Microscopic Simulation (ATSV v1.31)"),
     ]
     ct = doc.add_table(rows=len(cover_rows), cols=2)

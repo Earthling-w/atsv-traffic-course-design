@@ -21,6 +21,7 @@ from chaos.deadline_overnight_daemon_v140 import (
     run_deadline_daemon_v140,
     snapshot_coursework_sha256_v140,
 )
+from core.safe_tempdir_v143 import SafeDetachedTempDir
 
 
 class TestATSVv140DeadlineSoak(unittest.TestCase):
@@ -96,7 +97,9 @@ class TestATSVv140DeadlineSoak(unittest.TestCase):
             root = Path(tmp)
             res = run_deadline_daemon_v140(
                 stop_at_hhmm="",
-                max_minutes=0.04,
+                # v1.43：2.4 s → 5.0 s。同 v138 test_01，单轮真实耗时 3.5-4.0 s，
+                # 2.4 s 窗口在并发回归下只能跑完 1 轮，属阈值过紧。
+                max_minutes=0.083,
                 cycles=0,
                 sleep_s=0.1,
                 sandbox_dir=root / "sb",
@@ -110,7 +113,10 @@ class TestATSVv140DeadlineSoak(unittest.TestCase):
     def test_07_detach_with_25s_load_resilient_budget_and_graceful_stop(self) -> None:
         repo = Path(__file__).resolve().parent.parent
         daemon_py = repo / "chaos" / "deadline_overnight_daemon_v140.py"
-        with tempfile.TemporaryDirectory() as tmp:
+        # v1.43：分离进程退出后 soak.log 已被替换/删除，`tempfile.TemporaryDirectory` 的
+        # onerror 会拿一个**文件路径**再进 _rmtree，直接抛 NotADirectoryError: [WinError 267]。
+        # 换 SafeDetachedTempDir：清理只返回布尔、不抛。
+        with SafeDetachedTempDir() as tmp:
             root = Path(tmp)
             st, md, ckp = root / "st.json", root / "m.md", root / "ckp.jsonl"
             stop_f, pid_f, log_f = root / "soak.stop", root / "soak.pid", root / "soak.log"

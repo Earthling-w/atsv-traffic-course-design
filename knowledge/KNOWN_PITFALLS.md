@@ -77,7 +77,7 @@
 - **已验证标准解法**：统一使用 core/report_delivery_core.py 中的 pack_clean_submission_zip，自动剔除 .hst/.mer/.tmp/.lock。
 
 ## [PIT-013] DOCX — python-docx 写入文本时会把反斜杠静默规范化成正斜杠，正文路径门禁形同虚设（已复用 1 次）
-- **异常现象**：往 docx 里写 F://Study//Traffic//out.dvw，保存后 document.xml 里变成 C:/path/to/software/Traffic/out.dvw；用 python-docx 造的负例永远抓不到反斜杠瑕疵，误以为正文路径门禁已生效。
+- **异常现象**：往 docx 里写 C:\path\to\software//Traffic//out.dvw，保存后 document.xml 里变成 C:\path\to\software/Traffic/out.dvw；用 python-docx 造的负例永远抓不到反斜杠瑕疵，误以为正文路径门禁已生效。
 - **排查思路产生过程**：先确认落盘字节：解压 docx 读 word/document.xml，发现 XML 里已是正斜杠，说明不是门禁漏检而是写入阶段就被改写；再隔离测试 add_run(r'F://a//b') 往返，读回仍是正斜杠，排除 Word 介入。
 - **根源定位**：python-docx 的 Run 文本写入路径会对文本做转义/规范化处理，反斜杠在写入时被替换；因此 python-docx 生成的文档不可能带反斜杠正文，真实反斜杠只会来自 Word 人工编辑或外部工具产出的 docx。
 - **已验证标准解法**：正文反斜杠门禁只对“非本程序产出”的 docx 有意义：validate_layout 仍保留检测；测试负例不能靠 python-docx 构造，必须改写 zip 内 document.xml 再注入（verify/tests 已改成这种构造法）。

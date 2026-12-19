@@ -1,0 +1,12 @@
+[
+  {
+    "file": "course_design/hxl_data.py",
+    "sha256_before": "6e320c590c2b73ab42e0659bdfdea9bfe3ef98343b5e5290e8d28013019a4ed0",
+    "snapshot": "05_archive_runs\\kit_import_20261217_v143\\protected_snapshot\\hxl_data.py"
+  },
+  {
+    "file": "course_design/hxl_week2_demand.py",
+    "sha256_before": "041e4b516e435eaaf430c937c3b3880348de44c7005d1339c550e2c990d32cae",
+    "snapshot": "05_archive_runs\\kit_import_20261217_v143\\protected_snapshot\\hxl_week2_demand.py"
+  }
+]

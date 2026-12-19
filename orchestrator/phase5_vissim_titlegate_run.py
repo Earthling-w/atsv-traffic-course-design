@@ -36,7 +36,7 @@ VK_F5 = 0x74
 KEYEVENTF_KEYUP = 0x0002
 MOUSEEVENTF_LEFTDOWN = 0x0002
 MOUSEEVENTF_LEFTUP = 0x0004
-VISSIM_EXE = Path("C:/path/to/software/Traffic/VISSIM/Exe/Vissim260.exe")
+VISSIM_EXE = Path("C:\path\to\software/Traffic/VISSIM/Exe/Vissim260.exe")
 CLEAN_DIR = KIT_ROOT / "projects/hxl_course_design_v1_00/vissim_models_phase5_clean"
 WATCH_DIRS = [
     CLEAN_DIR,

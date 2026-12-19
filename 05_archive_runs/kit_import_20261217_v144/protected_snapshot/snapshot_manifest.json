@@ -1,0 +1,12 @@
+[
+  {
+    "file": "scripts/week2_cal134_reconstruct_and_assign_v143.py",
+    "sha256_before": "a4cbea4c9cabd38a22be07fe2396368987f6d98494974945b2af86ad3840fb54",
+    "snapshot": "05_archive_runs\\kit_import_20261217_v144\\protected_snapshot\\week2_cal134_reconstruct_and_assign_v143.py"
+  },
+  {
+    "file": "scripts/week3_build_cal134_report_v143.py",
+    "sha256_before": "d7b6b47dfd4ca98e1921e3da4dbc78e43c314411ac1dc569fe0e91af66949087",
+    "snapshot": "05_archive_runs\\kit_import_20261217_v144\\protected_snapshot\\week3_build_cal134_report_v143.py"
+  }
+]

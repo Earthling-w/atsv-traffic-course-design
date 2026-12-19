@@ -63,7 +63,7 @@ def migrate_legacy_profile(legacy_path: Path, out_machine: Path, out_project: Pa
                 "student_id": "2024000062",
                 "class": "2024000106",
                 "school": "School of Transportation Engineering (运输工程学院)",
-                "instructors": "Instructor One (任课教师甲); Instructor Two (任课教师乙)",
+                "instructors": "Instructor One (指导教师甲); Instructor Two (指导教师乙)",
             },
         ),
         "vissim_limits": {"max_period_s": 600.0, "max_area_km2": 1.0, "equal_demand_veh_h": 3600.0},

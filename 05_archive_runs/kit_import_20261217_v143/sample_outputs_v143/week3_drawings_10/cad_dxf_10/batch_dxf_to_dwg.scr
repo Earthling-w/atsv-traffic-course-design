@@ -1,0 +1,30 @@
+OPEN "0662-DemoStudent-F01-Before.dxf"
+SAVEAS 2018 "0662-DemoStudent-F01-Before.dwg"
+CLOSE
+OPEN "0662-DemoStudent-F01-After.dxf"
+SAVEAS 2018 "0662-DemoStudent-F01-After.dwg"
+CLOSE
+OPEN "0662-DemoStudent-F02-Before.dxf"
+SAVEAS 2018 "0662-DemoStudent-F02-Before.dwg"
+CLOSE
+OPEN "0662-DemoStudent-F02-After.dxf"
+SAVEAS 2018 "0662-DemoStudent-F02-After.dwg"
+CLOSE
+OPEN "0662-DemoStudent-F03-Before.dxf"
+SAVEAS 2018 "0662-DemoStudent-F03-Before.dwg"
+CLOSE
+OPEN "0662-DemoStudent-F03-After.dxf"
+SAVEAS 2018 "0662-DemoStudent-F03-After.dwg"
+CLOSE
+OPEN "0662-DemoStudent-F04-Before.dxf"
+SAVEAS 2018 "0662-DemoStudent-F04-Before.dwg"
+CLOSE
+OPEN "0662-DemoStudent-F04-After.dxf"
+SAVEAS 2018 "0662-DemoStudent-F04-After.dwg"
+CLOSE
+OPEN "0662-DemoStudent-F05-Before.dxf"
+SAVEAS 2018 "0662-DemoStudent-F05-Before.dwg"
+CLOSE
+OPEN "0662-DemoStudent-F05-After.dxf"
+SAVEAS 2018 "0662-DemoStudent-F05-After.dwg"
+CLOSE

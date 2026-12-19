@@ -34,7 +34,7 @@ WNDENUMPROC = ctypes.WINFUNCTYPE(ctypes.c_bool, ctypes.c_void_p, ctypes.c_void_p
 
 MODELS = KIT_ROOT / "projects" / "hxl_course_design_v1_00" / "vissim_models"
 RESULTS = KIT_ROOT / "reports_v1_00_sim_real" / "artifacts" / "stage_c_result.json"
-VISSIM_EXE = Path("C:/path/to/software/Traffic/VISSIM/Exe/Vissim260.exe")
+VISSIM_EXE = Path("C:\path\to\software/Traffic/VISSIM/Exe/Vissim260.exe")
 
 
 def _text(hwnd: int) -> str:

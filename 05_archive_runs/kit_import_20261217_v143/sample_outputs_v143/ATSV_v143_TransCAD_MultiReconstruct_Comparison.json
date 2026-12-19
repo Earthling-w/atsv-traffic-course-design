@@ -1,0 +1,266 @@
+{
+  "winner_name": "R3_Full_Topology_Capacity_Cal134",
+  "winner_score": 100.0,
+  "winner_network": {
+    "meta": {
+      "mode_split_sum_pct": 100.0,
+      "metro_pct": 13.4,
+      "reconstruction_stage": "R3_Full_Topology_Capacity_Cal134",
+      "motorized_pcu_per_person": 0.156556
+    },
+    "nodes": [
+      {
+        "id": "N1",
+        "x": 0.0,
+        "y": 200.0,
+        "is_centroid": false
+      },
+      {
+        "id": "N2",
+        "x": 400.0,
+        "y": 200.0,
+        "is_centroid": false
+      },
+      {
+        "id": "N3",
+        "x": 800.0,
+        "y": 200.0,
+        "is_centroid": false
+      },
+      {
+        "id": "N4",
+        "x": 200.0,
+        "y": 0.0,
+        "is_centroid": false
+      },
+      {
+        "id": "N5",
+        "x": 200.0,
+        "y": 400.0,
+        "is_centroid": false
+      },
+      {
+        "id": "N6",
+        "x": 600.0,
+        "y": 0.0,
+        "is_centroid": false
+      },
+      {
+        "id": "N7",
+        "x": 600.0,
+        "y": 400.0,
+        "is_centroid": false
+      },
+      {
+        "id": "Z1",
+        "x": 380.0,
+        "y": 80.0,
+        "is_centroid": true
+      },
+      {
+        "id": "N_SPLIT_01",
+        "x": 200.0,
+        "y": 200.0,
+        "is_centroid": false
+      },
+      {
+        "id": "N_SPLIT_02",
+        "x": 600.0,
+        "y": 200.0,
+        "is_centroid": false
+      }
+    ],
+    "links": [
+      {
+        "id": "L1_a",
+        "road_name": "Xifeng_Rd",
+        "road_class": "arterial",
+        "from_node": "N1",
+        "to_node": "N_SPLIT_01",
+        "lanes_per_dir": 2,
+        "ab_capacity": 3300,
+        "ba_capacity": 3300
+      },
+      {
+        "id": "L1_b",
+        "road_name": "Xifeng_Rd",
+        "road_class": "arterial",
+        "from_node": "N_SPLIT_01",
+        "to_node": "N2",
+        "lanes_per_dir": 2,
+        "ab_capacity": 3300,
+        "ba_capacity": 3300
+      },
+      {
+        "id": "L3_a",
+        "road_name": "Cross_Rd_West",
+        "road_class": "collector",
+        "from_node": "N4",
+        "to_node": "N_SPLIT_01",
+        "lanes_per_dir": 2,
+        "ab_capacity": 2700,
+        "ba_capacity": 2700
+      },
+      {
+        "id": "L3_b",
+        "road_name": "Cross_Rd_West",
+        "road_class": "collector",
+        "from_node": "N_SPLIT_01",
+        "to_node": "N5",
+        "lanes_per_dir": 2,
+        "ab_capacity": 2700,
+        "ba_capacity": 2700
+      },
+      {
+        "id": "L2_a",
+        "road_name": "Xifeng_Rd",
+        "road_class": "arterial",
+        "from_node": "N2",
+        "to_node": "N_SPLIT_02",
+        "lanes_per_dir": 2,
+        "ab_capacity": 3300,
+        "ba_capacity": 3300
+      },
+      {
+        "id": "L2_b",
+        "road_name": "Xifeng_Rd",
+        "road_class": "arterial",
+        "from_node": "N_SPLIT_02",
+        "to_node": "N3",
+        "lanes_per_dir": 2,
+        "ab_capacity": 3300,
+        "ba_capacity": 3300
+      },
+      {
+        "id": "L4_a",
+        "road_name": "Cross_Rd_East",
+        "road_class": "collector",
+        "from_node": "N6",
+        "to_node": "N_SPLIT_02",
+        "lanes_per_dir": 2,
+        "ab_capacity": 2700,
+        "ba_capacity": 2700
+      },
+      {
+        "id": "L4_b",
+        "road_name": "Cross_Rd_East",
+        "road_class": "collector",
+        "from_node": "N_SPLIT_02",
+        "to_node": "N7",
+        "lanes_per_dir": 2,
+        "ab_capacity": 2700,
+        "ba_capacity": 2700
+      },
+      {
+        "id": "C1",
+        "road_name": "Connector_Z1",
+        "is_connector": true,
+        "from_node": "Z1",
+        "to_node": "N2",
+        "ab_capacity": 9999,
+        "ba_capacity": 9999
+      }
+    ]
+  },
+  "comparison_table": [
+    {
+      "candidate": "R0_Raw_Baseline",
+      "total_score": 48.74,
+      "connectivity": 40.0,
+      "topology": 25.0,
+      "fidelity": 75.25,
+      "smoothness": 100.0,
+      "connector_realism": 78.0,
+      "traffic_plausibility": 10.0,
+      "diagnostics": {
+        "connected_components": 3,
+        "duplicate_links": 0,
+        "zero_length_links": 0,
+        "unsplit_planar_crossings": 3,
+        "mean_centerline_dev_m": 5.5,
+        "sharp_kinks": 0,
+        "centroid_to_intersection_violations": 1,
+        "capacity_issues": 5,
+        "mode_split_sum_pct": 107.8,
+        "metro_pct": 21.2
+      }
+    },
+    {
+      "candidate": "R1_Snap_And_Planar_Split",
+      "total_score": 81.96,
+      "connectivity": 100.0,
+      "topology": 100.0,
+      "fidelity": 79.75,
+      "smoothness": 100.0,
+      "connector_realism": 100.0,
+      "traffic_plausibility": 0.0,
+      "diagnostics": {
+        "connected_components": 1,
+        "duplicate_links": 0,
+        "zero_length_links": 0,
+        "unsplit_planar_crossings": 0,
+        "mean_centerline_dev_m": 4.5,
+        "sharp_kinks": 0,
+        "centroid_to_intersection_violations": 0,
+        "capacity_issues": 8,
+        "mode_split_sum_pct": 107.8,
+        "metro_pct": 21.2
+      }
+    },
+    {
+      "candidate": "R2_Midblock_And_Smooth",
+      "total_score": 85.0,
+      "connectivity": 100.0,
+      "topology": 100.0,
+      "fidelity": 100.0,
+      "smoothness": 100.0,
+      "connector_realism": 100.0,
+      "traffic_plausibility": 0.0,
+      "diagnostics": {
+        "connected_components": 1,
+        "duplicate_links": 0,
+        "zero_length_links": 0,
+        "unsplit_planar_crossings": 0,
+        "mean_centerline_dev_m": 0.0,
+        "sharp_kinks": 0,
+        "centroid_to_intersection_violations": 0,
+        "capacity_issues": 8,
+        "mode_split_sum_pct": 107.8,
+        "metro_pct": 21.2
+      }
+    },
+    {
+      "candidate": "R3_Full_Topology_Capacity_Cal134",
+      "total_score": 100.0,
+      "connectivity": 100.0,
+      "topology": 100.0,
+      "fidelity": 100.0,
+      "smoothness": 100.0,
+      "connector_realism": 100.0,
+      "traffic_plausibility": 100.0,
+      "diagnostics": {
+        "connected_components": 1,
+        "duplicate_links": 0,
+        "zero_length_links": 0,
+        "unsplit_planar_crossings": 0,
+        "mean_centerline_dev_m": 0.0,
+        "sharp_kinks": 0,
+        "centroid_to_intersection_violations": 0,
+        "capacity_issues": 0,
+        "mode_split_sum_pct": 100.0,
+        "metro_pct": 13.4
+      }
+    }
+  ],
+  "cal_calibration": {
+    "current_sum_pct": 100.0,
+    "future_original_typo_sum_pct": 107.8,
+    "future_corrected_sum_pct": 100.0,
+    "future_metro_corrected_pct": 13.4,
+    "is_exact_100_pct": true,
+    "current_motorized_pcu_per_person": 0.128278,
+    "future_corrected_motorized_pcu_per_person": 0.156556,
+    "future_motorized_growth_ratio_vs_current": 1.2204,
+    "delta_vs_naive_1078_renormalization_pct": 7.8
+  }
+}

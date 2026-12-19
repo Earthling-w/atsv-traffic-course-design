@@ -213,7 +213,7 @@ def build_week2_report(summary_json, fw_json, charts_dir, out_docx, assignment_s
         ("Student ID", "2024000062"),
         ("Class", "2024000106"),
         ("School", "School of Transportation Engineering (运输工程学院)"),
-        ("Instructors", "Bai, Qiang (柏强); Ding, Ling (丁玲); Instructor One (任课教师甲)"),
+        ("Instructors", "Bai, Qiang (柏强); Instructor Three (指导教师丙); Instructor One (指导教师甲)"),
         ("Modeling Platform", "TransCAD 6.0 & Python Frank–Wolfe BPR Verification Engine"),
         ("Submission Date", "December 14, 2026"),
     ]

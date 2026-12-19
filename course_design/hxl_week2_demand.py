@@ -14,6 +14,7 @@ if str(KIT_ROOT) not in sys.path:
     sys.path.insert(0, str(KIT_ROOT))
 
 from course_design.hxl_data import HXL_24_SEGMENTS, HXL_MODE_SPLIT_TABLE1, ROAD_CAP_PER_LANE
+from adapters.transcad_adapter.transcad_network_reconstructor_v143 import compute_ding_mode_split_metrics
 
 
 def run_week2_demand_and_parking(out_dir: Path) -> Dict[str, Any]:
@@ -22,7 +23,11 @@ def run_week2_demand_and_parking(out_dir: Path) -> Dict[str, Any]:
 
     base_p = [2400, 3100, 2850, 2200, 2950, 3600, 3400, 1950, 3150, 1600, 1750, 1500, 1450, 1650, 1800, 1550]
     fut = HXL_MODE_SPLIT_TABLE1["future_pct"]
-    sum_fut = sum(fut.values())  # 107.8% in guidebook Table 1
+    sum_fut = sum(fut.values())  # Cal corrected Table 1: 100.0% (Metro = 13.4%)
+    ding = compute_ding_mode_split_metrics()
+    cal_motor_ratio = round(
+        ding["future_corrected_motorized_pcu_per_person"] / ding["current_motorized_pcu_per_person"], 6
+    )
     auto_share_norm = (fut["Car"] + fut["Taxi"]) / sum_fut
     auto_share_metro_adj = (fut["Car"] + fut["Taxi"]) / 100.0
     cur_auto_share = (HXL_MODE_SPLIT_TABLE1["current_pct"]["Car"] + HXL_MODE_SPLIT_TABLE1["current_pct"]["Taxi"]) / 100.0
@@ -35,7 +40,9 @@ def run_week2_demand_and_parking(out_dir: Path) -> Dict[str, Any]:
 
     # Gravity OD distribution sample (16x16 balanced matrix summary)
     total_with = sum(target_with_p)
-    growth = (1.035 ** 5) * (auto_share_norm / cur_auto_share) * 1.12
+    # Instructor Three correction: use the exact motorized PCU-per-person ratio (0.156556 / 0.128278),
+    # not the naive Car+Taxi share normalization of the misprinted 107.8% Table 1.
+    growth = (1.035 ** 5) * cal_motor_ratio * 1.12
 
     seg_eval: List[Dict[str, Any]] = []
     for s in HXL_24_SEGMENTS:
@@ -63,8 +70,13 @@ def run_week2_demand_and_parking(out_dir: Path) -> Dict[str, Any]:
         "parking_demand_spaces": parking_spaces,
         "table1_sensitivity": {
             "raw_future_pct_sum": round(sum_fut, 2),
+            "original_typo_future_pct_sum": ding["future_original_typo_sum_pct"],
+            "future_metro_pct": ding["future_metro_corrected_pct"],
             "normalized_auto_share": round(auto_share_norm, 4),
             "metro_adjusted_auto_share": round(auto_share_metro_adj, 4),
+            "cal_motorized_pcu_per_person": ding["future_corrected_motorized_pcu_per_person"],
+            "cal_motorization_ratio": cal_motor_ratio,
+            "growth_factor_ding_corrected": round(growth, 6),
         },
         "worst_5_facilities": worst5,
         "all_24_segments_eval": seg_eval,

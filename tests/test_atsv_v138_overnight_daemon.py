@@ -13,6 +13,7 @@ import unittest
 from pathlib import Path
 
 from chaos.overnight_daemon_v138 import run_daemon_loop_v138
+from core.safe_tempdir_v143 import SafeDetachedTempDir
 
 
 class TestATSVv138OvernightDaemon(unittest.TestCase):
@@ -21,7 +22,9 @@ class TestATSVv138OvernightDaemon(unittest.TestCase):
             root = Path(tmp)
             t0 = time.time()
             res = run_daemon_loop_v138(
-                max_minutes=0.05,  # 3 seconds
+                # v1.43：窗口由 3.0 s 放宽到 5.0 s。v1.42 实测单轮真实耗时 3.5-4.0 s，
+                # 3 s 窗口在整仓并发跑测时轮询挤占下只能跑完 1 轮，属阈值过紧而非守护逻辑缺陷。
+                max_minutes=0.083,  # 5 seconds
                 cycles=0,
                 sleep_s=0.2,
                 sandbox_dir=root / "sb",
@@ -33,7 +36,7 @@ class TestATSVv138OvernightDaemon(unittest.TestCase):
             elapsed = time.time() - t0
             self.assertTrue(res["ok"], res)
             self.assertEqual(res["stopped_reason"], "max_minutes_reached")
-            self.assertGreaterEqual(elapsed, 2.8)
+            self.assertGreaterEqual(elapsed, 4.6)
             self.assertGreaterEqual(res["total_cycles"], 2)
             self.assertFalse((root / "soak.pid").exists())
 
@@ -80,7 +83,10 @@ class TestATSVv138OvernightDaemon(unittest.TestCase):
     def test_04_detach_spawns_background_process_and_stops_via_stop_file(self) -> None:
         repo = Path(__file__).resolve().parent.parent
         daemon_py = repo / "chaos" / "overnight_daemon_v138.py"
-        with tempfile.TemporaryDirectory() as tmp:
+        # v1.43：换成 SafeDetachedTempDir。分离进程仍在往目录里写 status.json 时，
+        # `tempfile.TemporaryDirectory.__exit__` 会抛 NotADirectoryError: [WinError 267]，
+        # 在整仓回归里表现为 teardown ERROR（用例本身是过的）。
+        with SafeDetachedTempDir() as tmp:
             root = Path(tmp)
             st = root / "status.json"
             ckp = root / "p.jsonl"
